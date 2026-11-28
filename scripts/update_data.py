@@ -296,6 +296,10 @@ def main():
         out.append(s)
     import availability
     availability.refresh(out, get)
+    # Current-date starter news is reconciled before training/annotation freezes
+    # the forecast. Bound optional-source failures to one request attempt.
+    import goalie_news
+    goalie_news.refresh(out, lambda url: get(url, tries=1))
     try:   # model v4-independent (no market inputs)
         import v4_update
         rows = v4_update.update_history(results)

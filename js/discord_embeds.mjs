@@ -21,13 +21,20 @@ export function gameEmbed(g) {
   const st = g.state === 'LIVE' || g.state === 'CRIT' ? ' · 🔴 LIVE (pre-game prediction)' : g.state === 'OFF' || g.state === 'FINAL' ? ' · Final' : '';
   const e = { title: `🍀 ${g.away} @ ${g.home} · ${g.time}${st}`, color: GREY };
   if (!g.pick) { e.description = `⚠️ ${g.error}`; return e; }
-  const gk = s => { const x = (g.goalies || {})[s]; return x && x.name ? `${last(x.name)}${x.status && x.status !== 'Confirmed' ? ' (prob.)' : ''}` : 'TBD'; };
+  const gk = s => { const x = (g.goalies || {})[s]; return x && x.name ? `${last(x.name)}${String(x.status || '').toLowerCase() === 'confirmed' ? ' (confirmed)' : ' (prob.)'}` : 'TBD'; };
   const lines = [
     `**${g.away} ${g.pick.away} – ${g.pick.home} ${g.home}${g.pick.ot ? ' (OT/SO)' : ''}**`,
     `Win: ${g.away} ${pct(g.pAway)} · ${g.home} ${pct(g.pHome)} · P(OT) ${pct(g.pOT)}`,
     `Goalies: ${gk('away')} vs ${gk('home')} · xG ${g.xg[0].toFixed(2)}–${g.xg[1].toFixed(2)}`,
   ];
   if (g.availability) lines.push(`Availability checked ${g.availability.checkedAt} · ${g.availability.blockReason || "current injury/roster feeds checked; goalie status above"}`);
+  const news=g.availability?.goalieNews;
+  if(news){
+    if(news.status==='available'){
+      const changes=Object.values(news.sides||{}).filter(x=>x.previousName).map(x=>`${last(x.previousName)} → ${last(x.name)}`);
+      lines.push(`Starter news: RotoWire checked ${news.checkedAt}${changes.length?' · confirmed change '+changes.join(', '):''}.`);
+    } else lines.push('Second starter-news feed unavailable for this game; ESPN starter status retained.');
+  }
   if (g.goalieSensitivity?.length) lines.push('Goalies not confirmed yet: the forecast can move if a different starter is named.');
   if(g.availability?.skaterAdjustment){const a=g.availability.skaterAdjustment;const names=Object.values(a.sides).flatMap(s=>s.absences.map(p=>p.name));lines.push(`Skaters: expected lineup adjusted${names.length?' for '+names.join(', '):''} · xG ${a.baseGoals.map(x=>x.toFixed(2)).join('–')} → ${a.adjustedGoals.map(x=>x.toFixed(2)).join('–')}`);}
 
@@ -70,6 +77,7 @@ export function payloads(P) {
     title: `🍀 Luck Society NHL — ${P.date}`, url: SITE, color: GOLD, thumbnail: { url: LOGO },
     description: `${P.games.length} games · model **${String(P.model || 'v4-independent').replace(/-skater-v1$/, '')}** (no Vegas input) · ${(P.sims / 1000).toFixed(0)}k Monte Carlo sims/game\n` +
       `Best bets: **${bets.length}** ${bets.length ? '— ' + bets.map(g => `${g.best.label} (${cents(g.best.ask)})`).join(', ') : ''}\n` +
+      `Starter checks refresh on each command; rerun near puck drop when any goalie is probable.\n` +
       `-# Every Polymarket market checked (moneyline, all O/U lines, all alt puck lines; settle on final score incl. OT/SO). Rule: >50% probability, positive fee/quote-stressed EV, score agreement and verified depth. Ranked by conservative probability. Prices as of ${(P.marketFetchedAt || P.jupiterFetchedAt) ? new Date(P.marketFetchedAt || P.jupiterFetchedAt).toLocaleTimeString('en-US', { timeZone: 'America/New_York', hour: 'numeric', minute: '2-digit' }) + ' ET' : 'n/a'}. Not financial advice.`,
     footer: { text: 'Luck Society · score = min-expected-error pick · OT/SO winner +1' },
   };
