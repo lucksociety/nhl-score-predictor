@@ -298,13 +298,13 @@
     "v4.2-independent-goalie-xga-skater-v1 / probability-value-score-depth-v4 / spreads": {
       "probability_rule_failures": 0,
       "nonpositive_ev_recommendations": 0,
-      "n": 6,
-      "wins": 5,
-      "win_rate": 0.8333333333333334,
-      "mean_probability": 0.732135,
-      "brier": 0.1564365325479167,
-      "log_loss": 0.49644842986192417,
-      "flat_cost_roi": 0.19035870980373815,
+      "n": 7,
+      "wins": 6,
+      "win_rate": 0.8571428571428571,
+      "mean_probability": 0.7369482142857142,
+      "brier": 0.14192227929196433,
+      "log_loss": 0.4636412727994188,
+      "flat_cost_roi": 0.2160021817887227,
       "reliability": [
         {
           "lower_exclusive": 0.6,
@@ -316,9 +316,9 @@
         {
           "lower_exclusive": 0.7,
           "upper_inclusive": 0.8,
-          "n": 5,
-          "mean_probability": 0.743991,
-          "win_rate": 0.8
+          "n": 6,
+          "mean_probability": 0.7476304166666666,
+          "win_rate": 0.8333333333333334
         }
       ],
       "calibration_status": "monitor_only_no_automatic_probability_changes",
@@ -356,23 +356,23 @@
     }
   },
   "model_vs_market": {
-    "n": 76,
-    "model_log_loss": 0.6876335685418032,
-    "market_log_loss": 0.6833751096357376,
-    "log_loss_diff": 0.0042584589060657,
-    "log_loss_diff_se": 0.007352401425437198,
-    "model_accuracy": 0.5131578947368421,
-    "market_accuracy": 0.6052631578947368,
+    "n": 82,
+    "model_log_loss": 0.6890285222651441,
+    "market_log_loss": 0.6860001754715884,
+    "log_loss_diff": 0.003028346793555655,
+    "log_loss_diff_se": 0.00729231204150339,
+    "model_accuracy": 0.524390243902439,
+    "market_accuracy": 0.6097560975609756,
     "disagree_over_5pts": {
-      "n": 12,
-      "model_side_won": 0.25,
-      "model_said": 0.5331,
-      "market_said": 0.4716666666666667
+      "n": 13,
+      "model_side_won": 0.3076923076923077,
+      "model_said": 0.5362230769230769,
+      "market_said": 0.47423076923076923
     },
     "verdict": "too few games to say"
   },
-  "pending_or_ungradable": 1,
+  "pending_or_ungradable": 0,
   "policy": "Delivered primary recommendation only; last pregame publication per event, including NO BET. Not actual trades. No automatic calibration promotion.",
-  "generated_at": "2026-12-01T00:22:34.887888+00:00",
+  "generated_at": "2026-12-01T20:08:23.401539+00:00",
   "records": 212
 }
