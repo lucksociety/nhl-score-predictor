@@ -1,7 +1,7 @@
 {
  "date": "2026-11-30",
- "generatedAt": "2026-12-01T04:34:11Z",
- "source": "api-web.nhle.com schedule + ESPN scoreboard (odds: Draft Kings)",
+ "generatedAt": "2026-12-01T10:08:00Z",
+ "source": "api-web.nhle.com schedule + ESPN scoreboard (odds: DraftKings)",
  "games": [
   {
    "id": 2026020430,
@@ -979,11 +979,24 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-12-01T04:34:12.030845+00:00",
+    "checkedAt": "2026-12-01T10:08:01.817012+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
-      "injuries": [],
+      "injuries": [
+       {
+        "name": "Warren Foegele",
+        "position": "LW",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-11-16T16:53Z"
+       },
+       {
+        "name": "William Eklund",
+        "position": "LW",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-10-15T15:24Z"
+       }
+      ],
       "roster": [
        {
         "id": 8478020,
@@ -2249,7 +2262,7 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-12-01T04:34:12.030845+00:00",
+    "checkedAt": "2026-12-01T10:08:01.817012+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -2394,10 +2407,28 @@
         "updatedAt": "2026-11-26T19:38Z"
        },
        {
+        "name": "Oliver Bjorkstrand",
+        "position": "RW",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-11-21T16:33Z"
+       },
+       {
         "name": "Alberts Smits",
         "position": "D",
         "status": "Injured Reserve",
         "updatedAt": "2026-11-21T16:18Z"
+       },
+       {
+        "name": "Joe Veleno",
+        "position": "C",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-11-20T16:23Z"
+       },
+       {
+        "name": "Igor Shesterkin",
+        "position": "G",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-10-11T21:06Z"
        },
        {
         "name": "Aidan Thompson",
@@ -3580,7 +3611,7 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-12-01T04:34:12.030845+00:00",
+    "checkedAt": "2026-12-01T10:08:01.817012+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -4921,7 +4952,7 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-12-01T04:34:12.030845+00:00",
+    "checkedAt": "2026-12-01T10:08:01.817012+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -5087,6 +5118,12 @@
      "home": {
       "injuries": [
        {
+        "name": "Dylan DeMelo",
+        "position": "D",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-11-19T16:39Z"
+       },
+       {
         "name": "Isak Rosen",
         "position": "RW",
         "status": "Injured Reserve",
@@ -5097,6 +5134,12 @@
         "position": "C",
         "status": "Injured Reserve",
         "updatedAt": "2026-10-23T18:11Z"
+       },
+       {
+        "name": "Nick Bjugstad",
+        "position": "C",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-10-23T16:48Z"
        }
       ],
       "roster": [
@@ -6273,7 +6316,7 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-12-01T04:34:12.030845+00:00",
+    "checkedAt": "2026-12-01T10:08:01.817012+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -6621,8 +6664,12 @@
    "awayName": "Montr\u00e9al Canadiens",
    "homeName": "Utah Mammoth",
    "venue": "Delta Center",
-   "state": "LIVE",
-   "final": null,
+   "state": "OFF",
+   "final": [
+    0,
+    1,
+    "OT"
+   ],
    "espnId": "401892830",
    "odds": {
     "provider": "DraftKings",
@@ -7650,7 +7697,7 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-12-01T04:34:12.030845+00:00",
+    "checkedAt": "2026-12-01T10:08:01.817012+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -7862,6 +7909,12 @@
         "position": "C",
         "status": "Injured Reserve",
         "updatedAt": "2026-11-17T22:14Z"
+       },
+       {
+        "name": "Nate Schmidt",
+        "position": "D",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-11-12T19:30Z"
        },
        {
         "name": "Maveric Lamoureux",
