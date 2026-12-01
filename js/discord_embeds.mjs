@@ -27,6 +27,7 @@ export function gameEmbed(g) {
     `Win: ${g.away} ${pct(g.pAway)} · ${g.home} ${pct(g.pHome)} · P(OT) ${pct(g.pOT)}`,
     `Goalies: ${gk('away')} vs ${gk('home')} · xG ${g.xg[0].toFixed(2)}–${g.xg[1].toFixed(2)}`,
   ];
+  if (g.exactScore) lines.push(`Most likely exact score for forecast winner: ${g.away} ${g.exactScore.away}–${g.exactScore.home} ${g.home} · ${pct(g.exactScore.pScore)} of simulations. Primary score above minimizes average error; exact scores are uncertain.`);
   if (g.availability) lines.push(`Availability checked ${g.availability.checkedAt} · ${g.availability.blockReason || "current injury/roster feeds checked; goalie status above"}`);
   const news=g.availability?.goalieNews;
   if(news){
