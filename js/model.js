@@ -172,6 +172,17 @@
     }
     const cell = (x, y) => { const k = x * 100 + y, c = cnt.get(k) || 0; return { x, y, p: c / n, potGiven: c ? (cntTie.get(k) || 0) / c : NaN, err: EA[Math.min(12, x)] + EH[Math.min(12, y)] }; };
     const top = [...cnt.entries()].filter(([k]) => Math.floor(k / 100) !== k % 100).sort((u, v) => v[1] - u[1]).slice(0, 10).map(([k]) => cell(Math.floor(k / 100), k % 100));
+    // V6-style exact-score objective: maximize joint mass for the forecast winner.
+    // Keep the existing minimum-error score as the primary betting reference.
+    const winnerHome = hw >= n / 2;
+    const modalEntry = [...cnt.entries()].filter(([k]) => winnerHome
+      ? k % 100 > Math.floor(k / 100) : k % 100 < Math.floor(k / 100))
+      .sort((u, v) => v[1] - u[1] || u[0] - v[0])[0];
+    const exactScore = modalEntry ? cell(Math.floor(modalEntry[0] / 100), modalEntry[0] % 100) : null;
+    const scoreConcentration = {
+      top3: top.slice(0, 3).reduce((s, c) => s + c.p, 0),
+      top5: top.slice(0, 5).reduce((s, c) => s + c.p, 0),
+    };
     const pick = cell(best.x, best.y);
     pick.otLabel = pick.potGiven >= OT_LABEL;
     pick.winner = pick.x > pick.y ? 'away' : 'home';
@@ -183,7 +194,7 @@
     const total80=quantile80(totals);
     const margin80=quantile80(margins);
     return {
-      scoreIntervals: {total80,margin80},
+      scoreIntervals: {total80,margin80}, exactScore, scoreConcentration,
       n, ea: sa / n, eh: sh / n, pHome: hw / n, pAway: 1 - hw / n, pOT: ot / n, pOTgoal: ot ? og / ot : 0, enShare: en / (sa + sh),
       distA: Array.from(pa.slice(0, 7)).map((v, i) => i < 6 ? v : Array.from(pa.slice(6)).reduce((s, q) => s + q, 0)),
       distH: Array.from(ph.slice(0, 7)).map((v, i) => i < 6 ? v : Array.from(ph.slice(6)).reduce((s, q) => s + q, 0)),

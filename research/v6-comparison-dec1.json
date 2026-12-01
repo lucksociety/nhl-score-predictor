@@ -1,0 +1,935 @@
+{
+  "n": 3059,
+  "metrics": [
+    "winner_log_loss",
+    "winner_brier",
+    "exact_score_log_loss",
+    "total_rps",
+    "margin_rps",
+    "mean_team_mae",
+    "modal_team_mae",
+    "mae_pick_team_mae",
+    "winner_accuracy",
+    "modal_exact_hits",
+    "mae_pick_exact_hits"
+  ],
+  "production_grid_approximation": {
+    "lo": 0.5,
+    "step": 0.3,
+    "k": 23,
+    "n": 100000,
+    "B": 17
+  },
+  "clipped_games": 0,
+  "periods": {
+    "all": {
+      "production": {
+        "n": 3059,
+        "metrics": {
+          "winner_log_loss": 0.6695588201280472,
+          "winner_brier": 0.2385816399727364,
+          "exact_score_log_loss": 3.6547918309197165,
+          "total_rps": 1.28482791862773,
+          "margin_rps": 1.418785293579129,
+          "mean_team_mae": 1.380056374090422,
+          "modal_team_mae": 1.4151683556717882,
+          "mae_pick_team_mae": 1.3996404053612292,
+          "winner_accuracy": 0.5763321346845375,
+          "modal_exact_hits": 0.07813010787839163,
+          "mae_pick_exact_hits": 0.07126511932003923
+        },
+        "delta": {
+          "winner_log_loss": 0.0,
+          "winner_brier": 0.0,
+          "exact_score_log_loss": 0.0,
+          "total_rps": 0.0,
+          "margin_rps": 0.0,
+          "mean_team_mae": 0.0,
+          "modal_team_mae": 0.0,
+          "mae_pick_team_mae": 0.0,
+          "winner_accuracy": 0.0,
+          "modal_exact_hits": 0.0,
+          "mae_pick_exact_hits": 0.0
+        },
+        "delta_ci95": {
+          "winner_log_loss": [
+            0.0,
+            0.0
+          ],
+          "winner_brier": [
+            0.0,
+            0.0
+          ],
+          "exact_score_log_loss": [
+            0.0,
+            0.0
+          ],
+          "total_rps": [
+            0.0,
+            0.0
+          ],
+          "margin_rps": [
+            0.0,
+            0.0
+          ],
+          "mean_team_mae": [
+            0.0,
+            0.0
+          ],
+          "modal_team_mae": [
+            0.0,
+            0.0
+          ],
+          "mae_pick_team_mae": [
+            0.0,
+            0.0
+          ],
+          "winner_accuracy": [
+            0.0,
+            0.0
+          ],
+          "modal_exact_hits": [
+            0.0,
+            0.0
+          ],
+          "mae_pick_exact_hits": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "v6_full": {
+        "n": 3059,
+        "metrics": {
+          "winner_log_loss": 0.6690946686623123,
+          "winner_brier": 0.23833216688460523,
+          "exact_score_log_loss": 3.6533667748927408,
+          "total_rps": 1.2849211720828717,
+          "margin_rps": 1.4161473422681679,
+          "mean_team_mae": 1.3763859008730324,
+          "modal_team_mae": 1.420725727361883,
+          "mae_pick_team_mae": 1.394736842105263,
+          "winner_accuracy": 0.5779666557698594,
+          "modal_exact_hits": 0.07747629944426283,
+          "mae_pick_exact_hits": 0.06864988558352403
+        },
+        "delta": {
+          "winner_log_loss": -0.00046415146573326776,
+          "winner_brier": -0.0002494730881309506,
+          "exact_score_log_loss": -0.0014250560269631163,
+          "total_rps": 9.325345514531e-05,
+          "margin_rps": -0.0026379513109567555,
+          "mean_team_mae": -0.003670473217391842,
+          "modal_team_mae": 0.005557371690094802,
+          "mae_pick_team_mae": -0.0049035632559660015,
+          "winner_accuracy": 0.0016345210853220007,
+          "modal_exact_hits": -0.0006538084341288003,
+          "mae_pick_exact_hits": -0.002615233736515201
+        },
+        "delta_ci95": {
+          "winner_log_loss": [
+            -0.0038677739090436864,
+            0.0030990512457011645
+          ],
+          "winner_brier": [
+            -0.001882363384048279,
+            0.0014406309141556954
+          ],
+          "exact_score_log_loss": [
+            -0.0070059084785255845,
+            0.003837941027193129
+          ],
+          "total_rps": [
+            -0.003909113931192345,
+            0.004411628134300865
+          ],
+          "margin_rps": [
+            -0.0091023952833726,
+            0.0036980990222514236
+          ],
+          "mean_team_mae": [
+            -0.008143844844890166,
+            0.0006814445894729533
+          ],
+          "modal_team_mae": [
+            -0.005965963363470716,
+            0.016678355099302905
+          ],
+          "mae_pick_team_mae": [
+            -0.019574366817831777,
+            0.009150639367101185
+          ],
+          "winner_accuracy": [
+            -0.011386249770198852,
+            0.014447695861479917
+          ],
+          "modal_exact_hits": [
+            -0.006195987999820893,
+            0.00435923477286744
+          ],
+          "mae_pick_exact_hits": [
+            -0.011305467894433579,
+            0.005332951237202832
+          ]
+        }
+      },
+      "v6_fallback": {
+        "n": 3059,
+        "metrics": {
+          "winner_log_loss": 0.6705441667638412,
+          "winner_brier": 0.23904902355119279,
+          "exact_score_log_loss": 3.6575560633438724,
+          "total_rps": 1.2878285775630327,
+          "margin_rps": 1.4198218616720606,
+          "mean_team_mae": 1.3808988150786123,
+          "modal_team_mae": 1.4226871526642693,
+          "mae_pick_team_mae": 1.3963713631905852,
+          "winner_accuracy": 0.577639751552795,
+          "modal_exact_hits": 0.07453416149068323,
+          "mae_pick_exact_hits": 0.06995750245178163
+        },
+        "delta": {
+          "winner_log_loss": 0.0009853466357936586,
+          "winner_brier": 0.00046738357845709584,
+          "exact_score_log_loss": 0.002764232424149286,
+          "total_rps": 0.003000658935308398,
+          "margin_rps": 0.0010365680929341132,
+          "mean_team_mae": 0.0008424409881893623,
+          "modal_team_mae": 0.007518796992481203,
+          "mae_pick_team_mae": -0.0032690421706440013,
+          "winner_accuracy": 0.0013076168682576005,
+          "modal_exact_hits": -0.0035959463877084014,
+          "mae_pick_exact_hits": -0.0013076168682576005
+        },
+        "delta_ci95": {
+          "winner_log_loss": [
+            -0.0017140430467557156,
+            0.0035720765146907813
+          ],
+          "winner_brier": [
+            -0.0008291813192911657,
+            0.0017005094976849917
+          ],
+          "exact_score_log_loss": [
+            -0.0020704859032015096,
+            0.007595090593627853
+          ],
+          "total_rps": [
+            -0.001470350969435349,
+            0.007427257442611647
+          ],
+          "margin_rps": [
+            -0.00408760806175606,
+            0.0060044259278669515
+          ],
+          "mean_team_mae": [
+            -0.0030123272365429918,
+            0.004543545041136179
+          ],
+          "modal_team_mae": [
+            -0.0026408558511147153,
+            0.01741374652670577
+          ],
+          "mae_pick_team_mae": [
+            -0.016176107146477298,
+            0.010638838954891408
+          ],
+          "winner_accuracy": [
+            -0.00966403258991657,
+            0.01252329467429675
+          ],
+          "modal_exact_hits": [
+            -0.008848090833075774,
+            0.0013149681859049725
+          ],
+          "mae_pick_exact_hits": [
+            -0.008959079463488529,
+            0.006093185984941345
+          ]
+        }
+      }
+    },
+    "20242025": {
+      "production": {
+        "n": 1312,
+        "metrics": {
+          "winner_log_loss": 0.6596389677226854,
+          "winner_brier": 0.23379390519643486,
+          "exact_score_log_loss": 3.6753953418670315,
+          "total_rps": 1.295709937781938,
+          "margin_rps": 1.4247263026047436,
+          "mean_team_mae": 1.38895351081361,
+          "modal_team_mae": 1.4077743902439024,
+          "mae_pick_team_mae": 1.3967225609756098,
+          "winner_accuracy": 0.6028963414634146,
+          "modal_exact_hits": 0.07926829268292683,
+          "mae_pick_exact_hits": 0.06859756097560976
+        },
+        "delta": {
+          "winner_log_loss": 0.0,
+          "winner_brier": 0.0,
+          "exact_score_log_loss": 0.0,
+          "total_rps": 0.0,
+          "margin_rps": 0.0,
+          "mean_team_mae": 0.0,
+          "modal_team_mae": 0.0,
+          "mae_pick_team_mae": 0.0,
+          "winner_accuracy": 0.0,
+          "modal_exact_hits": 0.0,
+          "mae_pick_exact_hits": 0.0
+        },
+        "delta_ci95": {
+          "winner_log_loss": [
+            0.0,
+            0.0
+          ],
+          "winner_brier": [
+            0.0,
+            0.0
+          ],
+          "exact_score_log_loss": [
+            0.0,
+            0.0
+          ],
+          "total_rps": [
+            0.0,
+            0.0
+          ],
+          "margin_rps": [
+            0.0,
+            0.0
+          ],
+          "mean_team_mae": [
+            0.0,
+            0.0
+          ],
+          "modal_team_mae": [
+            0.0,
+            0.0
+          ],
+          "mae_pick_team_mae": [
+            0.0,
+            0.0
+          ],
+          "winner_accuracy": [
+            0.0,
+            0.0
+          ],
+          "modal_exact_hits": [
+            0.0,
+            0.0
+          ],
+          "mae_pick_exact_hits": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "v6_full": {
+        "n": 1312,
+        "metrics": {
+          "winner_log_loss": 0.6569143954918404,
+          "winner_brier": 0.23245961286459244,
+          "exact_score_log_loss": 3.6711380472277844,
+          "total_rps": 1.2959098995901526,
+          "margin_rps": 1.4198340498600523,
+          "mean_team_mae": 1.385249867052641,
+          "modal_team_mae": 1.4092987804878048,
+          "mae_pick_team_mae": 1.3902439024390243,
+          "winner_accuracy": 0.604420731707317,
+          "modal_exact_hits": 0.07545731707317073,
+          "mae_pick_exact_hits": 0.06326219512195122
+        },
+        "delta": {
+          "winner_log_loss": -0.0027245722308460933,
+          "winner_brier": -0.0013342923318425638,
+          "exact_score_log_loss": -0.004257294639235215,
+          "total_rps": 0.00019996180821458244,
+          "margin_rps": -0.004892252744691947,
+          "mean_team_mae": -0.003703643760971127,
+          "modal_team_mae": 0.001524390243902439,
+          "mae_pick_team_mae": -0.0064786585365853655,
+          "winner_accuracy": 0.001524390243902439,
+          "modal_exact_hits": -0.0038109756097560975,
+          "mae_pick_exact_hits": -0.005335365853658537
+        },
+        "delta_ci95": {
+          "winner_log_loss": [
+            -0.007953618626651835,
+            0.00202445175168492
+          ],
+          "winner_brier": [
+            -0.003829592436386329,
+            0.0009921678849089755
+          ],
+          "exact_score_log_loss": [
+            -0.012758341744595404,
+            0.003467965794201504
+          ],
+          "total_rps": [
+            -0.005466185140955504,
+            0.0058943890687606915
+          ],
+          "margin_rps": [
+            -0.015047514581196166,
+            0.004424164302746446
+          ],
+          "mean_team_mae": [
+            -0.010302546157134107,
+            0.00249499377759544
+          ],
+          "modal_team_mae": [
+            -0.016266235793680528,
+            0.01789578302724854
+          ],
+          "mae_pick_team_mae": [
+            -0.026559455549578073,
+            0.012645863570391823
+          ],
+          "winner_accuracy": [
+            -0.018884425480111988,
+            0.02253723396802712
+          ],
+          "modal_exact_hits": [
+            -0.010954072233409023,
+            0.003138674717486646
+          ],
+          "mae_pick_exact_hits": [
+            -0.016238859256341984,
+            0.006065107110363641
+          ]
+        }
+      },
+      "v6_fallback": {
+        "n": 1312,
+        "metrics": {
+          "winner_log_loss": 0.6600515798774649,
+          "winner_brier": 0.233988598002493,
+          "exact_score_log_loss": 3.6781600071955056,
+          "total_rps": 1.2992032708334629,
+          "margin_rps": 1.4265836034401569,
+          "mean_team_mae": 1.3929492798218857,
+          "modal_team_mae": 1.4169207317073171,
+          "mae_pick_team_mae": 1.3913871951219512,
+          "winner_accuracy": 0.6067073170731707,
+          "modal_exact_hits": 0.07545731707317073,
+          "mae_pick_exact_hits": 0.06478658536585366
+        },
+        "delta": {
+          "winner_log_loss": 0.0004126121547789073,
+          "winner_brier": 0.00019469280605819198,
+          "exact_score_log_loss": 0.0027646653284744446,
+          "total_rps": 0.003493333051526693,
+          "margin_rps": 0.0018573008354131337,
+          "mean_team_mae": 0.003995769008273985,
+          "modal_team_mae": 0.009146341463414634,
+          "mae_pick_team_mae": -0.005335365853658537,
+          "winner_accuracy": 0.0038109756097560975,
+          "modal_exact_hits": -0.0038109756097560975,
+          "mae_pick_exact_hits": -0.0038109756097560975
+        },
+        "delta_ci95": {
+          "winner_log_loss": [
+            -0.0035734045046004605,
+            0.004088658221265631
+          ],
+          "winner_brier": [
+            -0.001729875128298758,
+            0.001937241196050213
+          ],
+          "exact_score_log_loss": [
+            -0.005383769588132022,
+            0.010552627855846814
+          ],
+          "total_rps": [
+            -0.0036292390715501307,
+            0.010493931107382762
+          ],
+          "margin_rps": [
+            -0.005788131262052772,
+            0.008881061590307306
+          ],
+          "mean_team_mae": [
+            -0.0017289748316129496,
+            0.009599327216198689
+          ],
+          "modal_team_mae": [
+            -0.0038884995467977435,
+            0.023508244206773613
+          ],
+          "mae_pick_team_mae": [
+            -0.023905366335556844,
+            0.013701986191540238
+          ],
+          "winner_accuracy": [
+            -0.01055429011787893,
+            0.018059474620059496
+          ],
+          "modal_exact_hits": [
+            -0.009924973708762524,
+            0.001547418943154255
+          ],
+          "mae_pick_exact_hits": [
+            -0.01495503881251665,
+            0.007725448282776199
+          ]
+        }
+      }
+    },
+    "20252026": {
+      "production": {
+        "n": 1312,
+        "metrics": {
+          "winner_log_loss": 0.681848356150466,
+          "winner_brier": 0.24457675008674987,
+          "exact_score_log_loss": 3.6388476806465686,
+          "total_rps": 1.2746428973174846,
+          "margin_rps": 1.4211834226317255,
+          "mean_team_mae": 1.3714970463476222,
+          "modal_team_mae": 1.4195884146341464,
+          "mae_pick_team_mae": 1.4066310975609757,
+          "winner_accuracy": 0.5396341463414634,
+          "modal_exact_hits": 0.07774390243902439,
+          "mae_pick_exact_hits": 0.07240853658536585
+        },
+        "delta": {
+          "winner_log_loss": 0.0,
+          "winner_brier": 0.0,
+          "exact_score_log_loss": 0.0,
+          "total_rps": 0.0,
+          "margin_rps": 0.0,
+          "mean_team_mae": 0.0,
+          "modal_team_mae": 0.0,
+          "mae_pick_team_mae": 0.0,
+          "winner_accuracy": 0.0,
+          "modal_exact_hits": 0.0,
+          "mae_pick_exact_hits": 0.0
+        },
+        "delta_ci95": {
+          "winner_log_loss": [
+            0.0,
+            0.0
+          ],
+          "winner_brier": [
+            0.0,
+            0.0
+          ],
+          "exact_score_log_loss": [
+            0.0,
+            0.0
+          ],
+          "total_rps": [
+            0.0,
+            0.0
+          ],
+          "margin_rps": [
+            0.0,
+            0.0
+          ],
+          "mean_team_mae": [
+            0.0,
+            0.0
+          ],
+          "modal_team_mae": [
+            0.0,
+            0.0
+          ],
+          "mae_pick_team_mae": [
+            0.0,
+            0.0
+          ],
+          "winner_accuracy": [
+            0.0,
+            0.0
+          ],
+          "modal_exact_hits": [
+            0.0,
+            0.0
+          ],
+          "mae_pick_exact_hits": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "v6_full": {
+        "n": 1312,
+        "metrics": {
+          "winner_log_loss": 0.6844694957537177,
+          "winner_brier": 0.2457689957277034,
+          "exact_score_log_loss": 3.641351432741512,
+          "total_rps": 1.2759785209966645,
+          "margin_rps": 1.4214620635379782,
+          "mean_team_mae": 1.3685968040509304,
+          "modal_team_mae": 1.4310213414634145,
+          "mae_pick_team_mae": 1.4092987804878048,
+          "winner_accuracy": 0.5388719512195121,
+          "modal_exact_hits": 0.07317073170731707,
+          "mae_pick_exact_hits": 0.07317073170731707
+        },
+        "delta": {
+          "winner_log_loss": 0.002621139603252584,
+          "winner_brier": 0.0011922456409534073,
+          "exact_score_log_loss": 0.0025037520949309795,
+          "total_rps": 0.0013356236791773129,
+          "margin_rps": 0.00027864090625130726,
+          "mean_team_mae": -0.002900242296694389,
+          "modal_team_mae": 0.011432926829268292,
+          "mae_pick_team_mae": 0.0026676829268292685,
+          "winner_accuracy": -0.0007621951219512195,
+          "modal_exact_hits": -0.004573170731707317,
+          "mae_pick_exact_hits": 0.0007621951219512195
+        },
+        "delta_ci95": {
+          "winner_log_loss": [
+            -0.002783932946707571,
+            0.00760877314903858
+          ],
+          "winner_brier": [
+            -0.0014613307821339603,
+            0.0036247435312001617
+          ],
+          "exact_score_log_loss": [
+            -0.006640373698995044,
+            0.01087516618645293
+          ],
+          "total_rps": [
+            -0.005562963104918935,
+            0.008467194721805795
+          ],
+          "margin_rps": [
+            -0.00950049536075629,
+            0.010448005948336352
+          ],
+          "mean_team_mae": [
+            -0.010142837946338442,
+            0.003852230017407836
+          ],
+          "modal_team_mae": [
+            -0.006645385125402958,
+            0.028408583180469946
+          ],
+          "mae_pick_team_mae": [
+            -0.021699897581604333,
+            0.023631062962642894
+          ],
+          "winner_accuracy": [
+            -0.020474093300015185,
+            0.020241736063129567
+          ],
+          "modal_exact_hits": [
+            -0.0130186667713157,
+            0.0038138825324180014
+          ],
+          "mae_pick_exact_hits": [
+            -0.012030075187969926,
+            0.013492414228389598
+          ]
+        }
+      },
+      "v6_fallback": {
+        "n": 1312,
+        "metrics": {
+          "winner_log_loss": 0.6837467023288634,
+          "winner_brier": 0.24547346488469818,
+          "exact_score_log_loss": 3.641692485172903,
+          "total_rps": 1.2767033776461263,
+          "margin_rps": 1.4215993243226774,
+          "mean_team_mae": 1.3695768848953869,
+          "modal_team_mae": 1.428734756097561,
+          "mae_pick_team_mae": 1.4024390243902438,
+          "winner_accuracy": 0.5396341463414634,
+          "modal_exact_hits": 0.0701219512195122,
+          "mae_pick_exact_hits": 0.07469512195121951
+        },
+        "delta": {
+          "winner_log_loss": 0.0018983461783981484,
+          "winner_brier": 0.0008967147979485172,
+          "exact_score_log_loss": 0.0028448045263342455,
+          "total_rps": 0.0020604803286394897,
+          "margin_rps": 0.0004159016909514053,
+          "mean_team_mae": -0.0019201614522378135,
+          "modal_team_mae": 0.009146341463414634,
+          "mae_pick_team_mae": -0.004192073170731708,
+          "winner_accuracy": 0.0,
+          "modal_exact_hits": -0.007621951219512195,
+          "mae_pick_exact_hits": 0.0022865853658536584
+        },
+        "delta_ci95": {
+          "winner_log_loss": [
+            -0.00198306957105253,
+            0.005569728767780029
+          ],
+          "winner_brier": [
+            -0.000996095865779179,
+            0.00264346048984492
+          ],
+          "exact_score_log_loss": [
+            -0.0036482799781488305,
+            0.009451869367119066
+          ],
+          "total_rps": [
+            -0.0038899143323923146,
+            0.008476474663134873
+          ],
+          "margin_rps": [
+            -0.007320029837380298,
+            0.007893805787492315
+          ],
+          "mean_team_mae": [
+            -0.00755551496741191,
+            0.0032620146733015167
+          ],
+          "modal_team_mae": [
+            -0.008604002173059204,
+            0.026326940921744486
+          ],
+          "mae_pick_team_mae": [
+            -0.024039494280223804,
+            0.015219607784993426
+          ],
+          "winner_accuracy": [
+            -0.018777974270858477,
+            0.01964844784749306
+          ],
+          "modal_exact_hits": [
+            -0.01698867129182401,
+            0.0015600624024961
+          ],
+          "mae_pick_exact_hits": [
+            -0.008400641025641026,
+            0.013467021751988687
+          ]
+        }
+      }
+    },
+    "20262027": {
+      "production": {
+        "n": 435,
+        "metrics": {
+          "winner_log_loss": 0.6624116364370619,
+          "winner_brier": 0.23494008493117605,
+          "exact_score_log_loss": 3.6407387706794485,
+          "total_rps": 1.282725709038557,
+          "margin_rps": 1.3936336863179242,
+          "mean_team_mae": 1.3790375111426574,
+          "modal_team_mae": 1.4241379310344828,
+          "mae_pick_team_mae": 1.3873563218390805,
+          "winner_accuracy": 0.6068965517241379,
+          "modal_exact_hits": 0.07586206896551724,
+          "mae_pick_exact_hits": 0.07586206896551724
+        },
+        "delta": {
+          "winner_log_loss": 0.0,
+          "winner_brier": 0.0,
+          "exact_score_log_loss": 0.0,
+          "total_rps": 0.0,
+          "margin_rps": 0.0,
+          "mean_team_mae": 0.0,
+          "modal_team_mae": 0.0,
+          "mae_pick_team_mae": 0.0,
+          "winner_accuracy": 0.0,
+          "modal_exact_hits": 0.0,
+          "mae_pick_exact_hits": 0.0
+        },
+        "delta_ci95": {
+          "winner_log_loss": [
+            0.0,
+            0.0
+          ],
+          "winner_brier": [
+            0.0,
+            0.0
+          ],
+          "exact_score_log_loss": [
+            0.0,
+            0.0
+          ],
+          "total_rps": [
+            0.0,
+            0.0
+          ],
+          "margin_rps": [
+            0.0,
+            0.0
+          ],
+          "mean_team_mae": [
+            0.0,
+            0.0
+          ],
+          "modal_team_mae": [
+            0.0,
+            0.0
+          ],
+          "mae_pick_team_mae": [
+            0.0,
+            0.0
+          ],
+          "winner_accuracy": [
+            0.0,
+            0.0
+          ],
+          "modal_exact_hits": [
+            0.0,
+            0.0
+          ],
+          "mae_pick_exact_hits": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "v6_full": {
+        "n": 435,
+        "metrics": {
+          "winner_log_loss": 0.6594596002847041,
+          "winner_brier": 0.23361417017681718,
+          "exact_score_log_loss": 3.636006360177484,
+          "total_rps": 1.2787500174519637,
+          "margin_rps": 1.388998205103712,
+          "mean_team_mae": 1.3731439960522098,
+          "modal_team_mae": 1.4241379310344828,
+          "mae_pick_team_mae": 1.3643678160919541,
+          "winner_accuracy": 0.6160919540229886,
+          "modal_exact_hits": 0.09655172413793103,
+          "mae_pick_exact_hits": 0.07126436781609195
+        },
+        "delta": {
+          "winner_log_loss": -0.002952036152357189,
+          "winner_brier": -0.0013259147543586273,
+          "exact_score_log_loss": -0.004732410501961,
+          "total_rps": -0.00397569158659463,
+          "margin_rps": -0.004635481214212848,
+          "mean_team_mae": -0.005893515090447072,
+          "modal_team_mae": 0.0,
+          "mae_pick_team_mae": -0.022988505747126436,
+          "winner_accuracy": 0.009195402298850575,
+          "modal_exact_hits": 0.020689655172413793,
+          "mae_pick_exact_hits": -0.004597701149425287
+        },
+        "delta_ci95": {
+          "winner_log_loss": [
+            -0.01018542658772805,
+            0.0044213021740840625
+          ],
+          "winner_brier": [
+            -0.004854765611272243,
+            0.0021743674077415644
+          ],
+          "exact_score_log_loss": [
+            -0.01619849750364259,
+            0.008067148144369754
+          ],
+          "total_rps": [
+            -0.015137258651959432,
+            0.006386788270594953
+          ],
+          "margin_rps": [
+            -0.018316555922516232,
+            0.009620710415617307
+          ],
+          "mean_team_mae": [
+            -0.01678274789735209,
+            0.005652238153057617
+          ],
+          "modal_team_mae": [
+            -0.03160270880361174,
+            0.02986875965002573
+          ],
+          "mae_pick_team_mae": [
+            -0.0649379042084544,
+            0.02223588342440801
+          ],
+          "winner_accuracy": [
+            -0.02303285327881894,
+            0.044880965090210244
+          ],
+          "modal_exact_hits": [
+            0.0028888888888888888,
+            0.04015793275545048
+          ],
+          "mae_pick_exact_hits": [
+            -0.02742223036003392,
+            0.019967172052600592
+          ]
+        }
+      },
+      "v6_fallback": {
+        "n": 435,
+        "metrics": {
+          "winner_log_loss": 0.6623707123583583,
+          "winner_brier": 0.2349350265174826,
+          "exact_score_log_loss": 3.643258684555224,
+          "total_rps": 1.2870760826669034,
+          "margin_rps": 1.394066835931018,
+          "mean_team_mae": 1.3787014878538109,
+          "modal_team_mae": 1.42183908045977,
+          "mae_pick_team_mae": 1.393103448275862,
+          "winner_accuracy": 0.6045977011494252,
+          "modal_exact_hits": 0.08505747126436781,
+          "mae_pick_exact_hits": 0.07126436781609195
+        },
+        "delta": {
+          "winner_log_loss": -4.092407870229134e-05,
+          "winner_brier": -5.058413693212886e-06,
+          "exact_score_log_loss": 0.0025199138757785334,
+          "total_rps": 0.004350373628345616,
+          "margin_rps": 0.00043314961309235577,
+          "mean_team_mae": -0.0003360232888464765,
+          "modal_team_mae": -0.0022988505747126436,
+          "mae_pick_team_mae": 0.005747126436781609,
+          "winner_accuracy": -0.0022988505747126436,
+          "modal_exact_hits": 0.009195402298850575,
+          "mae_pick_exact_hits": -0.004597701149425287
+        },
+        "delta_ci95": {
+          "winner_log_loss": [
+            -0.007324525098732209,
+            0.007444591814979928
+          ],
+          "winner_brier": [
+            -0.003425659497466228,
+            0.003542581575708741
+          ],
+          "exact_score_log_loss": [
+            -0.010205365744853487,
+            0.015293436527329318
+          ],
+          "total_rps": [
+            -0.009050791216756355,
+            0.017306749454360598
+          ],
+          "margin_rps": [
+            -0.012187959381296416,
+            0.013965940123583641
+          ],
+          "mean_team_mae": [
+            -0.010349622057265407,
+            0.01008417310381555
+          ],
+          "modal_team_mae": [
+            -0.028665407169652893,
+            0.02288153336632531
+          ],
+          "mae_pick_team_mae": [
+            -0.0343574232690935,
+            0.04420704531169647
+          ],
+          "winner_accuracy": [
+            -0.029762580615859752,
+            0.027065480114260593
+          ],
+          "modal_exact_hits": [
+            -0.003976035288176251,
+            0.02463585235836174
+          ],
+          "mae_pick_exact_hits": [
+            -0.026288437176091212,
+            0.016447139627890798
+          ]
+        }
+      }
+    }
+  },
+  "limits": "Exploratory previously inspected seasons; production score probabilities interpolated from 100k-draw rate-grid cells. Both use actual starters; V6 full has additional actual-lineup information. No live ROI claim."
+}

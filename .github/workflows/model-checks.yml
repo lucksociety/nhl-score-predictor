@@ -33,12 +33,14 @@ jobs:
           node tests/simulator-grid.test.js
           node tests/simulator-settings.test.js
           node tests/score-intervals.test.js
+          node tests/exact-score.test.mjs
           node tests/score-fit-best-bet.test.js
           node tests/browser-scripts-parse.test.js
       - name: Prospective evaluation regressions
         run: |
           python3 -m unittest discover -s scripts -p test_model_learning.py
           python3 -m unittest discover -s scripts -p test_bet_learning.py
+          python3 -m unittest discover -s scripts -p test_exact_score_learning.py
       - name: Evergreen data and reconciliation regressions
         run: python3 -m unittest discover -s scripts -p test_evergreen.py
 
