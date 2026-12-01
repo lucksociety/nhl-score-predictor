@@ -1,7 +1,7 @@
 {
  "date": "2026-11-29",
- "generatedAt": "2026-11-30T08:48:43Z",
- "source": "api-web.nhle.com schedule + ESPN scoreboard (odds: DraftKings)",
+ "generatedAt": "2026-12-01T04:34:10Z",
+ "source": "api-web.nhle.com schedule + ESPN scoreboard (odds: Draft Kings)",
  "games": [
   {
    "id": 2026020428,
@@ -996,7 +996,7 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-11-30T08:48:45.248209+00:00",
+    "checkedAt": "2026-12-01T04:34:12.030845+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -1005,7 +1005,7 @@
         "name": "Danila Yurov",
         "position": "RW",
         "status": "Out",
-        "updatedAt": "2026-11-29T18:49Z"
+        "updatedAt": "2026-11-30T16:28Z"
        },
        {
         "name": "Olli Maatta",
@@ -1065,6 +1065,11 @@
         "id": 8477446,
         "position": "C",
         "name": "Michael McCarron"
+       },
+       {
+        "id": 8475752,
+        "position": "C",
+        "name": "Tyler Pitlick"
        },
        {
         "id": 8485702,
@@ -1149,13 +1154,7 @@
         "name": "Tyler Bertuzzi",
         "position": "LW",
         "status": "Out",
-        "updatedAt": "2026-11-29T17:39Z"
-       },
-       {
-        "name": "Jordan Greenway",
-        "position": "LW",
-        "status": "Out",
-        "updatedAt": "2026-11-29T17:37Z"
+        "updatedAt": "2026-12-01T00:20Z"
        },
        {
         "name": "Patrick Kane",
@@ -1312,7 +1311,7 @@
     },
     "problems": [],
     "skaterNote": null,
-    "blockReason": "MIN recent skater absences not individually modeled: Danila Yurov; CHI recent skater absences not individually modeled: Tyler Bertuzzi, Jordan Greenway"
+    "blockReason": "MIN recent skater absences not individually modeled: Danila Yurov; CHI recent skater absences not individually modeled: Tyler Bertuzzi"
    }
   },
   {
@@ -2294,11 +2293,17 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-11-30T08:48:45.248209+00:00",
+    "checkedAt": "2026-12-01T04:34:12.030845+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
       "injuries": [
+       {
+        "name": "Filip Chytil",
+        "position": "C",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-11-30T16:06Z"
+       },
        {
         "name": "Elias N. Pettersson",
         "position": "D",
@@ -2306,22 +2311,10 @@
         "updatedAt": "2026-11-30T02:53Z"
        },
        {
-        "name": "Filip Chytil",
-        "position": "C",
-        "status": "Out",
-        "updatedAt": "2026-11-29T19:50Z"
-       },
-       {
         "name": "Elias Pettersson",
         "position": "C",
         "status": "Injured Reserve",
         "updatedAt": "2026-11-28T16:05Z"
-       },
-       {
-        "name": "Brendan Gallagher",
-        "position": "RW",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-11-21T17:13Z"
        },
        {
         "name": "Guillaume Brisebois",
@@ -2334,12 +2327,6 @@
         "position": "LW",
         "status": "Injured Reserve",
         "updatedAt": "2026-09-29T17:03Z"
-       },
-       {
-        "name": "Thatcher Demko",
-        "position": "G",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-09-28T17:58Z"
        }
       ],
       "roster": [
@@ -2444,6 +2431,11 @@
         "name": "Filip Hronek"
        },
        {
+        "id": 8483467,
+        "position": "D",
+        "name": "Kirill Kudryavtsev"
+       },
+       {
         "id": 8476467,
         "position": "D",
         "name": "Jamie Oleksiak"
@@ -2485,17 +2477,22 @@
        {
         "name": "Elias Lindholm",
         "position": "C",
-        "status": "Day-To-Day",
-        "updatedAt": "2026-11-30T00:13Z"
+        "status": "Injured Reserve",
+        "updatedAt": "2026-11-30T17:34Z"
        },
        {
         "name": "David Pastrnak",
         "position": "RW",
-        "status": "Out",
-        "updatedAt": "2026-11-28T16:55Z"
+        "status": "Injured Reserve",
+        "updatedAt": "2026-11-30T15:47Z"
        }
       ],
       "roster": [
+       {
+        "id": 8482213,
+        "position": "C",
+        "name": "Riley Duran"
+       },
        {
         "id": 8479987,
         "position": "C",
@@ -2616,7 +2613,7 @@
     },
     "problems": [],
     "skaterNote": null,
-    "blockReason": "VAN recent skater absences not individually modeled: Filip Chytil"
+    "blockReason": "VAN recent skater absences not individually modeled: Filip Chytil; BOS recent skater absences not individually modeled: Elias Lindholm, David Pastrnak"
    }
   }
  ]

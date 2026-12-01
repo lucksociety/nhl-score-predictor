@@ -1,7 +1,7 @@
 {
  "date": "2026-12-01",
- "generatedAt": "2026-11-30T08:48:45Z",
- "source": "api-web.nhle.com schedule + ESPN scoreboard (odds: none)",
+ "generatedAt": "2026-12-01T04:34:12Z",
+ "source": "api-web.nhle.com schedule + ESPN scoreboard (odds: Draft Kings)",
  "games": [
   {
    "id": 2026020436,
@@ -14,7 +14,17 @@
    "state": "FUT",
    "final": null,
    "espnId": "401892831",
-   "odds": null,
+   "odds": {
+    "provider": "Draft Kings",
+    "details": "DET -162",
+    "mlAway": 136.0,
+    "mlHome": -162.0,
+    "total": 5.5,
+    "over": -115.0,
+    "under": -105.0,
+    "mlAwayOpen": 136.0,
+    "mlHomeOpen": -162.0
+   },
    "goalies": {
     "away": {
      "name": "Dustin Wolf",
@@ -22,7 +32,10 @@
     },
     "home": {
      "name": "Daniil Tarasov",
-     "status": "Expected"
+     "status": "Confirmed",
+     "source": "RotoWire",
+     "sourceUrl": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-01&refresh=1796099653",
+     "checkedAt": "2026-12-01T04:34:13.094357+00:00"
     }
    },
    "market": {
@@ -45,8 +58,8 @@
       "status": "open",
       "periodType": null,
       "ask": 0.43,
-      "bid": 0.41,
-      "volume": null,
+      "bid": 0.42,
+      "volume": 3044.4871089999997,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -59,9 +72,9 @@
       "tokenId": "39699718404993180908820654287756472947931332887285707702154768194486139213752",
       "status": "open",
       "periodType": null,
-      "ask": 0.59,
+      "ask": 0.58,
       "bid": 0.57,
-      "volume": null,
+      "volume": 3044.4871089999997,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -79,7 +92,7 @@
       "tokenId": "111697496514504050031584121511371049075411511313938839987177828902614556188819",
       "status": "open",
       "periodType": null,
-      "ask": 0.79,
+      "ask": 0.76,
       "bid": 0.75,
       "volume": null,
       "fee": {
@@ -98,7 +111,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.25,
-      "bid": 0.21,
+      "bid": 0.24,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -115,7 +128,7 @@
       "tokenId": "111550630410881027221711742087763521506602280274750530320294415315560951528262",
       "status": "open",
       "periodType": null,
-      "ask": 0.53,
+      "ask": 0.52,
       "bid": 0.51,
       "volume": null,
       "fee": {
@@ -134,7 +147,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.49,
-      "bid": 0.47,
+      "bid": 0.48,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -151,8 +164,8 @@
       "tokenId": "110951197462919542688347506687770508105582824870885347336774748713724233618952",
       "status": "open",
       "periodType": null,
-      "ask": 0.55,
-      "bid": 0.25,
+      "ask": 0.42,
+      "bid": 0.41,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -169,8 +182,8 @@
       "tokenId": "24979163789408968520694602958856006613253007874110400311120023931641368969886",
       "status": "open",
       "periodType": null,
-      "ask": 0.75,
-      "bid": 0.45,
+      "ask": 0.59,
+      "bid": 0.58,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -187,7 +200,7 @@
       "tokenId": "42862337977165045633391504851999385222215207238370097490990794529741578699751",
       "status": "open",
       "periodType": null,
-      "ask": 0.31,
+      "ask": 0.22,
       "bid": 0.18,
       "volume": null,
       "fee": {
@@ -206,7 +219,367 @@
       "status": "open",
       "periodType": null,
       "ask": 0.82,
+      "bid": 0.78,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "DET -1.5",
+      "includesOTSO": true,
+      "team": "DET",
+      "line": -1.5,
+      "marketId": "POLY-7477632-0",
+      "tokenId": "114308294747582078893303469359875252980355382141748295941690887797074657926891",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.36,
+      "bid": 0.34,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "CGY +1.5",
+      "includesOTSO": true,
+      "team": "CGY",
+      "line": 1.5,
+      "marketId": "POLY-7477632-1",
+      "tokenId": "58108795054992113565468780001054848623077736164003414168611960327989203124430",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.66,
+      "bid": 0.64,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "DET -3.5",
+      "includesOTSO": true,
+      "team": "DET",
+      "line": -3.5,
+      "marketId": "POLY-7477633-0",
+      "tokenId": "7429796288227413970097082870277580921676201952700972149435042873896137867699",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.27,
+      "bid": 0.03,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "CGY +3.5",
+      "includesOTSO": true,
+      "team": "CGY",
+      "line": 3.5,
+      "marketId": "POLY-7477633-1",
+      "tokenId": "100262938246814406796421415718349676212883783226521441198004140711128514318571",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.97,
+      "bid": 0.73,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "DET -2.5",
+      "includesOTSO": true,
+      "team": "DET",
+      "line": -2.5,
+      "marketId": "POLY-7477634-0",
+      "tokenId": "72860578324543580000202541679929403610279775397188329796585153780797894783224",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.24,
+      "bid": 0.22,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "CGY +2.5",
+      "includesOTSO": true,
+      "team": "CGY",
+      "line": 2.5,
+      "marketId": "POLY-7477634-1",
+      "tokenId": "109641071587789013444636791152068919972415498866371136729351554783691852769568",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.78,
+      "bid": 0.76,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "CGY -1.5",
+      "includesOTSO": true,
+      "team": "CGY",
+      "line": -1.5,
+      "marketId": "POLY-7477635-0",
+      "tokenId": "57121998441310104058053605613545562192723912647436891369433222071858013739141",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.22,
+      "bid": 0.21,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "DET +1.5",
+      "includesOTSO": true,
+      "team": "DET",
+      "line": 1.5,
+      "marketId": "POLY-7477635-1",
+      "tokenId": "22014994942294951330488015945990853026645782678515009798709412248794417558858",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.79,
+      "bid": 0.78,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "CGY -3.5",
+      "includesOTSO": true,
+      "team": "CGY",
+      "line": -3.5,
+      "marketId": "POLY-7477636-0",
+      "tokenId": "67900909147396494038608048037590544025976350305166712919375602409165036436083",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.31,
+      "bid": 0.05,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "DET +3.5",
+      "includesOTSO": true,
+      "team": "DET",
+      "line": 3.5,
+      "marketId": "POLY-7477636-1",
+      "tokenId": "41293958810765485534995455309163393786655080289893574381249845386102991323203",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.95,
       "bid": 0.69,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "CGY -2.5",
+      "includesOTSO": true,
+      "team": "CGY",
+      "line": -2.5,
+      "marketId": "POLY-7477637-0",
+      "tokenId": "44311703068704089101117270963706590899967620478769146887493211077905678992395",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.14,
+      "bid": 0.13,
+      "volume": 5.68,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "DET +2.5",
+      "includesOTSO": true,
+      "team": "DET",
+      "line": 2.5,
+      "marketId": "POLY-7477637-1",
+      "tokenId": "55631860549638843408415393751733741745854944334134798983794481258203659529501",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.87,
+      "bid": 0.86,
+      "volume": 5.68,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 2.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 2.5,
+      "marketId": "POLY-7477638-0",
+      "tokenId": "55066644031401517910687596394925150805754604162573344150674484829511295040574",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.97,
+      "bid": 0.92,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 2.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 2.5,
+      "marketId": "POLY-7477638-1",
+      "tokenId": "90985683096033962215742132331666537940629789736677695372423023159853149441633",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.08,
+      "bid": 0.03,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 3.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 3.5,
+      "marketId": "POLY-7477639-0",
+      "tokenId": "72664471802798362641920936397965462900584893727540295597927220717461780911400",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.83,
+      "bid": 0.81,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 3.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 3.5,
+      "marketId": "POLY-7477639-1",
+      "tokenId": "99450144972227597164454962939384844714145902263660840277200286258076192526335",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.19,
+      "bid": 0.17,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 8.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 8.5,
+      "marketId": "POLY-7477640-0",
+      "tokenId": "1172175518392792082895754993900021724796775427317781780793965889887359204378",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.16,
+      "bid": 0.14,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 8.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 8.5,
+      "marketId": "POLY-7477640-1",
+      "tokenId": "13882362077707863288939435789280013898548565268334854261772053477169235444170",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.86,
+      "bid": 0.84,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 9.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 9.5,
+      "marketId": "POLY-7477641-0",
+      "tokenId": "45429890568782103144659650616219296665484536322415849300927992674750527723603",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.09,
+      "bid": 0.06,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 9.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 9.5,
+      "marketId": "POLY-7477641-1",
+      "tokenId": "17393474930505159260687528387177677228177816474075703775282363170967475790033",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.94,
+      "bid": 0.91,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -215,26 +588,26 @@
      }
     ],
     "extraIncludesOTSO": true,
-    "fetchedAt": "2026-11-30T08:48:43Z",
+    "fetchedAt": "2026-12-01T04:34:10Z",
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-11-30T08:48:45.248209+00:00",
+    "checkedAt": "2026-12-01T04:34:12.030845+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
       "injuries": [
        {
+        "name": "Jonathan Huberdeau",
+        "position": "LW",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-11-30T20:58Z"
+       },
+       {
         "name": "Brennan Othmann",
         "position": "LW",
         "status": "Out",
         "updatedAt": "2026-11-28T17:26Z"
-       },
-       {
-        "name": "Jonathan Huberdeau",
-        "position": "LW",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-11-19T04:00Z"
        },
        {
         "name": "Kevin Bahl",
@@ -371,20 +744,14 @@
        {
         "name": "William Wallinder",
         "position": "D",
-        "status": "Day-To-Day",
-        "updatedAt": "2026-11-29T14:03Z"
+        "status": "Out",
+        "updatedAt": "2026-11-30T17:48Z"
        },
        {
         "name": "Sam Montembeault",
         "position": "G",
         "status": "Injured Reserve",
         "updatedAt": "2026-11-23T02:02Z"
-       },
-       {
-        "name": "Simon Edvinsson",
-        "position": "D",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-10-14T15:15Z"
        }
       ],
       "roster": [
@@ -513,9 +880,9 @@
     },
     "problems": [],
     "goalieNews": {
-     "checkedAt": "2026-11-30T08:48:46.218036+00:00",
+     "checkedAt": "2026-12-01T04:34:13.094357+00:00",
      "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-01&refresh=1796028526",
+     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-01&refresh=1796099653",
      "status": "available",
      "sides": {
       "away": {
@@ -526,26 +893,26 @@
       },
       "home": {
        "name": "Daniil Tarasov",
-       "status": "Expected",
-       "resolution": "agrees",
+       "status": "Confirmed",
+       "resolution": "confirmed",
        "playerId": 8480193
       }
      }
     },
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
-     "dataThrough": "2026-11-29",
+     "dataThrough": "2026-11-30",
      "baseGoals": [
-      2.6615,
-      3.3395
+      2.6665,
+      3.3433
      ],
      "adjustedGoals": [
-      2.6558157381495335,
-      3.332037097695842
+      2.662280671134877,
+      3.321317726533566
      ],
      "featureDelta": [
-      -0.07045646253415871,
-      -0.07297550228098174
+      -0.07044631685699121,
+      -0.197725650600027
      ],
      "priorOnlyPlayers": {
       "away": [],
@@ -648,18 +1015,18 @@
        ],
        "absences": [
         {
-         "name": "Brennan Othmann",
-         "id": 8482747,
-         "status": "Out",
-         "baselineParticipation": 0.2638,
-         "productionAbovePositionMean": -0.158
-        },
-        {
          "name": "Jonathan Huberdeau",
          "id": 8476456,
          "status": "Injured Reserve",
          "baselineParticipation": 0.0793,
-         "productionAbovePositionMean": 0.0731
+         "productionAbovePositionMean": 0.0732
+        },
+        {
+         "name": "Brennan Othmann",
+         "id": 8482747,
+         "status": "Out",
+         "baselineParticipation": 0.2638,
+         "productionAbovePositionMean": -0.1579
         },
         {
          "name": "Kevin Bahl",
@@ -748,11 +1115,6 @@
          "name": "Ben Chiarot"
         },
         {
-         "id": 8482171,
-         "position": "D",
-         "name": "William Wallinder"
-        },
-        {
          "id": 8481607,
          "position": "D",
          "name": "Albert Johansson"
@@ -761,22 +1123,20 @@
          "id": 8483679,
          "position": "D",
          "name": "Anton Johansson"
+        },
+        {
+         "id": 8477971,
+         "position": "D",
+         "name": "Andreas Englund"
         }
        ],
        "absences": [
         {
          "name": "William Wallinder",
          "id": 8482171,
-         "status": "Day-To-Day",
+         "status": "Out",
          "baselineParticipation": 0.4756,
          "productionAbovePositionMean": 0.0186
-        },
-        {
-         "name": "Simon Edvinsson",
-         "id": 8482762,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.1838,
-         "productionAbovePositionMean": 0.0254
         }
        ]
       }
@@ -785,30 +1145,23 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.3847,
-        2.9922
-       ]
-      },
-      {
-       "label": "DET questionable skaters OUT",
-       "rates": [
-        2.3809302475705056,
-        2.9725132811454373
+        2.3892,
+        2.9956
        ]
       }
      ]
     },
     "skaterModelStatus": "adjusted",
-    "skaterCheckedAt": "2026-11-30T08:48:48.340411+00:00",
+    "skaterCheckedAt": "2026-12-01T04:34:20.028895+00:00",
     "skaterNote": null,
     "blockReason": null
    },
    "v4": {
     "version": "v4.2-independent-goalie-xga-skater-v1",
-    "la": 2.6558,
-    "lh": 3.332,
-    "ra": 2.3796,
-    "rh": 2.9855,
+    "la": 2.6623,
+    "lh": 3.3213,
+    "ra": 2.3854,
+    "rh": 2.9759,
     "sim": {
      "pull3": 0.4
     },
@@ -816,15 +1169,15 @@
      {
       "label": "legacy team-shot-share goalie proxy",
       "rates": [
-       2.376729248379121,
-       2.97489899253853
+       2.380622245398048,
+       2.9773667208591137
       ]
      }
     ],
     "goalieQualityPolicy": "goalie-specific-xga-v1",
     "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.41315,
-    "calib": 1.0127,
+    "betaGq": 0.41713,
+    "calib": 1.0134,
     "goalies": {
      "away": {
       "name": "Dustin Wolf",
@@ -868,27 +1221,8 @@
       "id": 8480193,
       "gq": -0.0318,
       "mode": "named",
-      "status": "Expected",
-      "candidates": [
-       {
-        "id": 8476434,
-        "name": "John Gibson",
-        "gq": -0.009,
-        "mode": "named"
-       },
-       {
-        "id": 8478470,
-        "name": "Samuel Montembeault",
-        "gq": -0.0333,
-        "mode": "named"
-       },
-       {
-        "id": 8480193,
-        "name": "Daniil Tarasov",
-        "gq": -0.0318,
-        "mode": "named"
-       }
-      ],
+      "status": "Confirmed",
+      "candidates": [],
       "table": [
        {
         "id": 8476434,
@@ -907,7 +1241,7 @@
       ]
      }
     },
-    "trainedThrough": "2026-11-29",
+    "trainedThrough": "2026-11-30",
     "rest": {
      "away": 3,
      "home": 3
@@ -948,21 +1282,21 @@
       "xa": 1.002
      }
     },
-    "at": "2026-11-30T08:48:48Z",
+    "at": "2026-12-01T04:34:19Z",
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
-     "dataThrough": "2026-11-29",
+     "dataThrough": "2026-11-30",
      "baseGoals": [
-      2.6615,
-      3.3395
+      2.6665,
+      3.3433
      ],
      "adjustedGoals": [
-      2.6558157381495335,
-      3.332037097695842
+      2.662280671134877,
+      3.321317726533566
      ],
      "featureDelta": [
-      -0.07045646253415871,
-      -0.07297550228098174
+      -0.07044631685699121,
+      -0.197725650600027
      ],
      "priorOnlyPlayers": {
       "away": [],
@@ -1065,18 +1399,18 @@
        ],
        "absences": [
         {
-         "name": "Brennan Othmann",
-         "id": 8482747,
-         "status": "Out",
-         "baselineParticipation": 0.2638,
-         "productionAbovePositionMean": -0.158
-        },
-        {
          "name": "Jonathan Huberdeau",
          "id": 8476456,
          "status": "Injured Reserve",
          "baselineParticipation": 0.0793,
-         "productionAbovePositionMean": 0.0731
+         "productionAbovePositionMean": 0.0732
+        },
+        {
+         "name": "Brennan Othmann",
+         "id": 8482747,
+         "status": "Out",
+         "baselineParticipation": 0.2638,
+         "productionAbovePositionMean": -0.1579
         },
         {
          "name": "Kevin Bahl",
@@ -1165,11 +1499,6 @@
          "name": "Ben Chiarot"
         },
         {
-         "id": 8482171,
-         "position": "D",
-         "name": "William Wallinder"
-        },
-        {
          "id": 8481607,
          "position": "D",
          "name": "Albert Johansson"
@@ -1178,22 +1507,20 @@
          "id": 8483679,
          "position": "D",
          "name": "Anton Johansson"
+        },
+        {
+         "id": 8477971,
+         "position": "D",
+         "name": "Andreas Englund"
         }
        ],
        "absences": [
         {
          "name": "William Wallinder",
          "id": 8482171,
-         "status": "Day-To-Day",
+         "status": "Out",
          "baselineParticipation": 0.4756,
          "productionAbovePositionMean": 0.0186
-        },
-        {
-         "name": "Simon Edvinsson",
-         "id": 8482762,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.1838,
-         "productionAbovePositionMean": 0.0254
         }
        ]
       }
@@ -1202,15 +1529,8 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.3847,
-        2.9922
-       ]
-      },
-      {
-       "label": "DET questionable skaters OUT",
-       "rates": [
-        2.3809302475705056,
-        2.9725132811454373
+        2.3892,
+        2.9956
        ]
       }
      ]
@@ -1228,7 +1548,17 @@
    "state": "FUT",
    "final": null,
    "espnId": "401892833",
-   "odds": null,
+   "odds": {
+    "provider": "Draft Kings",
+    "details": "FLA -135",
+    "mlAway": -135.0,
+    "mlHome": 114.0,
+    "total": 5.5,
+    "over": -118.0,
+    "under": -102.0,
+    "mlAwayOpen": -135.0,
+    "mlHomeOpen": 114.0
+   },
    "goalies": {
     "away": {
      "name": "Jacob Markstrom",
@@ -1260,7 +1590,7 @@
       "periodType": null,
       "ask": 0.55,
       "bid": 0.54,
-      "volume": 68.78818199999999,
+      "volume": 180.86328299999997,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -1275,7 +1605,7 @@
       "periodType": null,
       "ask": 0.46,
       "bid": 0.45,
-      "volume": 68.78818199999999,
+      "volume": 180.86328299999997,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -1295,7 +1625,7 @@
       "periodType": null,
       "ask": 0.77,
       "bid": 0.75,
-      "volume": null,
+      "volume": 53.501947,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -1313,7 +1643,7 @@
       "periodType": null,
       "ask": 0.25,
       "bid": 0.23,
-      "volume": null,
+      "volume": 53.501947,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -1329,7 +1659,7 @@
       "tokenId": "113586303350881810303740967217465966205259139025679149460441485035130879794817",
       "status": "open",
       "periodType": null,
-      "ask": 0.54,
+      "ask": 0.53,
       "bid": 0.52,
       "volume": null,
       "fee": {
@@ -1348,7 +1678,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.48,
-      "bid": 0.46,
+      "bid": 0.47,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -1366,7 +1696,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.42,
-      "bid": 0.38,
+      "bid": 0.41,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -1383,7 +1713,7 @@
       "tokenId": "5992398043264840178134389806251114268479631875216880348680831664793980123262",
       "status": "open",
       "periodType": null,
-      "ask": 0.62,
+      "ask": 0.59,
       "bid": 0.58,
       "volume": null,
       "fee": {
@@ -1402,7 +1732,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.23,
-      "bid": 0.18,
+      "bid": 0.21,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -1419,8 +1749,368 @@
       "tokenId": "36582954249768282226058401901776733782717637048912070585360220412004102502132",
       "status": "open",
       "periodType": null,
-      "ask": 0.82,
+      "ask": 0.79,
       "bid": 0.77,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "FLA -1.5",
+      "includesOTSO": true,
+      "team": "FLA",
+      "line": -1.5,
+      "marketId": "POLY-7477652-0",
+      "tokenId": "103737365032257496235273970387865191742467835679837484355451978391420445630805",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.33,
+      "bid": 0.31,
+      "volume": 1257.2533359999998,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "NYI +1.5",
+      "includesOTSO": true,
+      "team": "NYI",
+      "line": 1.5,
+      "marketId": "POLY-7477652-1",
+      "tokenId": "23726372402952287510716088586982482321984567241031736374098339646813903588455",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.69,
+      "bid": 0.67,
+      "volume": 1257.2533359999998,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "NYI -3.5",
+      "includesOTSO": true,
+      "team": "NYI",
+      "line": -3.5,
+      "marketId": "POLY-7477653-0",
+      "tokenId": "108034798508228338307810176460911095921481588695143117320184447431414706668405",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.18,
+      "bid": 0.04,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "FLA +3.5",
+      "includesOTSO": true,
+      "team": "FLA",
+      "line": 3.5,
+      "marketId": "POLY-7477653-1",
+      "tokenId": "71476564984858560164551560136991128686208496557039226076028215685087651715728",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.96,
+      "bid": 0.82,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "NYI -2.5",
+      "includesOTSO": true,
+      "team": "NYI",
+      "line": -2.5,
+      "marketId": "POLY-7477654-0",
+      "tokenId": "98074046560333090414684336592954976772181712636437680326452479258103080851015",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.16,
+      "bid": 0.14,
+      "volume": 39.150000000000006,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "FLA +2.5",
+      "includesOTSO": true,
+      "team": "FLA",
+      "line": 2.5,
+      "marketId": "POLY-7477654-1",
+      "tokenId": "57722938309679905262557107691958970872230800700681877575119884431054130996828",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.86,
+      "bid": 0.84,
+      "volume": 39.150000000000006,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "NYI -1.5",
+      "includesOTSO": true,
+      "team": "NYI",
+      "line": -1.5,
+      "marketId": "POLY-7477655-0",
+      "tokenId": "21729623699233122304053306886718914423275529716389172928399623183819129867365",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.23,
+      "bid": 0.22,
+      "volume": 4.347827,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "FLA +1.5",
+      "includesOTSO": true,
+      "team": "FLA",
+      "line": 1.5,
+      "marketId": "POLY-7477655-1",
+      "tokenId": "101528131741511562161733625986254059699711470641424953814990506310906672221421",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.78,
+      "bid": 0.77,
+      "volume": 4.347827,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "FLA -3.5",
+      "includesOTSO": true,
+      "team": "FLA",
+      "line": -3.5,
+      "marketId": "POLY-7477656-0",
+      "tokenId": "63544431894338865123705185239065433242308097619537928924871352040180043070475",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.25,
+      "bid": 0.04,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "NYI +3.5",
+      "includesOTSO": true,
+      "team": "NYI",
+      "line": 3.5,
+      "marketId": "POLY-7477656-1",
+      "tokenId": "100005276005253069513701857490148000163927628473125484287285441848745963358593",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.96,
+      "bid": 0.75,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "FLA -2.5",
+      "includesOTSO": true,
+      "team": "FLA",
+      "line": -2.5,
+      "marketId": "POLY-7477657-0",
+      "tokenId": "72026076407332917286122493441519770738795241065893316659530508041917687949864",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.22,
+      "bid": 0.2,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "NYI +2.5",
+      "includesOTSO": true,
+      "team": "NYI",
+      "line": 2.5,
+      "marketId": "POLY-7477657-1",
+      "tokenId": "103208622603586011401385423849949934553665931465849388608182418674996190732619",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.8,
+      "bid": 0.78,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 2.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 2.5,
+      "marketId": "POLY-7477658-0",
+      "tokenId": "74066205301569448730067947493638989568713716345787115380229963000246789637103",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.97,
+      "bid": 0.95,
+      "volume": 248.0,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 2.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 2.5,
+      "marketId": "POLY-7477658-1",
+      "tokenId": "80369313742345110108579114221892165094827128168460550662166826767317696957094",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.05,
+      "bid": 0.03,
+      "volume": 248.0,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 3.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 3.5,
+      "marketId": "POLY-7477659-0",
+      "tokenId": "37105797974791662062961859655143144420148873592459716698820215636684074118630",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.85,
+      "bid": 0.83,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 3.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 3.5,
+      "marketId": "POLY-7477659-1",
+      "tokenId": "14942432305093822345864704481002957370854191605431380540189722445584616431503",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.17,
+      "bid": 0.15,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 8.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 8.5,
+      "marketId": "POLY-7477660-0",
+      "tokenId": "102569185389706562323479487990595708219033565786655805389744454227308999899546",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.16,
+      "bid": 0.14,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 8.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 8.5,
+      "marketId": "POLY-7477660-1",
+      "tokenId": "8850399801336833046555030542928671465472159150917821963060160935367958172469",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.86,
+      "bid": 0.84,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 9.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 9.5,
+      "marketId": "POLY-7477661-0",
+      "tokenId": "76943398303388390576439306669329376286366617565132560363679825065297283546021",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.08,
+      "bid": 0.06,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 9.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 9.5,
+      "marketId": "POLY-7477661-1",
+      "tokenId": "66884805009503768079016088633200511579776311846340547861202718570180329250228",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.94,
+      "bid": 0.92,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -1429,11 +2119,11 @@
      }
     ],
     "extraIncludesOTSO": true,
-    "fetchedAt": "2026-11-30T08:48:43Z",
+    "fetchedAt": "2026-12-01T04:34:10Z",
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-11-30T08:48:45.248209+00:00",
+    "checkedAt": "2026-12-01T04:34:12.030845+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -1443,12 +2133,6 @@
         "position": "RW",
         "status": "Out",
         "updatedAt": "2026-11-28T21:05Z"
-       },
-       {
-        "name": "Jonah Gadjovich",
-        "position": "LW",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-11-19T16:20Z"
        }
       ],
       "roster": [
@@ -1593,12 +2277,6 @@
         "position": "D",
         "status": "Out",
         "updatedAt": "2026-11-24T17:11Z"
-       },
-       {
-        "name": "Alexander Romanov",
-        "position": "D",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-10-19T13:56Z"
        }
       ],
       "roster": [
@@ -1626,6 +2304,11 @@
         "id": 8485388,
         "position": "R",
         "name": "Victor Eklund"
+       },
+       {
+        "id": 8478115,
+        "position": "L",
+        "name": "Pierre Engvall"
        },
        {
         "id": 8482476,
@@ -1732,9 +2415,9 @@
     },
     "problems": [],
     "goalieNews": {
-     "checkedAt": "2026-11-30T08:48:46.218036+00:00",
+     "checkedAt": "2026-12-01T04:34:13.094357+00:00",
      "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-01&refresh=1796028526",
+     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-01&refresh=1796099653",
      "status": "available",
      "sides": {
       "away": {
@@ -1758,10 +2441,10 @@
    },
    "v4": {
     "version": "v4.2-independent-goalie-xga",
-    "la": 3.0504,
-    "lh": 2.985,
-    "ra": 2.7332,
-    "rh": 2.6746,
+    "la": 3.055,
+    "lh": 2.9881,
+    "ra": 2.7373,
+    "rh": 2.6774,
     "sim": {
      "pull3": 0.4
     },
@@ -1769,15 +2452,15 @@
      {
       "label": "legacy team-shot-share goalie proxy",
       "rates": [
-       2.720123699475643,
-       2.6741984578581404
+       2.7240289510133775,
+       2.6770191878953953
       ]
      }
     ],
     "goalieQualityPolicy": "goalie-specific-xga-v1",
     "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.41315,
-    "calib": 1.0127,
+    "betaGq": 0.41713,
+    "calib": 1.0134,
     "goalies": {
      "away": {
       "name": "Jacob Markstrom",
@@ -1854,7 +2537,7 @@
       ]
      }
     },
-    "trainedThrough": "2026-11-29",
+    "trainedThrough": "2026-11-30",
     "rest": {
      "away": 3,
      "home": 3
@@ -1869,14 +2552,14 @@
     },
     "form": {
      "away": {
-      "gf": 0.997,
+      "gf": 0.996,
       "ga": 0.982,
       "xf": 1.016,
       "xa": 0.993
      },
      "home": {
       "gf": 0.95,
-      "ga": 0.938,
+      "ga": 0.937,
       "xf": 0.962,
       "xa": 1.039
      }
@@ -1890,12 +2573,12 @@
      },
      "home": {
       "gf": 0.967,
-      "ga": 0.951,
+      "ga": 0.95,
       "xf": 0.964,
       "xa": 1.024
      }
     },
-    "at": "2026-11-30T08:48:48Z"
+    "at": "2026-12-01T04:34:19Z"
    }
   },
   {
@@ -1909,7 +2592,17 @@
    "state": "FUT",
    "final": null,
    "espnId": "401892834",
-   "odds": null,
+   "odds": {
+    "provider": "Draft Kings",
+    "details": "WSH -325",
+    "mlAway": 260.0,
+    "mlHome": -325.0,
+    "total": 6.5,
+    "over": -120.0,
+    "under": 100.0,
+    "mlAwayOpen": 260.0,
+    "mlHomeOpen": -325.0
+   },
    "goalies": {
     "away": {
      "name": "Leevi Merilainen",
@@ -1939,9 +2632,9 @@
       "tokenId": "11630627074455348105396527303981147829287507118496555158875641519766714297506",
       "status": "open",
       "periodType": null,
-      "ask": 0.28,
-      "bid": 0.27,
-      "volume": 3292.1656510000003,
+      "ask": 0.26,
+      "bid": 0.24,
+      "volume": 20736.487408,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -1954,9 +2647,9 @@
       "tokenId": "2974125181897403187376774774518791393274904581638090883952912289484191245016",
       "status": "open",
       "periodType": null,
-      "ask": 0.73,
-      "bid": 0.72,
-      "volume": 3292.1656510000003,
+      "ask": 0.76,
+      "bid": 0.74,
+      "volume": 20736.487408,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -1975,8 +2668,8 @@
       "status": "open",
       "periodType": null,
       "ask": 0.85,
-      "bid": 0.83,
-      "volume": 29.921188,
+      "bid": 0.82,
+      "volume": 37.872613,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -1992,9 +2685,9 @@
       "tokenId": "34561229669034246358161439038023626909960796291725550738999723400518070912200",
       "status": "open",
       "periodType": null,
-      "ask": 0.17,
+      "ask": 0.18,
       "bid": 0.15,
-      "volume": 29.921188,
+      "volume": 37.872613,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -2011,7 +2704,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.66,
-      "bid": 0.62,
+      "bid": 0.64,
       "volume": 1.515152,
       "fee": {
        "rate": 0.05,
@@ -2028,7 +2721,7 @@
       "tokenId": "25599727908267259576016077357868623323178037623496689180523712809618845050861",
       "status": "open",
       "periodType": null,
-      "ask": 0.38,
+      "ask": 0.36,
       "bid": 0.34,
       "volume": 1.515152,
       "fee": {
@@ -2083,7 +2776,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.34,
-      "bid": 0.31,
+      "bid": 0.32,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -2100,8 +2793,368 @@
       "tokenId": "14637281837350977875447674601269418766176942474587620108170462160570620952442",
       "status": "open",
       "periodType": null,
-      "ask": 0.69,
+      "ask": 0.68,
       "bid": 0.66,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "WSH -1.5",
+      "includesOTSO": true,
+      "team": "WSH",
+      "line": -1.5,
+      "marketId": "POLY-7477662-0",
+      "tokenId": "51914534482515086849395339066254224217548845940755389073315527067294126673600",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.55,
+      "bid": 0.54,
+      "volume": 1421.195169,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "VAN +1.5",
+      "includesOTSO": true,
+      "team": "VAN",
+      "line": 1.5,
+      "marketId": "POLY-7477662-1",
+      "tokenId": "2436480880716752501495409652893024332189412819114733300775771802288176978570",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.46,
+      "bid": 0.45,
+      "volume": 1421.195169,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "WSH -3.5",
+      "includesOTSO": true,
+      "team": "WSH",
+      "line": -3.5,
+      "marketId": "POLY-7477663-0",
+      "tokenId": "2375314327611264533611307185877788349695686472431554019862773469024214302943",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.23,
+      "bid": 0.04,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "VAN +3.5",
+      "includesOTSO": true,
+      "team": "VAN",
+      "line": 3.5,
+      "marketId": "POLY-7477663-1",
+      "tokenId": "102119838471088805496025632529225093137472396833956878612841272924911187540610",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.96,
+      "bid": 0.77,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "WSH -2.5",
+      "includesOTSO": true,
+      "team": "WSH",
+      "line": -2.5,
+      "marketId": "POLY-7477664-0",
+      "tokenId": "113411609823681692320332392361132818090728588703585812529401611726996448308336",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.42,
+      "bid": 0.4,
+      "volume": 15.0,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "VAN +2.5",
+      "includesOTSO": true,
+      "team": "VAN",
+      "line": 2.5,
+      "marketId": "POLY-7477664-1",
+      "tokenId": "68093664349531864970222580974851842544757945869421184886154597670820497540216",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.6,
+      "bid": 0.58,
+      "volume": 15.0,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "VAN -1.5",
+      "includesOTSO": true,
+      "team": "VAN",
+      "line": -1.5,
+      "marketId": "POLY-7477665-0",
+      "tokenId": "106242120099459444184606552495116522084831710054806874123889745625855721319402",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.12,
+      "bid": 0.11,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "WSH +1.5",
+      "includesOTSO": true,
+      "team": "WSH",
+      "line": 1.5,
+      "marketId": "POLY-7477665-1",
+      "tokenId": "31952599113386978099260358855150381557452328397432273987746278494439766875633",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.89,
+      "bid": 0.88,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "VAN -3.5",
+      "includesOTSO": true,
+      "team": "VAN",
+      "line": -3.5,
+      "marketId": "POLY-7477668-0",
+      "tokenId": "111363198713095937792750359218805730701091741086075272272769593052964932750086",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.12,
+      "bid": 0.03,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "WSH +3.5",
+      "includesOTSO": true,
+      "team": "WSH",
+      "line": 3.5,
+      "marketId": "POLY-7477668-1",
+      "tokenId": "59074359596087555280428644265698924023574042159290587308938543507591407475350",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.97,
+      "bid": 0.88,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "VAN -2.5",
+      "includesOTSO": true,
+      "team": "VAN",
+      "line": -2.5,
+      "marketId": "POLY-7477669-0",
+      "tokenId": "113090882847506621410003966136644500905449562048270471395661835748624716490108",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.08,
+      "bid": 0.05,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "WSH +2.5",
+      "includesOTSO": true,
+      "team": "WSH",
+      "line": 2.5,
+      "marketId": "POLY-7477669-1",
+      "tokenId": "41744218487334629133346355717474418339772097703411768369922857275402366104266",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.95,
+      "bid": 0.92,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 2.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 2.5,
+      "marketId": "POLY-7477670-0",
+      "tokenId": "17505448225862738771810106299247367521644091147486133601524505514945286475543",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.98,
+      "bid": 0.963,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 2.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 2.5,
+      "marketId": "POLY-7477670-1",
+      "tokenId": "51892015921994289313298846725217820794573380263520251587209781168960530069568",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.037,
+      "bid": 0.02,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 3.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 3.5,
+      "marketId": "POLY-7477671-0",
+      "tokenId": "11045189130373943470523302443030526868334327496860978826237787684833732118918",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.93,
+      "bid": 0.9,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 3.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 3.5,
+      "marketId": "POLY-7477671-1",
+      "tokenId": "115681025097532740771487553757208828096194117110077858117232370352410210926165",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.1,
+      "bid": 0.07,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 8.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 8.5,
+      "marketId": "POLY-7477672-0",
+      "tokenId": "29831293836016040254339459080156316474309408140109134795200820008984283138454",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.24,
+      "bid": 0.21,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 8.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 8.5,
+      "marketId": "POLY-7477672-1",
+      "tokenId": "23913849684681904155254623770009476168998874893745444024767591131319835112776",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.79,
+      "bid": 0.76,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 9.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 9.5,
+      "marketId": "POLY-7477673-0",
+      "tokenId": "98415863409974575089620062624227984181530163825957248153585375854004348172419",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.12,
+      "bid": 0.11,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 9.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 9.5,
+      "marketId": "POLY-7477673-1",
+      "tokenId": "53235487666971996847086830448934459797092392321758026840156034724476632605054",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.89,
+      "bid": 0.88,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -2110,15 +3163,21 @@
      }
     ],
     "extraIncludesOTSO": true,
-    "fetchedAt": "2026-11-30T08:48:43Z",
+    "fetchedAt": "2026-12-01T04:34:10Z",
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-11-30T08:48:45.248209+00:00",
+    "checkedAt": "2026-12-01T04:34:12.030845+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
       "injuries": [
+       {
+        "name": "Filip Chytil",
+        "position": "C",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-11-30T16:06Z"
+       },
        {
         "name": "Elias N. Pettersson",
         "position": "D",
@@ -2126,22 +3185,10 @@
         "updatedAt": "2026-11-30T02:53Z"
        },
        {
-        "name": "Filip Chytil",
-        "position": "C",
-        "status": "Out",
-        "updatedAt": "2026-11-29T19:50Z"
-       },
-       {
         "name": "Elias Pettersson",
         "position": "C",
         "status": "Injured Reserve",
         "updatedAt": "2026-11-28T16:05Z"
-       },
-       {
-        "name": "Brendan Gallagher",
-        "position": "RW",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-11-21T17:13Z"
        },
        {
         "name": "Guillaume Brisebois",
@@ -2154,12 +3201,6 @@
         "position": "LW",
         "status": "Injured Reserve",
         "updatedAt": "2026-09-29T17:03Z"
-       },
-       {
-        "name": "Thatcher Demko",
-        "position": "G",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-09-28T17:58Z"
        }
       ],
       "roster": [
@@ -2264,6 +3305,11 @@
         "name": "Filip Hronek"
        },
        {
+        "id": 8483467,
+        "position": "D",
+        "name": "Kirill Kudryavtsev"
+       },
+       {
         "id": 8476467,
         "position": "D",
         "name": "Jamie Oleksiak"
@@ -2305,8 +3351,8 @@
        {
         "name": "Jakob Chychrun",
         "position": "D",
-        "status": "Day-To-Day",
-        "updatedAt": "2026-11-29T01:34Z"
+        "status": "Injured Reserve",
+        "updatedAt": "2026-11-30T15:11Z"
        },
        {
         "name": "Jordan Kyrou",
@@ -2408,6 +3454,11 @@
         "name": "Martin Feh\u00e9rv\u00e1ry"
        },
        {
+        "id": 8475718,
+        "position": "D",
+        "name": "Justin Holl"
+       },
+       {
         "id": 8484873,
         "position": "D",
         "name": "Cole Hutson"
@@ -2452,9 +3503,9 @@
     },
     "problems": [],
     "goalieNews": {
-     "checkedAt": "2026-11-30T08:48:46.218036+00:00",
+     "checkedAt": "2026-12-01T04:34:13.094357+00:00",
      "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-01&refresh=1796028526",
+     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-01&refresh=1796099653",
      "status": "available",
      "sides": {
       "away": {
@@ -2473,18 +3524,18 @@
     },
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
-     "dataThrough": "2026-11-29",
+     "dataThrough": "2026-11-30",
      "baseGoals": [
-      2.6717,
-      4.4627
+      2.6705,
+      4.4637
      ],
      "adjustedGoals": [
-      2.6467923802321938,
-      4.472455027073472
+      2.6626115968246267,
+      4.429919861329791
      ],
      "featureDelta": [
-      -0.2643605739268955,
-      0.02888461824692934
+      -0.11412583296020218,
+      -0.23188715247121794
      ],
      "priorOnlyPlayers": {
       "away": [],
@@ -2535,6 +3586,11 @@
          "name": "Ty Mueller"
         },
         {
+         "id": 8475848,
+         "position": "R",
+         "name": "Brendan Gallagher"
+        },
+        {
          "id": 8481032,
          "position": "L",
          "name": "Paul Cotter"
@@ -2548,11 +3604,6 @@
          "id": 8481133,
          "position": "L",
          "name": "Cole Reinhardt"
-        },
-        {
-         "id": 8483395,
-         "position": "L",
-         "name": "Arshdeep Bains"
         },
         {
          "id": 8479425,
@@ -2580,12 +3631,19 @@
          "name": "Elias Pettersson"
         },
         {
-         "id": 8474568,
+         "id": 8483467,
          "position": "D",
-         "name": "Luke Schenn"
+         "name": "Kirill Kudryavtsev"
         }
        ],
        "absences": [
+        {
+         "name": "Filip Chytil",
+         "id": 8480078,
+         "status": "Injured Reserve",
+         "baselineParticipation": 0.4826,
+         "productionAbovePositionMean": -0.0208
+        },
         {
          "name": "Elias N. Pettersson",
          "id": null,
@@ -2595,25 +3653,11 @@
          "note": "not on current official roster and no recorded participation; no baseline contribution to remove"
         },
         {
-         "name": "Filip Chytil",
-         "id": 8480078,
-         "status": "Out",
-         "baselineParticipation": 0.4826,
-         "productionAbovePositionMean": -0.0209
-        },
-        {
          "name": "Elias Pettersson",
          "id": 8480012,
          "status": "Injured Reserve",
          "baselineParticipation": 0.7956,
-         "productionAbovePositionMean": 0.1024
-        },
-        {
-         "name": "Brendan Gallagher",
-         "id": 8475848,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.5504,
-         "productionAbovePositionMean": -0.1164
+         "productionAbovePositionMean": 0.1025
         },
         {
          "name": "Guillaume Brisebois",
@@ -2694,11 +3738,6 @@
          "name": "Ethen Frank"
         },
         {
-         "id": 8479345,
-         "position": "D",
-         "name": "Jakob Chychrun"
-        },
-        {
          "id": 8478911,
          "position": "D",
          "name": "Matt Roy"
@@ -2722,15 +3761,20 @@
          "id": 8479576,
          "position": "D",
          "name": "Vincent Desharnais"
+        },
+        {
+         "id": 8481030,
+         "position": "D",
+         "name": "Jack St. Ivany"
         }
        ],
        "absences": [
         {
          "name": "Jakob Chychrun",
          "id": 8479345,
-         "status": "Day-To-Day",
+         "status": "Injured Reserve",
          "baselineParticipation": 0.9943,
-         "productionAbovePositionMean": 0.2335
+         "productionAbovePositionMean": 0.2334
         },
         {
          "name": "Jordan Kyrou",
@@ -2753,37 +3797,30 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.3938,
-        3.9986
+        2.3927,
+        3.9994
        ]
       },
       {
        "label": "VAN questionable skaters OUT",
        "rates": [
-        2.3715259726880458,
-        4.0073197042578315
-       ]
-      },
-      {
-       "label": "WSH questionable skaters OUT",
-       "rates": [
-        2.3742829565556858,
-        3.970853089904068
+        2.3856999907548655,
+        3.9692081957514933
        ]
       }
      ]
     },
     "skaterModelStatus": "adjusted",
-    "skaterCheckedAt": "2026-11-30T08:48:48.340411+00:00",
+    "skaterCheckedAt": "2026-12-01T04:34:20.028895+00:00",
     "skaterNote": null,
     "blockReason": null
    },
    "v4": {
     "version": "v4.2-independent-goalie-xga-skater-v1",
-    "la": 2.6468,
-    "lh": 4.4725,
-    "ra": 2.3715,
-    "rh": 4.0073,
+    "la": 2.6626,
+    "lh": 4.4299,
+    "ra": 2.3857,
+    "rh": 3.9692,
     "sim": {
      "pull3": 0.4
     },
@@ -2791,23 +3828,29 @@
      {
       "label": "legacy team-shot-share goalie proxy",
       "rates": [
-       2.395391837335379,
-       3.972938013062752
+       2.3955786828380266,
+       3.974083112581205
       ]
      }
     ],
     "goalieQualityPolicy": "goalie-specific-xga-v1",
     "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.41315,
-    "calib": 1.0127,
+    "betaGq": 0.41713,
+    "calib": 1.0134,
     "goalies": {
      "away": {
       "name": "Leevi Merilainen",
       "id": 8482447,
-      "gq": 0.056,
+      "gq": 0.0582,
       "mode": "named",
       "status": "Expected",
       "candidates": [
+       {
+        "id": 8477967,
+        "name": "Thatcher Demko",
+        "gq": -0.0466,
+        "mode": "named"
+       },
        {
         "id": 8480947,
         "name": "Kevin Lankinen",
@@ -2817,7 +3860,7 @@
        {
         "id": 8482447,
         "name": "Leevi Meril\u00e4inen",
-        "gq": 0.056,
+        "gq": 0.0582,
         "mode": "named"
        }
       ],
@@ -2825,7 +3868,7 @@
        {
         "id": 8482447,
         "name": "L. Meril\u00e4inen",
-        "gq": 0.056,
+        "gq": 0.0582,
         "share": 0.795,
         "shots": 1089
        },
@@ -2896,7 +3939,7 @@
       ]
      }
     },
-    "trainedThrough": "2026-11-29",
+    "trainedThrough": "2026-11-30",
     "rest": {
      "away": 2,
      "home": 3
@@ -2912,12 +3955,12 @@
     "form": {
      "away": {
       "gf": 0.901,
-      "ga": 1.226,
-      "xf": 0.893,
-      "xa": 1.129
+      "ga": 1.225,
+      "xf": 0.892,
+      "xa": 1.126
      },
      "home": {
-      "gf": 1.061,
+      "gf": 1.06,
       "ga": 1.068,
       "xf": 1.038,
       "xa": 1.033
@@ -2927,8 +3970,8 @@
      "away": {
       "gf": 0.926,
       "ga": 1.158,
-      "xf": 0.934,
-      "xa": 1.104
+      "xf": 0.932,
+      "xa": 1.1
      },
      "home": {
       "gf": 1.06,
@@ -2937,21 +3980,21 @@
       "xa": 1.016
      }
     },
-    "at": "2026-11-30T08:48:48Z",
+    "at": "2026-12-01T04:34:19Z",
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
-     "dataThrough": "2026-11-29",
+     "dataThrough": "2026-11-30",
      "baseGoals": [
-      2.6717,
-      4.4627
+      2.6705,
+      4.4637
      ],
      "adjustedGoals": [
-      2.6467923802321938,
-      4.472455027073472
+      2.6626115968246267,
+      4.429919861329791
      ],
      "featureDelta": [
-      -0.2643605739268955,
-      0.02888461824692934
+      -0.11412583296020218,
+      -0.23188715247121794
      ],
      "priorOnlyPlayers": {
       "away": [],
@@ -3002,6 +4045,11 @@
          "name": "Ty Mueller"
         },
         {
+         "id": 8475848,
+         "position": "R",
+         "name": "Brendan Gallagher"
+        },
+        {
          "id": 8481032,
          "position": "L",
          "name": "Paul Cotter"
@@ -3015,11 +4063,6 @@
          "id": 8481133,
          "position": "L",
          "name": "Cole Reinhardt"
-        },
-        {
-         "id": 8483395,
-         "position": "L",
-         "name": "Arshdeep Bains"
         },
         {
          "id": 8479425,
@@ -3047,12 +4090,19 @@
          "name": "Elias Pettersson"
         },
         {
-         "id": 8474568,
+         "id": 8483467,
          "position": "D",
-         "name": "Luke Schenn"
+         "name": "Kirill Kudryavtsev"
         }
        ],
        "absences": [
+        {
+         "name": "Filip Chytil",
+         "id": 8480078,
+         "status": "Injured Reserve",
+         "baselineParticipation": 0.4826,
+         "productionAbovePositionMean": -0.0208
+        },
         {
          "name": "Elias N. Pettersson",
          "id": null,
@@ -3062,25 +4112,11 @@
          "note": "not on current official roster and no recorded participation; no baseline contribution to remove"
         },
         {
-         "name": "Filip Chytil",
-         "id": 8480078,
-         "status": "Out",
-         "baselineParticipation": 0.4826,
-         "productionAbovePositionMean": -0.0209
-        },
-        {
          "name": "Elias Pettersson",
          "id": 8480012,
          "status": "Injured Reserve",
          "baselineParticipation": 0.7956,
-         "productionAbovePositionMean": 0.1024
-        },
-        {
-         "name": "Brendan Gallagher",
-         "id": 8475848,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.5504,
-         "productionAbovePositionMean": -0.1164
+         "productionAbovePositionMean": 0.1025
         },
         {
          "name": "Guillaume Brisebois",
@@ -3161,11 +4197,6 @@
          "name": "Ethen Frank"
         },
         {
-         "id": 8479345,
-         "position": "D",
-         "name": "Jakob Chychrun"
-        },
-        {
          "id": 8478911,
          "position": "D",
          "name": "Matt Roy"
@@ -3189,15 +4220,20 @@
          "id": 8479576,
          "position": "D",
          "name": "Vincent Desharnais"
+        },
+        {
+         "id": 8481030,
+         "position": "D",
+         "name": "Jack St. Ivany"
         }
        ],
        "absences": [
         {
          "name": "Jakob Chychrun",
          "id": 8479345,
-         "status": "Day-To-Day",
+         "status": "Injured Reserve",
          "baselineParticipation": 0.9943,
-         "productionAbovePositionMean": 0.2335
+         "productionAbovePositionMean": 0.2334
         },
         {
          "name": "Jordan Kyrou",
@@ -3220,22 +4256,15 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.3938,
-        3.9986
+        2.3927,
+        3.9994
        ]
       },
       {
        "label": "VAN questionable skaters OUT",
        "rates": [
-        2.3715259726880458,
-        4.0073197042578315
-       ]
-      },
-      {
-       "label": "WSH questionable skaters OUT",
-       "rates": [
-        2.3742829565556858,
-        3.970853089904068
+        2.3856999907548655,
+        3.9692081957514933
        ]
       }
      ]
@@ -3253,7 +4282,17 @@
    "state": "FUT",
    "final": null,
    "espnId": "401892832",
-   "odds": null,
+   "odds": {
+    "provider": "Draft Kings",
+    "details": "NJ -265",
+    "mlAway": 215.0,
+    "mlHome": -265.0,
+    "total": 6.5,
+    "over": -115.0,
+    "under": -105.0,
+    "mlAwayOpen": 215.0,
+    "mlHomeOpen": -265.0
+   },
    "goalies": {
     "away": {
      "name": "Yaroslav Askarov",
@@ -3284,8 +4323,8 @@
       "status": "open",
       "periodType": null,
       "ask": 0.3,
-      "bid": 0.28,
-      "volume": 42.337151000000006,
+      "bid": 0.29,
+      "volume": 100.10750800000001,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -3298,9 +4337,9 @@
       "tokenId": "4672755818402106580361282629163119924675265155418576793974404630246661730529",
       "status": "open",
       "periodType": null,
-      "ask": 0.72,
+      "ask": 0.71,
       "bid": 0.7,
-      "volume": 42.337151000000006,
+      "volume": 100.10750800000001,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -3318,8 +4357,8 @@
       "tokenId": "10668318963455171021000808867728493105931413439297707456942375286955876870719",
       "status": "open",
       "periodType": null,
-      "ask": 0.82,
-      "bid": 0.8,
+      "ask": 0.83,
+      "bid": 0.81,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -3336,8 +4375,8 @@
       "tokenId": "106635337469680741163005565594233552795537620274072505650068155527573104874135",
       "status": "open",
       "periodType": null,
-      "ask": 0.2,
-      "bid": 0.18,
+      "ask": 0.19,
+      "bid": 0.17,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -3355,7 +4394,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.63,
-      "bid": 0.6,
+      "bid": 0.61,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -3372,7 +4411,7 @@
       "tokenId": "1609839109660436377918734033974588868793804973720497154837780516599618458159",
       "status": "open",
       "periodType": null,
-      "ask": 0.4,
+      "ask": 0.39,
       "bid": 0.37,
       "volume": null,
       "fee": {
@@ -3390,9 +4429,9 @@
       "tokenId": "13040381359282374496693238279535500847690514292493123151503690104904925405074",
       "status": "open",
       "periodType": null,
-      "ask": 0.51,
-      "bid": 0.49,
-      "volume": null,
+      "ask": 0.52,
+      "bid": 0.5,
+      "volume": 10.96,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -3408,9 +4447,9 @@
       "tokenId": "90900693937016034848096469149591375309631405508892179035861222803379763671086",
       "status": "open",
       "periodType": null,
-      "ask": 0.51,
-      "bid": 0.49,
-      "volume": null,
+      "ask": 0.5,
+      "bid": 0.48,
+      "volume": 10.96,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -3426,8 +4465,8 @@
       "tokenId": "106321541280376433759651478891971057811930469050062101294018715043396689774481",
       "status": "open",
       "periodType": null,
-      "ask": 0.3,
-      "bid": 0.27,
+      "ask": 0.31,
+      "bid": 0.3,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -3444,8 +4483,368 @@
       "tokenId": "90917318913722744551932962788171043407306928250399552634492677372901818984426",
       "status": "open",
       "periodType": null,
-      "ask": 0.73,
-      "bid": 0.7,
+      "ask": 0.7,
+      "bid": 0.69,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "NJD -1.5",
+      "includesOTSO": true,
+      "team": "NJD",
+      "line": -1.5,
+      "marketId": "POLY-7477642-0",
+      "tokenId": "76417916332518392451815657906872610433357709849044082062059316274780760478688",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.5,
+      "bid": 0.48,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "SJS +1.5",
+      "includesOTSO": true,
+      "team": "SJS",
+      "line": 1.5,
+      "marketId": "POLY-7477642-1",
+      "tokenId": "37221618003397084208334529923034900572830607666272943700248095421086505324825",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.52,
+      "bid": 0.5,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "NJD -3.5",
+      "includesOTSO": true,
+      "team": "NJD",
+      "line": -3.5,
+      "marketId": "POLY-7477643-0",
+      "tokenId": "59365769865374285667060462570291430534424877416543097042069744765231064020524",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.24,
+      "bid": 0.03,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "SJS +3.5",
+      "includesOTSO": true,
+      "team": "SJS",
+      "line": 3.5,
+      "marketId": "POLY-7477643-1",
+      "tokenId": "24685766090713907414257880963411084104606086270620910471135529633763448561008",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.97,
+      "bid": 0.76,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "NJD -2.5",
+      "includesOTSO": true,
+      "team": "NJD",
+      "line": -2.5,
+      "marketId": "POLY-7477644-0",
+      "tokenId": "41539835237134554212841184239120241049556914565043212040107972279865748280957",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.36,
+      "bid": 0.35,
+      "volume": 16.971228,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "SJS +2.5",
+      "includesOTSO": true,
+      "team": "SJS",
+      "line": 2.5,
+      "marketId": "POLY-7477644-1",
+      "tokenId": "65693397805354449399572468316732981640211216463419712361800775415495335410322",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.65,
+      "bid": 0.64,
+      "volume": 16.971228,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "SJS -1.5",
+      "includesOTSO": true,
+      "team": "SJS",
+      "line": -1.5,
+      "marketId": "POLY-7477645-0",
+      "tokenId": "47260001825249854293949122327201977345279278523478520504956159659659009510327",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.14,
+      "bid": 0.13,
+      "volume": 5.75,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "NJD +1.5",
+      "includesOTSO": true,
+      "team": "NJD",
+      "line": 1.5,
+      "marketId": "POLY-7477645-1",
+      "tokenId": "32634994308479915347411412982156638402186289382239721535115193482603791795652",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.87,
+      "bid": 0.86,
+      "volume": 5.75,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "SJS -3.5",
+      "includesOTSO": true,
+      "team": "SJS",
+      "line": -3.5,
+      "marketId": "POLY-7477646-0",
+      "tokenId": "40763538184909660637430057526387371600862292329515886470601847286309656835544",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.14,
+      "bid": 0.03,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "NJD +3.5",
+      "includesOTSO": true,
+      "team": "NJD",
+      "line": 3.5,
+      "marketId": "POLY-7477646-1",
+      "tokenId": "52118018958988091572628942955441375407057549400310059776755972120539593983175",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.97,
+      "bid": 0.86,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "SJS -2.5",
+      "includesOTSO": true,
+      "team": "SJS",
+      "line": -2.5,
+      "marketId": "POLY-7477647-0",
+      "tokenId": "114585384275520361982567461426937398363151948652762688055389038760925874368695",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.1,
+      "bid": 0.06,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "NJD +2.5",
+      "includesOTSO": true,
+      "team": "NJD",
+      "line": 2.5,
+      "marketId": "POLY-7477647-1",
+      "tokenId": "59325546909864137840712649383213615514693171349001537260325547689402933041468",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.94,
+      "bid": 0.9,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 2.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 2.5,
+      "marketId": "POLY-7477648-0",
+      "tokenId": "107173451333220846278589325773371913641161264659812959211769637086364199490302",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.98,
+      "bid": 0.964,
+      "volume": 9.0,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 2.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 2.5,
+      "marketId": "POLY-7477648-1",
+      "tokenId": "18037021050248892482765433990304101202345160467824790051035365896227099281296",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.036,
+      "bid": 0.02,
+      "volume": 9.0,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 3.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 3.5,
+      "marketId": "POLY-7477649-0",
+      "tokenId": "947822119330059762441850382755518528635270801987563480048865882601072669223",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.91,
+      "bid": 0.89,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 3.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 3.5,
+      "marketId": "POLY-7477649-1",
+      "tokenId": "12856097349636834537777729995370464715032615032874008168793122277431253053289",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.11,
+      "bid": 0.09,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 8.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 8.5,
+      "marketId": "POLY-7477650-0",
+      "tokenId": "67363667078877520694241518841241645438817741769711066520259442942268200950284",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.22,
+      "bid": 0.19,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 8.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 8.5,
+      "marketId": "POLY-7477650-1",
+      "tokenId": "59659047273128792920834592137395254471053391384092226738244970761564225621545",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.81,
+      "bid": 0.78,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 9.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 9.5,
+      "marketId": "POLY-7477651-0",
+      "tokenId": "9843887994804262612577102428768472985165688111264181380205329194645539551784",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.12,
+      "bid": 0.09,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 9.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 9.5,
+      "marketId": "POLY-7477651-1",
+      "tokenId": "35154592197088284683769682567515910155765231150040924796923299704585532570923",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.91,
+      "bid": 0.88,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -3454,11 +4853,11 @@
      }
     ],
     "extraIncludesOTSO": true,
-    "fetchedAt": "2026-11-30T08:48:43Z",
+    "fetchedAt": "2026-12-01T04:34:10Z",
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-11-30T08:48:45.248209+00:00",
+    "checkedAt": "2026-12-01T04:34:12.030845+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -3467,7 +4866,7 @@
         "name": "Jacob Trouba",
         "position": "D",
         "status": "Day-To-Day",
-        "updatedAt": "2026-11-29T14:03Z"
+        "updatedAt": "2026-11-30T18:52Z"
        },
        {
         "name": "Kiefer Sherwood",
@@ -3629,18 +5028,6 @@
         "position": "D",
         "status": "Suspension",
         "updatedAt": "2026-11-26T19:20Z"
-       },
-       {
-        "name": "Anthony Mantha",
-        "position": "RW",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-11-17T18:07Z"
-       },
-       {
-        "name": "Johnathan Kovacevic",
-        "position": "D",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-11-17T17:39Z"
        }
       ],
       "roster": [
@@ -3764,9 +5151,9 @@
     },
     "problems": [],
     "goalieNews": {
-     "checkedAt": "2026-11-30T08:48:46.218036+00:00",
+     "checkedAt": "2026-12-01T04:34:13.094357+00:00",
      "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-01&refresh=1796028526",
+     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-01&refresh=1796099653",
      "status": "available",
      "sides": {
       "away": {
@@ -3785,18 +5172,18 @@
     },
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
-     "dataThrough": "2026-11-29",
+     "dataThrough": "2026-11-30",
      "baseGoals": [
-      2.6727,
-      4.0581
+      2.6732,
+      4.0638
      ],
      "adjustedGoals": [
-      2.6881687683925177,
-      4.059303027846948
+      2.686277420168982,
+      4.093788805390589
      ],
      "featureDelta": [
-      0.16895042814067093,
-      0.02995477212116915
+      0.16912184947610207,
+      0.23189109215521347
      ],
      "priorOnlyPlayers": {
       "away": [],
@@ -3910,7 +5297,7 @@
          "id": 8480748,
          "status": "Injured Reserve",
          "baselineParticipation": 0.6971,
-         "productionAbovePositionMean": -0.0062
+         "productionAbovePositionMean": -0.0061
         },
         {
          "name": "Igor Chernyshov",
@@ -3972,6 +5359,11 @@
          "name": "Arseny Gritsyuk"
         },
         {
+         "id": 8477511,
+         "position": "R",
+         "name": "Anthony Mantha"
+        },
+        {
          "id": 8476474,
          "position": "R",
          "name": "Stefan Noesen"
@@ -3985,11 +5377,6 @@
          "id": 8480003,
          "position": "C",
          "name": "Jesper Boqvist"
-        },
-        {
-         "id": 8483695,
-         "position": "C",
-         "name": "Amadeus Lombardi"
         },
         {
          "id": 8482684,
@@ -4012,14 +5399,14 @@
          "name": "Jonas Siegenthaler"
         },
         {
+         "id": 8480192,
+         "position": "D",
+         "name": "Johnathan Kovacevic"
+        },
+        {
          "id": 8480990,
          "position": "D",
          "name": "Declan Chisholm"
-        },
-        {
-         "id": 8484987,
-         "position": "D",
-         "name": "Anton Silaev"
         }
        ],
        "absences": [
@@ -4029,20 +5416,6 @@
          "status": "Suspension",
          "baselineParticipation": 0.6744,
          "productionAbovePositionMean": -0.0856
-        },
-        {
-         "name": "Anthony Mantha",
-         "id": 8477511,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.4327,
-         "productionAbovePositionMean": 0.1478
-        },
-        {
-         "name": "Johnathan Kovacevic",
-         "id": 8480192,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.4985,
-         "productionAbovePositionMean": -0.0799
         }
        ]
       }
@@ -4051,30 +5424,30 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.3948,
-        3.6361
+        2.3952,
+        3.6412
        ]
       },
       {
        "label": "SJS questionable skaters OUT",
        "rates": [
-        2.407171404337974,
-        3.637409632575097
+        2.4054792428632212,
+        3.668310930807047
        ]
       }
      ]
     },
     "skaterModelStatus": "adjusted",
-    "skaterCheckedAt": "2026-11-30T08:48:48.340411+00:00",
+    "skaterCheckedAt": "2026-12-01T04:34:20.028895+00:00",
     "skaterNote": null,
     "blockReason": null
    },
    "v4": {
     "version": "v4.2-independent-goalie-xga-skater-v1",
-    "la": 2.6882,
-    "lh": 4.0593,
-    "ra": 2.4086,
-    "rh": 3.6371,
+    "la": 2.6863,
+    "lh": 4.0938,
+    "ra": 2.4069,
+    "rh": 3.668,
     "sim": {
      "pull3": 0.4
     },
@@ -4082,15 +5455,15 @@
      {
       "label": "legacy team-shot-share goalie proxy",
       "rates": [
-       2.391745127583285,
-       3.6420612426040986
+       2.392527597713471,
+       3.646741584452201
       ]
      }
     ],
     "goalieQualityPolicy": "goalie-specific-xga-v1",
     "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.41315,
-    "calib": 1.0127,
+    "betaGq": 0.41713,
+    "calib": 1.0134,
     "goalies": {
      "away": {
       "name": "Yaroslav Askarov",
@@ -4167,7 +5540,7 @@
       ]
      }
     },
-    "trainedThrough": "2026-11-29",
+    "trainedThrough": "2026-11-30",
     "rest": {
      "away": 3,
      "home": 3
@@ -4208,21 +5581,21 @@
       "xa": 0.95
      }
     },
-    "at": "2026-11-30T08:48:48Z",
+    "at": "2026-12-01T04:34:19Z",
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
-     "dataThrough": "2026-11-29",
+     "dataThrough": "2026-11-30",
      "baseGoals": [
-      2.6727,
-      4.0581
+      2.6732,
+      4.0638
      ],
      "adjustedGoals": [
-      2.6881687683925177,
-      4.059303027846948
+      2.686277420168982,
+      4.093788805390589
      ],
      "featureDelta": [
-      0.16895042814067093,
-      0.02995477212116915
+      0.16912184947610207,
+      0.23189109215521347
      ],
      "priorOnlyPlayers": {
       "away": [],
@@ -4336,7 +5709,7 @@
          "id": 8480748,
          "status": "Injured Reserve",
          "baselineParticipation": 0.6971,
-         "productionAbovePositionMean": -0.0062
+         "productionAbovePositionMean": -0.0061
         },
         {
          "name": "Igor Chernyshov",
@@ -4398,6 +5771,11 @@
          "name": "Arseny Gritsyuk"
         },
         {
+         "id": 8477511,
+         "position": "R",
+         "name": "Anthony Mantha"
+        },
+        {
          "id": 8476474,
          "position": "R",
          "name": "Stefan Noesen"
@@ -4411,11 +5789,6 @@
          "id": 8480003,
          "position": "C",
          "name": "Jesper Boqvist"
-        },
-        {
-         "id": 8483695,
-         "position": "C",
-         "name": "Amadeus Lombardi"
         },
         {
          "id": 8482684,
@@ -4438,14 +5811,14 @@
          "name": "Jonas Siegenthaler"
         },
         {
+         "id": 8480192,
+         "position": "D",
+         "name": "Johnathan Kovacevic"
+        },
+        {
          "id": 8480990,
          "position": "D",
          "name": "Declan Chisholm"
-        },
-        {
-         "id": 8484987,
-         "position": "D",
-         "name": "Anton Silaev"
         }
        ],
        "absences": [
@@ -4455,20 +5828,6 @@
          "status": "Suspension",
          "baselineParticipation": 0.6744,
          "productionAbovePositionMean": -0.0856
-        },
-        {
-         "name": "Anthony Mantha",
-         "id": 8477511,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.4327,
-         "productionAbovePositionMean": 0.1478
-        },
-        {
-         "name": "Johnathan Kovacevic",
-         "id": 8480192,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.4985,
-         "productionAbovePositionMean": -0.0799
         }
        ]
       }
@@ -4477,15 +5836,15 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.3948,
-        3.6361
+        2.3952,
+        3.6412
        ]
       },
       {
        "label": "SJS questionable skaters OUT",
        "rates": [
-        2.407171404337974,
-        3.637409632575097
+        2.4054792428632212,
+        3.668310930807047
        ]
       }
      ]
@@ -4503,7 +5862,17 @@
    "state": "FUT",
    "final": null,
    "espnId": "401892836",
-   "odds": null,
+   "odds": {
+    "provider": "Draft Kings",
+    "details": "EDM -148",
+    "mlAway": 124.0,
+    "mlHome": -148.0,
+    "total": 6.5,
+    "over": -110.0,
+    "under": -110.0,
+    "mlAwayOpen": 124.0,
+    "mlHomeOpen": -148.0
+   },
    "goalies": {
     "away": {
      "name": "Alex Lyon",
@@ -4511,7 +5880,10 @@
     },
     "home": {
      "name": "Devon Levi",
-     "status": "Expected"
+     "status": "Confirmed",
+     "source": "RotoWire",
+     "sourceUrl": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-01&refresh=1796099653",
+     "checkedAt": "2026-12-01T04:34:13.094357+00:00"
     }
    },
    "market": {
@@ -4533,9 +5905,9 @@
       "tokenId": "73265173607654047688922572800313257914763396352986298510680183843502616676353",
       "status": "open",
       "periodType": null,
-      "ask": 0.45,
-      "bid": 0.44,
-      "volume": 8.319049,
+      "ask": 0.44,
+      "bid": 0.43,
+      "volume": 4131.893988999999,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -4548,9 +5920,9 @@
       "tokenId": "23859082623315575638984731451729822517490768018110282111782836436606443316340",
       "status": "open",
       "periodType": null,
-      "ask": 0.56,
-      "bid": 0.55,
-      "volume": 8.319049,
+      "ask": 0.57,
+      "bid": 0.56,
+      "volume": 4131.893988999999,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -4568,7 +5940,7 @@
       "tokenId": "113293833602692171329516689213684805915072966667794899640542794011640952003811",
       "status": "open",
       "periodType": null,
-      "ask": 0.85,
+      "ask": 0.83,
       "bid": 0.81,
       "volume": null,
       "fee": {
@@ -4587,7 +5959,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.19,
-      "bid": 0.15,
+      "bid": 0.17,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -4604,8 +5976,8 @@
       "tokenId": "104988622795105944247214995659300038748073396097550495604390589323078215540637",
       "status": "open",
       "periodType": null,
-      "ask": 0.67,
-      "bid": 0.56,
+      "ask": 0.62,
+      "bid": 0.6,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -4622,8 +5994,8 @@
       "tokenId": "73034128479973317390135043025685428480266442759868627217219465597449333452611",
       "status": "open",
       "periodType": null,
-      "ask": 0.44,
-      "bid": 0.33,
+      "ask": 0.4,
+      "bid": 0.38,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -4640,8 +6012,8 @@
       "tokenId": "81244729746448067619640443878949296361114970294011222530521053630676265717736",
       "status": "open",
       "periodType": null,
-      "ask": 0.52,
-      "bid": 0.5,
+      "ask": 0.5,
+      "bid": 0.48,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -4658,8 +6030,8 @@
       "tokenId": "5602134223128605806112342260278825413193041503759497887356365910902828207045",
       "status": "open",
       "periodType": null,
-      "ask": 0.5,
-      "bid": 0.48,
+      "ask": 0.52,
+      "bid": 0.5,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -4676,8 +6048,8 @@
       "tokenId": "39535690862158460080153544862904068251799231299394771234984731003282545271763",
       "status": "open",
       "periodType": null,
-      "ask": 0.3,
-      "bid": 0.28,
+      "ask": 0.31,
+      "bid": 0.29,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -4694,8 +6066,368 @@
       "tokenId": "68099523225493380556152014188637927893176411908011820370471546026653295918956",
       "status": "open",
       "periodType": null,
-      "ask": 0.72,
-      "bid": 0.7,
+      "ask": 0.71,
+      "bid": 0.69,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "EDM -1.5",
+      "includesOTSO": true,
+      "team": "EDM",
+      "line": -1.5,
+      "marketId": "POLY-7478026-0",
+      "tokenId": "55371919237851957656611953848803667479843254139999649747451856606208014834708",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.36,
+      "bid": 0.34,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "BUF +1.5",
+      "includesOTSO": true,
+      "team": "BUF",
+      "line": 1.5,
+      "marketId": "POLY-7478026-1",
+      "tokenId": "4952178152759795628964895845848273978561232127228472047002707114841414639935",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.66,
+      "bid": 0.64,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "EDM -3.5",
+      "includesOTSO": true,
+      "team": "EDM",
+      "line": -3.5,
+      "marketId": "POLY-7478029-0",
+      "tokenId": "62337961165545274296527281798509807946005298438724948195509627546972226459723",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.59,
+      "bid": 0.03,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "BUF +3.5",
+      "includesOTSO": true,
+      "team": "BUF",
+      "line": 3.5,
+      "marketId": "POLY-7478029-1",
+      "tokenId": "89966761337878344466276040635724113141289783791408433055245819810069302931938",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.97,
+      "bid": 0.41,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "EDM -2.5",
+      "includesOTSO": true,
+      "team": "EDM",
+      "line": -2.5,
+      "marketId": "POLY-7478031-0",
+      "tokenId": "68322111063663917663816222069239698316151696823399239658364722471331778801762",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.24,
+      "bid": 0.22,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "BUF +2.5",
+      "includesOTSO": true,
+      "team": "BUF",
+      "line": 2.5,
+      "marketId": "POLY-7478031-1",
+      "tokenId": "114917206051330703735189840788213728019845017288157719491825875283358480762391",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.78,
+      "bid": 0.76,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "BUF -1.5",
+      "includesOTSO": true,
+      "team": "BUF",
+      "line": -1.5,
+      "marketId": "POLY-7478033-0",
+      "tokenId": "68468285473065859181143429774620785211165609097633658673878033310349328532695",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.24,
+      "bid": 0.22,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "EDM +1.5",
+      "includesOTSO": true,
+      "team": "EDM",
+      "line": 1.5,
+      "marketId": "POLY-7478033-1",
+      "tokenId": "17789764217675309039280009613847924250886851096287868043090604664753130480909",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.78,
+      "bid": 0.76,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "BUF -3.5",
+      "includesOTSO": true,
+      "team": "BUF",
+      "line": -3.5,
+      "marketId": "POLY-7478035-0",
+      "tokenId": "73019244208505245155986032990986475343711117934130939001205378419009248556534",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.44,
+      "bid": 0.03,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "EDM +3.5",
+      "includesOTSO": true,
+      "team": "EDM",
+      "line": 3.5,
+      "marketId": "POLY-7478035-1",
+      "tokenId": "60359348879727837063818143063566595578970346872951382560533277030488583423108",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.97,
+      "bid": 0.56,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "BUF -2.5",
+      "includesOTSO": true,
+      "team": "BUF",
+      "line": -2.5,
+      "marketId": "POLY-7478037-0",
+      "tokenId": "55094827816026994550496708453406012621100323583751287673738297617252860928503",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.15,
+      "bid": 0.14,
+      "volume": 5.81,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "EDM +2.5",
+      "includesOTSO": true,
+      "team": "EDM",
+      "line": 2.5,
+      "marketId": "POLY-7478037-1",
+      "tokenId": "3197675190316143228217528108671694705382140604789952847735518625708527374279",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.86,
+      "bid": 0.85,
+      "volume": 5.81,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 2.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 2.5,
+      "marketId": "POLY-7478038-0",
+      "tokenId": "64447433099482450510151873077834621639830558114818149482843094048955902653340",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.97,
+      "bid": 0.94,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 2.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 2.5,
+      "marketId": "POLY-7478038-1",
+      "tokenId": "37193754148808444831098982166045237905430390417398969855800789772716663333307",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.06,
+      "bid": 0.03,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 3.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 3.5,
+      "marketId": "POLY-7478039-0",
+      "tokenId": "81194939204797598789657483614262832477305725389745089284596141941370064875352",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.91,
+      "bid": 0.88,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 3.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 3.5,
+      "marketId": "POLY-7478039-1",
+      "tokenId": "78529865760881463076566886349467754238136209830110038093051722856881269312723",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.12,
+      "bid": 0.09,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 8.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 8.5,
+      "marketId": "POLY-7478040-0",
+      "tokenId": "84605182877268431781274017901662772925306048343086166893605265428981629043533",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.21,
+      "bid": 0.19,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 8.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 8.5,
+      "marketId": "POLY-7478040-1",
+      "tokenId": "103666565269525382442667408426040639545483791852410799735800145466707535953245",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.81,
+      "bid": 0.79,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 9.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 9.5,
+      "marketId": "POLY-7478041-0",
+      "tokenId": "77114127481432415969267734753998194492409697278254838361009338392777623541392",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.1,
+      "bid": 0.08,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 9.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 9.5,
+      "marketId": "POLY-7478041-1",
+      "tokenId": "38158129188843799691543507455403604505718286990623210570103006003320617307142",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.92,
+      "bid": 0.9,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -4704,11 +6436,11 @@
      }
     ],
     "extraIncludesOTSO": true,
-    "fetchedAt": "2026-11-30T08:48:43Z",
+    "fetchedAt": "2026-12-01T04:34:10Z",
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-11-30T08:48:45.248209+00:00",
+    "checkedAt": "2026-12-01T04:34:12.030845+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -4716,8 +6448,8 @@
        {
         "name": "Zach Benson",
         "position": "LW",
-        "status": "Day-To-Day",
-        "updatedAt": "2026-11-28T14:08Z"
+        "status": "Out",
+        "updatedAt": "2026-11-30T20:29Z"
        },
        {
         "name": "Noah Ostlund",
@@ -4730,18 +6462,6 @@
         "position": "C",
         "status": "Injured Reserve",
         "updatedAt": "2026-11-27T19:25Z"
-       },
-       {
-        "name": "Konsta Helenius",
-        "position": "C",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-11-12T21:00Z"
-       },
-       {
-        "name": "Matt Grzelcyk",
-        "position": "D",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-10-13T20:51Z"
        }
       ],
       "roster": [
@@ -4882,8 +6602,8 @@
        {
         "name": "Colton Dach",
         "position": "C",
-        "status": "Day-To-Day",
-        "updatedAt": "2026-11-29T14:03Z"
+        "status": "Out",
+        "updatedAt": "2026-11-30T21:19Z"
        },
        {
         "name": "Filip Hallander",
@@ -5062,9 +6782,9 @@
     },
     "problems": [],
     "goalieNews": {
-     "checkedAt": "2026-11-30T08:48:46.218036+00:00",
+     "checkedAt": "2026-12-01T04:34:13.094357+00:00",
      "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-01&refresh=1796028526",
+     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-01&refresh=1796099653",
      "status": "available",
      "sides": {
       "away": {
@@ -5075,26 +6795,26 @@
       },
       "home": {
        "name": "Devon Levi",
-       "status": "Expected",
-       "resolution": "agrees",
+       "status": "Confirmed",
+       "resolution": "confirmed",
        "playerId": 8482221
       }
      }
     },
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
-     "dataThrough": "2026-11-29",
+     "dataThrough": "2026-11-30",
      "baseGoals": [
-      3.0332,
-      3.4519
+      3.0356,
+      3.4535
      ],
      "adjustedGoals": [
-      3.0337317065497613,
-      3.4688100520351246
+      3.026986883046344,
+      3.469394064250084
      ],
      "featureDelta": [
-      0.023163088660214715,
-      0.14278487846160315
+      -0.06567040909332339,
+      0.12305116626602997
      ],
      "priorOnlyPlayers": {
       "away": [],
@@ -5113,11 +6833,6 @@
          "id": 8480802,
          "position": "C",
          "name": "Ryan McLeod"
-        },
-        {
-         "id": 8484145,
-         "position": "L",
-         "name": "Zach Benson"
         },
         {
          "id": 8482097,
@@ -5155,6 +6870,11 @@
          "name": "Justin Danforth"
         },
         {
+         "id": 8484797,
+         "position": "C",
+         "name": "Konsta Helenius"
+        },
+        {
          "id": 8479359,
          "position": "L",
          "name": "Beck Malenstyn"
@@ -5180,6 +6900,11 @@
          "name": "Mattias Samuelsson"
         },
         {
+         "id": 8476891,
+         "position": "D",
+         "name": "Matt Grzelcyk"
+        },
+        {
          "id": 8482803,
          "position": "D",
          "name": "Olen Zellweger"
@@ -5188,18 +6913,13 @@
          "id": 8479982,
          "position": "D",
          "name": "Conor Timmins"
-        },
-        {
-         "id": 8481806,
-         "position": "D",
-         "name": "Louis Crevier"
         }
        ],
        "absences": [
         {
          "name": "Zach Benson",
          "id": 8484145,
-         "status": "Day-To-Day",
+         "status": "Out",
          "baselineParticipation": 0.933,
          "productionAbovePositionMean": 0.0283
         },
@@ -5208,28 +6928,14 @@
          "id": 8483500,
          "status": "Injured Reserve",
          "baselineParticipation": 0.8861,
-         "productionAbovePositionMean": -0.0297
+         "productionAbovePositionMean": -0.0296
         },
         {
          "name": "Tyson Kozak",
          "id": 8482896,
          "status": "Injured Reserve",
          "baselineParticipation": 0.5852,
-         "productionAbovePositionMean": -0.1783
-        },
-        {
-         "name": "Konsta Helenius",
-         "id": 8484797,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.2968,
-         "productionAbovePositionMean": -0.0695
-        },
-        {
-         "name": "Matt Grzelcyk",
-         "id": 8476891,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.0211,
-         "productionAbovePositionMean": -0.04
+         "productionAbovePositionMean": -0.1782
         }
        ]
       },
@@ -5276,11 +6982,6 @@
          "name": "Alex Formenton"
         },
         {
-         "id": 8482703,
-         "position": "C",
-         "name": "Colton Dach"
-        },
-        {
          "id": 8478472,
          "position": "R",
          "name": "Mathieu Joseph"
@@ -5294,6 +6995,11 @@
          "id": 8486161,
          "position": "R",
          "name": "Owen Michaels"
+        },
+        {
+         "id": 8483455,
+         "position": "L",
+         "name": "Isaac Howard"
         },
         {
          "id": 8480803,
@@ -5330,7 +7036,7 @@
         {
          "name": "Colton Dach",
          "id": 8482703,
-         "status": "Day-To-Day",
+         "status": "Out",
          "baselineParticipation": 0.667,
          "productionAbovePositionMean": -0.131
         },
@@ -5369,37 +7075,23 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.7177,
-        3.0929
-       ]
-      },
-      {
-       "label": "BUF questionable skaters OUT",
-       "rates": [
-        2.707419668125964,
-        3.109627387155521
-       ]
-      },
-      {
-       "label": "EDM questionable skaters OUT",
-       "rates": [
-        2.7184479464277422,
-        3.106036290366137
+        2.7199,
+        3.0943
        ]
       }
      ]
     },
     "skaterModelStatus": "adjusted",
-    "skaterCheckedAt": "2026-11-30T08:48:48.340411+00:00",
+    "skaterCheckedAt": "2026-12-01T04:34:20.028895+00:00",
     "skaterNote": null,
     "blockReason": null
    },
    "v4": {
     "version": "v4.2-independent-goalie-xga-skater-v1",
-    "la": 3.0337,
-    "lh": 3.4688,
-    "ra": 2.7182,
-    "rh": 3.1081,
+    "la": 3.027,
+    "lh": 3.4694,
+    "ra": 2.7122,
+    "rh": 3.1086,
     "sim": {
      "pull3": 0.4
     },
@@ -5407,15 +7099,15 @@
      {
       "label": "legacy team-shot-share goalie proxy",
       "rates": [
-       2.7220931707023963,
-       3.087978292351263
+       2.7244284119839293,
+       3.090714494519123
       ]
      }
     ],
     "goalieQualityPolicy": "goalie-specific-xga-v1",
     "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.41315,
-    "calib": 1.0127,
+    "betaGq": 0.41713,
+    "calib": 1.0134,
     "goalies": {
      "away": {
       "name": "Alex Lyon",
@@ -5472,21 +7164,8 @@
       "id": 8482221,
       "gq": -0.0018,
       "mode": "named",
-      "status": "Expected",
-      "candidates": [
-       {
-        "id": 8477465,
-        "name": "Tristan Jarry",
-        "gq": -0.0044,
-        "mode": "named"
-       },
-       {
-        "id": 8482221,
-        "name": "Devon Levi",
-        "gq": -0.0018,
-        "mode": "named"
-       }
-      ],
+      "status": "Confirmed",
+      "candidates": [],
       "table": [
        {
         "id": 8482221,
@@ -5512,7 +7191,7 @@
       ]
      }
     },
-    "trainedThrough": "2026-11-29",
+    "trainedThrough": "2026-11-30",
     "rest": {
      "away": 4,
      "home": 3
@@ -5528,7 +7207,7 @@
     "form": {
      "away": {
       "gf": 1.032,
-      "ga": 1.024,
+      "ga": 1.023,
       "xf": 0.99,
       "xa": 1.014
      },
@@ -5547,27 +7226,27 @@
       "xa": 1.003
      },
      "home": {
-      "gf": 1.038,
+      "gf": 1.037,
       "ga": 0.984,
       "xf": 0.958,
       "xa": 0.975
      }
     },
-    "at": "2026-11-30T08:48:48Z",
+    "at": "2026-12-01T04:34:19Z",
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
-     "dataThrough": "2026-11-29",
+     "dataThrough": "2026-11-30",
      "baseGoals": [
-      3.0332,
-      3.4519
+      3.0356,
+      3.4535
      ],
      "adjustedGoals": [
-      3.0337317065497613,
-      3.4688100520351246
+      3.026986883046344,
+      3.469394064250084
      ],
      "featureDelta": [
-      0.023163088660214715,
-      0.14278487846160315
+      -0.06567040909332339,
+      0.12305116626602997
      ],
      "priorOnlyPlayers": {
       "away": [],
@@ -5586,11 +7265,6 @@
          "id": 8480802,
          "position": "C",
          "name": "Ryan McLeod"
-        },
-        {
-         "id": 8484145,
-         "position": "L",
-         "name": "Zach Benson"
         },
         {
          "id": 8482097,
@@ -5628,6 +7302,11 @@
          "name": "Justin Danforth"
         },
         {
+         "id": 8484797,
+         "position": "C",
+         "name": "Konsta Helenius"
+        },
+        {
          "id": 8479359,
          "position": "L",
          "name": "Beck Malenstyn"
@@ -5653,6 +7332,11 @@
          "name": "Mattias Samuelsson"
         },
         {
+         "id": 8476891,
+         "position": "D",
+         "name": "Matt Grzelcyk"
+        },
+        {
          "id": 8482803,
          "position": "D",
          "name": "Olen Zellweger"
@@ -5661,18 +7345,13 @@
          "id": 8479982,
          "position": "D",
          "name": "Conor Timmins"
-        },
-        {
-         "id": 8481806,
-         "position": "D",
-         "name": "Louis Crevier"
         }
        ],
        "absences": [
         {
          "name": "Zach Benson",
          "id": 8484145,
-         "status": "Day-To-Day",
+         "status": "Out",
          "baselineParticipation": 0.933,
          "productionAbovePositionMean": 0.0283
         },
@@ -5681,28 +7360,14 @@
          "id": 8483500,
          "status": "Injured Reserve",
          "baselineParticipation": 0.8861,
-         "productionAbovePositionMean": -0.0297
+         "productionAbovePositionMean": -0.0296
         },
         {
          "name": "Tyson Kozak",
          "id": 8482896,
          "status": "Injured Reserve",
          "baselineParticipation": 0.5852,
-         "productionAbovePositionMean": -0.1783
-        },
-        {
-         "name": "Konsta Helenius",
-         "id": 8484797,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.2968,
-         "productionAbovePositionMean": -0.0695
-        },
-        {
-         "name": "Matt Grzelcyk",
-         "id": 8476891,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.0211,
-         "productionAbovePositionMean": -0.04
+         "productionAbovePositionMean": -0.1782
         }
        ]
       },
@@ -5749,11 +7414,6 @@
          "name": "Alex Formenton"
         },
         {
-         "id": 8482703,
-         "position": "C",
-         "name": "Colton Dach"
-        },
-        {
          "id": 8478472,
          "position": "R",
          "name": "Mathieu Joseph"
@@ -5767,6 +7427,11 @@
          "id": 8486161,
          "position": "R",
          "name": "Owen Michaels"
+        },
+        {
+         "id": 8483455,
+         "position": "L",
+         "name": "Isaac Howard"
         },
         {
          "id": 8480803,
@@ -5803,7 +7468,7 @@
         {
          "name": "Colton Dach",
          "id": 8482703,
-         "status": "Day-To-Day",
+         "status": "Out",
          "baselineParticipation": 0.667,
          "productionAbovePositionMean": -0.131
         },
@@ -5842,22 +7507,8 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.7177,
-        3.0929
-       ]
-      },
-      {
-       "label": "BUF questionable skaters OUT",
-       "rates": [
-        2.707419668125964,
-        3.109627387155521
-       ]
-      },
-      {
-       "label": "EDM questionable skaters OUT",
-       "rates": [
-        2.7184479464277422,
-        3.106036290366137
+        2.7199,
+        3.0943
        ]
       }
      ]
@@ -5875,7 +7526,17 @@
    "state": "FUT",
    "final": null,
    "espnId": "401892835",
-   "odds": null,
+   "odds": {
+    "provider": "Draft Kings",
+    "details": "COL -118",
+    "mlAway": -118.0,
+    "mlHome": -102.0,
+    "total": 6.5,
+    "over": 110.0,
+    "under": -130.0,
+    "mlAwayOpen": -118.0,
+    "mlHomeOpen": -102.0
+   },
    "goalies": {
     "away": {
      "name": "Mackenzie Blackwood",
@@ -5905,9 +7566,9 @@
       "tokenId": "89042818769905903853424030625097398614259395630807748895481684978410437047811",
       "status": "open",
       "periodType": null,
-      "ask": 0.52,
-      "bid": 0.51,
-      "volume": 137.362212,
+      "ask": 0.55,
+      "bid": 0.54,
+      "volume": 4517.9723460000005,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -5920,9 +7581,9 @@
       "tokenId": "58539657727391155736677941608553559543736526252389951236997502060020887339778",
       "status": "open",
       "periodType": null,
-      "ask": 0.49,
-      "bid": 0.48,
-      "volume": 137.362212,
+      "ask": 0.46,
+      "bid": 0.45,
+      "volume": 4517.9723460000005,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -5940,7 +7601,7 @@
       "tokenId": "56045999918300086109944314034895915180076325742685712949844443234968410871207",
       "status": "open",
       "periodType": null,
-      "ask": 0.81,
+      "ask": 0.8,
       "bid": 0.78,
       "volume": null,
       "fee": {
@@ -5959,7 +7620,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.22,
-      "bid": 0.19,
+      "bid": 0.2,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -5976,8 +7637,8 @@
       "tokenId": "110066774339931573041294571935999700061211033532333394551237695395066853345701",
       "status": "open",
       "periodType": null,
-      "ask": 0.64,
-      "bid": 0.53,
+      "ask": 0.59,
+      "bid": 0.57,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -5994,8 +7655,8 @@
       "tokenId": "114043379947742878379997921118130149686548270220402736796925790575048789598709",
       "status": "open",
       "periodType": null,
-      "ask": 0.47,
-      "bid": 0.36,
+      "ask": 0.43,
+      "bid": 0.41,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -6012,8 +7673,8 @@
       "tokenId": "10808646297619821797410872326071773022561176094068957434193139472254210238375",
       "status": "open",
       "periodType": null,
-      "ask": 0.57,
-      "bid": 0.42,
+      "ask": 0.47,
+      "bid": 0.45,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -6030,8 +7691,8 @@
       "tokenId": "57874928617421021176963259288177484033231972139389547255215508506713024241163",
       "status": "open",
       "periodType": null,
-      "ask": 0.58,
-      "bid": 0.43,
+      "ask": 0.55,
+      "bid": 0.53,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -6048,8 +7709,8 @@
       "tokenId": "39652340691950092237896031925475392912084737484586895819167438065079696772315",
       "status": "open",
       "periodType": null,
-      "ask": 0.27,
-      "bid": 0.25,
+      "ask": 0.28,
+      "bid": 0.26,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -6066,8 +7727,368 @@
       "tokenId": "103003913064470082636144730817825549118077060006523236592615519794420978204678",
       "status": "open",
       "periodType": null,
+      "ask": 0.74,
+      "bid": 0.72,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "COL -1.5",
+      "includesOTSO": true,
+      "team": "COL",
+      "line": -1.5,
+      "marketId": "POLY-7477622-0",
+      "tokenId": "84592323876536021506139466575682378327837179424992585451559190044356943500523",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.33,
+      "bid": 0.31,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "BOS +1.5",
+      "includesOTSO": true,
+      "team": "BOS",
+      "line": 1.5,
+      "marketId": "POLY-7477622-1",
+      "tokenId": "51058200361399421851879644011824500200288195736764762297988827361460025460659",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.69,
+      "bid": 0.67,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "BOS -3.5",
+      "includesOTSO": true,
+      "team": "BOS",
+      "line": -3.5,
+      "marketId": "POLY-7477623-0",
+      "tokenId": "9754527762492122172110621167874634413182653473178286762949756741596395996421",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.48,
+      "bid": 0.03,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "COL +3.5",
+      "includesOTSO": true,
+      "team": "COL",
+      "line": 3.5,
+      "marketId": "POLY-7477623-1",
+      "tokenId": "86471133474647141503355175223457238589327468364275772576794162551387853253997",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.97,
+      "bid": 0.52,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "BOS -2.5",
+      "includesOTSO": true,
+      "team": "BOS",
+      "line": -2.5,
+      "marketId": "POLY-7477624-0",
+      "tokenId": "94958472999019551512256514728196095116790221605107608925195896816083658231093",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.17,
+      "bid": 0.16,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "COL +2.5",
+      "includesOTSO": true,
+      "team": "COL",
+      "line": 2.5,
+      "marketId": "POLY-7477624-1",
+      "tokenId": "53268173971001917230285546177969126832044344700504861674323870567046086839028",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.84,
+      "bid": 0.83,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "BOS -1.5",
+      "includesOTSO": true,
+      "team": "BOS",
+      "line": -1.5,
+      "marketId": "POLY-7477625-0",
+      "tokenId": "98334110611157749348964974030788118409896880655855317962912441806047736871086",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.26,
+      "bid": 0.25,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "COL +1.5",
+      "includesOTSO": true,
+      "team": "COL",
+      "line": 1.5,
+      "marketId": "POLY-7477625-1",
+      "tokenId": "15054256919442354397076678700881747515189695966648306899026625490656120555493",
+      "status": "open",
+      "periodType": null,
       "ask": 0.75,
-      "bid": 0.73,
+      "bid": 0.74,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "COL -3.5",
+      "includesOTSO": true,
+      "team": "COL",
+      "line": -3.5,
+      "marketId": "POLY-7477626-0",
+      "tokenId": "89745790125228708712903618090859054471172196528365102709776163455052613870367",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.51,
+      "bid": 0.03,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "BOS +3.5",
+      "includesOTSO": true,
+      "team": "BOS",
+      "line": 3.5,
+      "marketId": "POLY-7477626-1",
+      "tokenId": "3529078701586718709727290810406384322314489916969169292467550673727040887205",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.97,
+      "bid": 0.49,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "COL -2.5",
+      "includesOTSO": true,
+      "team": "COL",
+      "line": -2.5,
+      "marketId": "POLY-7477627-0",
+      "tokenId": "91095189353641586445530095375193440726917295787108246591564119154818995957201",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.22,
+      "bid": 0.2,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "BOS +2.5",
+      "includesOTSO": true,
+      "team": "BOS",
+      "line": 2.5,
+      "marketId": "POLY-7477627-1",
+      "tokenId": "82364322121070347732486794455783867746253872599845130354683286940059999908828",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.8,
+      "bid": 0.78,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 2.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 2.5,
+      "marketId": "POLY-7477628-0",
+      "tokenId": "60611528457141730494770689355082360479176243936806015250176253633965835978449",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.98,
+      "bid": 0.951,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 2.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 2.5,
+      "marketId": "POLY-7477628-1",
+      "tokenId": "64647820424494050619458376144470299031299180199805550804263543740911058349409",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.049,
+      "bid": 0.02,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 3.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 3.5,
+      "marketId": "POLY-7477629-0",
+      "tokenId": "13259673692353223293632174346550225394769654480276825383381622105634519099393",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.89,
+      "bid": 0.86,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 3.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 3.5,
+      "marketId": "POLY-7477629-1",
+      "tokenId": "110273245626319532965835326544400186479455995212196347676517969390343270342301",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.14,
+      "bid": 0.11,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 8.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 8.5,
+      "marketId": "POLY-7477630-0",
+      "tokenId": "73273624447079270700368288558265219692786195316677027484233448131364280696405",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.2,
+      "bid": 0.19,
+      "volume": 6.1,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 8.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 8.5,
+      "marketId": "POLY-7477630-1",
+      "tokenId": "80797364681168023384885556199489085365521266996552298420481626573210119840911",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.81,
+      "bid": 0.8,
+      "volume": 6.1,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 9.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 9.5,
+      "marketId": "POLY-7477631-0",
+      "tokenId": "7244094234157152858713014491762145420008416104008722210083379508292778794225",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.08,
+      "bid": 0.06,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 9.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 9.5,
+      "marketId": "POLY-7477631-1",
+      "tokenId": "2623007405498501443509947942903002740937148358939130699162809000247268813297",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.94,
+      "bid": 0.92,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -6076,11 +8097,11 @@
      }
     ],
     "extraIncludesOTSO": true,
-    "fetchedAt": "2026-11-30T08:48:43Z",
+    "fetchedAt": "2026-12-01T04:34:10Z",
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-11-30T08:48:45.248209+00:00",
+    "checkedAt": "2026-12-01T04:34:12.030845+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -6096,12 +8117,6 @@
         "position": "C",
         "status": "Injured Reserve",
         "updatedAt": "2026-11-28T18:52Z"
-       },
-       {
-        "name": "Josh Manson",
-        "position": "D",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-11-09T22:18Z"
        },
        {
         "name": "Zachary L'Heureux",
@@ -6243,17 +8258,22 @@
        {
         "name": "Elias Lindholm",
         "position": "C",
-        "status": "Day-To-Day",
-        "updatedAt": "2026-11-30T00:13Z"
+        "status": "Injured Reserve",
+        "updatedAt": "2026-11-30T17:34Z"
        },
        {
         "name": "David Pastrnak",
         "position": "RW",
-        "status": "Out",
-        "updatedAt": "2026-11-28T16:55Z"
+        "status": "Injured Reserve",
+        "updatedAt": "2026-11-30T15:47Z"
        }
       ],
       "roster": [
+       {
+        "id": 8482213,
+        "position": "C",
+        "name": "Riley Duran"
+       },
        {
         "id": 8479987,
         "position": "C",
@@ -6374,9 +8394,9 @@
     },
     "problems": [],
     "goalieNews": {
-     "checkedAt": "2026-11-30T08:48:46.218036+00:00",
+     "checkedAt": "2026-12-01T04:34:13.094357+00:00",
      "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-01&refresh=1796028526",
+     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-01&refresh=1796099653",
      "status": "available",
      "sides": {
       "away": {
@@ -6395,18 +8415,18 @@
     },
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
-     "dataThrough": "2026-11-29",
+     "dataThrough": "2026-11-30",
      "baseGoals": [
-      3.3427,
-      3.1141
+      3.346,
+      3.1073
      ],
      "adjustedGoals": [
-      3.3179481220659763,
-      3.0732338469655764
+      3.331644506580757,
+      3.053350362838821
      ],
      "featureDelta": [
-      -0.26500729024688485,
-      -0.411693303954794
+      -0.18980291693312035,
+      -0.5253244801113928
      ],
      "priorOnlyPlayers": {
       "away": [],
@@ -6497,14 +8517,14 @@
          "name": "Brent Burns"
         },
         {
+         "id": 8476312,
+         "position": "D",
+         "name": "Josh Manson"
+        },
+        {
          "id": 8484258,
          "position": "D",
          "name": "Sam Malinski"
-        },
-        {
-         "id": 8476422,
-         "position": "D",
-         "name": "Mike Reilly"
         }
        ],
        "absences": [
@@ -6513,7 +8533,7 @@
          "id": 8480039,
          "status": "Day-To-Day",
          "baselineParticipation": 0.8996,
-         "productionAbovePositionMean": 0.3805
+         "productionAbovePositionMean": 0.3806
         },
         {
          "name": "Nathan MacKinnon",
@@ -6523,18 +8543,11 @@
          "productionAbovePositionMean": 0.5732
         },
         {
-         "name": "Josh Manson",
-         "id": 8476312,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.5118,
-         "productionAbovePositionMean": -0.0009
-        },
-        {
          "name": "Zachary L'Heureux",
          "id": 8482742,
          "status": "Injured Reserve",
          "baselineParticipation": 0.0687,
-         "productionAbovePositionMean": -0.1425
+         "productionAbovePositionMean": -0.1424
         }
        ]
       },
@@ -6544,11 +8557,6 @@
          "id": 8478401,
          "position": "C",
          "name": "Pavel Zacha"
-        },
-        {
-         "id": 8477496,
-         "position": "C",
-         "name": "Elias Lindholm"
         },
         {
          "id": 8479987,
@@ -6584,6 +8592,11 @@
          "id": 8476374,
          "position": "C",
          "name": "Sean Kuraly"
+        },
+        {
+         "id": 8482213,
+         "position": "C",
+         "name": "Riley Duran"
         },
         {
          "id": 8479661,
@@ -6635,16 +8648,16 @@
         {
          "name": "Elias Lindholm",
          "id": 8477496,
-         "status": "Day-To-Day",
+         "status": "Injured Reserve",
          "baselineParticipation": 0.9804,
-         "productionAbovePositionMean": 0.0964
+         "productionAbovePositionMean": 0.0965
         },
         {
          "name": "David Pastrnak",
          "id": 8477956,
-         "status": "Out",
+         "status": "Injured Reserve",
          "baselineParticipation": 0.951,
-         "productionAbovePositionMean": 0.4278
+         "productionAbovePositionMean": 0.4279
         }
        ]
       }
@@ -6653,37 +8666,30 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.9951,
-        2.7902
+        2.998,
+        2.7842
        ]
       },
       {
        "label": "COL questionable skaters OUT",
        "rates": [
-        2.919264979784338,
-        2.75999431820792
-       ]
-      },
-      {
-       "label": "BOS questionable skaters OUT",
-       "rates": [
-        2.9750546249064573,
-        2.7378315410205767
+        2.9313118964128004,
+        2.742137901162849
        ]
       }
      ]
     },
     "skaterModelStatus": "adjusted",
-    "skaterCheckedAt": "2026-11-30T08:48:48.340411+00:00",
+    "skaterCheckedAt": "2026-12-01T04:34:20.028895+00:00",
     "skaterNote": null,
     "blockReason": null
    },
    "v4": {
     "version": "v4.2-independent-goalie-xga-skater-v1",
-    "la": 3.3179,
-    "lh": 3.0732,
-    "ra": 2.9729,
-    "rh": 2.7536,
+    "la": 3.3316,
+    "lh": 3.0534,
+    "ra": 2.9852,
+    "rh": 2.7358,
     "sim": {
      "pull3": 0.4
     },
@@ -6691,15 +8697,15 @@
      {
       "label": "legacy team-shot-share goalie proxy",
       "rates": [
-       3.004620392265151,
-       2.7625400929867676
+       3.0069894194147047,
+       2.7562993161429925
       ]
      }
     ],
     "goalieQualityPolicy": "goalie-specific-xga-v1",
     "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.41315,
-    "calib": 1.0127,
+    "betaGq": 0.41713,
+    "calib": 1.0134,
     "goalies": {
      "away": {
       "name": "Mackenzie Blackwood",
@@ -6748,7 +8754,7 @@
        {
         "id": 8480022,
         "name": "Michael DiPietro",
-        "gq": -0.0514,
+        "gq": -0.0492,
         "mode": "named"
        },
        {
@@ -6769,14 +8775,14 @@
        {
         "id": 8480022,
         "name": "M. DiPietro",
-        "gq": -0.0514,
+        "gq": -0.0492,
         "share": 0.303,
         "shots": 206
        }
       ]
      }
     },
-    "trainedThrough": "2026-11-29",
+    "trainedThrough": "2026-11-30",
     "rest": {
      "away": 3,
      "home": 2
@@ -6797,15 +8803,15 @@
       "xa": 0.92
      },
      "home": {
-      "gf": 1.044,
+      "gf": 1.043,
       "ga": 0.946,
-      "xf": 0.996,
-      "xa": 1.009
+      "xf": 0.993,
+      "xa": 1.008
      }
     },
     "recent": {
      "away": {
-      "gf": 1.106,
+      "gf": 1.105,
       "ga": 0.932,
       "xf": 1.042,
       "xa": 0.948
@@ -6813,25 +8819,25 @@
      "home": {
       "gf": 1.021,
       "ga": 0.981,
-      "xf": 1.009,
-      "xa": 0.999
+      "xf": 1.004,
+      "xa": 0.998
      }
     },
-    "at": "2026-11-30T08:48:48Z",
+    "at": "2026-12-01T04:34:19Z",
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
-     "dataThrough": "2026-11-29",
+     "dataThrough": "2026-11-30",
      "baseGoals": [
-      3.3427,
-      3.1141
+      3.346,
+      3.1073
      ],
      "adjustedGoals": [
-      3.3179481220659763,
-      3.0732338469655764
+      3.331644506580757,
+      3.053350362838821
      ],
      "featureDelta": [
-      -0.26500729024688485,
-      -0.411693303954794
+      -0.18980291693312035,
+      -0.5253244801113928
      ],
      "priorOnlyPlayers": {
       "away": [],
@@ -6922,14 +8928,14 @@
          "name": "Brent Burns"
         },
         {
+         "id": 8476312,
+         "position": "D",
+         "name": "Josh Manson"
+        },
+        {
          "id": 8484258,
          "position": "D",
          "name": "Sam Malinski"
-        },
-        {
-         "id": 8476422,
-         "position": "D",
-         "name": "Mike Reilly"
         }
        ],
        "absences": [
@@ -6938,7 +8944,7 @@
          "id": 8480039,
          "status": "Day-To-Day",
          "baselineParticipation": 0.8996,
-         "productionAbovePositionMean": 0.3805
+         "productionAbovePositionMean": 0.3806
         },
         {
          "name": "Nathan MacKinnon",
@@ -6948,18 +8954,11 @@
          "productionAbovePositionMean": 0.5732
         },
         {
-         "name": "Josh Manson",
-         "id": 8476312,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.5118,
-         "productionAbovePositionMean": -0.0009
-        },
-        {
          "name": "Zachary L'Heureux",
          "id": 8482742,
          "status": "Injured Reserve",
          "baselineParticipation": 0.0687,
-         "productionAbovePositionMean": -0.1425
+         "productionAbovePositionMean": -0.1424
         }
        ]
       },
@@ -6969,11 +8968,6 @@
          "id": 8478401,
          "position": "C",
          "name": "Pavel Zacha"
-        },
-        {
-         "id": 8477496,
-         "position": "C",
-         "name": "Elias Lindholm"
         },
         {
          "id": 8479987,
@@ -7009,6 +9003,11 @@
          "id": 8476374,
          "position": "C",
          "name": "Sean Kuraly"
+        },
+        {
+         "id": 8482213,
+         "position": "C",
+         "name": "Riley Duran"
         },
         {
          "id": 8479661,
@@ -7060,16 +9059,16 @@
         {
          "name": "Elias Lindholm",
          "id": 8477496,
-         "status": "Day-To-Day",
+         "status": "Injured Reserve",
          "baselineParticipation": 0.9804,
-         "productionAbovePositionMean": 0.0964
+         "productionAbovePositionMean": 0.0965
         },
         {
          "name": "David Pastrnak",
          "id": 8477956,
-         "status": "Out",
+         "status": "Injured Reserve",
          "baselineParticipation": 0.951,
-         "productionAbovePositionMean": 0.4278
+         "productionAbovePositionMean": 0.4279
         }
        ]
       }
@@ -7078,22 +9077,15 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.9951,
-        2.7902
+        2.998,
+        2.7842
        ]
       },
       {
        "label": "COL questionable skaters OUT",
        "rates": [
-        2.919264979784338,
-        2.75999431820792
-       ]
-      },
-      {
-       "label": "BOS questionable skaters OUT",
-       "rates": [
-        2.9750546249064573,
-        2.7378315410205767
+        2.9313118964128004,
+        2.742137901162849
        ]
       }
      ]
@@ -7111,7 +9103,17 @@
    "state": "FUT",
    "final": null,
    "espnId": "401892837",
-   "odds": null,
+   "odds": {
+    "provider": "Draft Kings",
+    "details": "DAL -170",
+    "mlAway": -170.0,
+    "mlHome": 142.0,
+    "total": 5.5,
+    "over": -122.0,
+    "under": 102.0,
+    "mlAwayOpen": -170.0,
+    "mlHomeOpen": 142.0
+   },
    "goalies": {
     "away": {
      "name": "Jake Oettinger",
@@ -7141,9 +9143,9 @@
       "tokenId": "102896032707759519881251426874438234180181829727509017654235883858546532064865",
       "status": "open",
       "periodType": null,
-      "ask": 0.59,
-      "bid": 0.58,
-      "volume": 2181.512175,
+      "ask": 0.62,
+      "bid": 0.61,
+      "volume": 7274.441443,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -7156,9 +9158,9 @@
       "tokenId": "92915800522786706405384590926096037205240886743319173172506549259707597725650",
       "status": "open",
       "periodType": null,
-      "ask": 0.42,
-      "bid": 0.41,
-      "volume": 2181.512175,
+      "ask": 0.39,
+      "bid": 0.38,
+      "volume": 7274.441443,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -7176,8 +9178,8 @@
       "tokenId": "104498578823558781180547423181137414945712595388847175173628860469752559786084",
       "status": "open",
       "periodType": null,
-      "ask": 0.79,
-      "bid": 0.73,
+      "ask": 0.76,
+      "bid": 0.74,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -7194,8 +9196,8 @@
       "tokenId": "86652189941353241191733985515242107147218675549931341423459520166084704051213",
       "status": "open",
       "periodType": null,
-      "ask": 0.27,
-      "bid": 0.21,
+      "ask": 0.26,
+      "bid": 0.24,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -7212,7 +9214,7 @@
       "tokenId": "24108464033644900107785652364941303671635586658032878954783763423339280098588",
       "status": "open",
       "periodType": null,
-      "ask": 0.53,
+      "ask": 0.54,
       "bid": 0.52,
       "volume": null,
       "fee": {
@@ -7231,7 +9233,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.48,
-      "bid": 0.47,
+      "bid": 0.46,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -7249,7 +9251,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.43,
-      "bid": 0.4,
+      "bid": 0.41,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -7266,7 +9268,7 @@
       "tokenId": "9878303615346893005697846057141799655658571934611964192683062868511295001707",
       "status": "open",
       "periodType": null,
-      "ask": 0.6,
+      "ask": 0.59,
       "bid": 0.57,
       "volume": null,
       "fee": {
@@ -7286,7 +9288,7 @@
       "periodType": null,
       "ask": 0.24,
       "bid": 0.21,
-      "volume": null,
+      "volume": 10.597826999999999,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -7304,6 +9306,366 @@
       "periodType": null,
       "ask": 0.79,
       "bid": 0.76,
+      "volume": 10.597826999999999,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "DAL -1.5",
+      "includesOTSO": true,
+      "team": "DAL",
+      "line": -1.5,
+      "marketId": "POLY-7478000-0",
+      "tokenId": "32171447353304209828805294581097991764270967611191744338947269059162593242899",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.39,
+      "bid": 0.38,
+      "volume": 660.7933400000001,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "SEA +1.5",
+      "includesOTSO": true,
+      "team": "SEA",
+      "line": 1.5,
+      "marketId": "POLY-7478000-1",
+      "tokenId": "112507724430104123558970593352986430446882847514878875717347365320059905735925",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.62,
+      "bid": 0.61,
+      "volume": 660.7933400000001,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "SEA -3.5",
+      "includesOTSO": true,
+      "team": "SEA",
+      "line": -3.5,
+      "marketId": "POLY-7478003-0",
+      "tokenId": "113744486093123522458236111443646056041997013856917848212480713804869970205681",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.42,
+      "bid": 0.03,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "DAL +3.5",
+      "includesOTSO": true,
+      "team": "DAL",
+      "line": 3.5,
+      "marketId": "POLY-7478003-1",
+      "tokenId": "64235726283150337104452142818487009265647204755658404675100317837859371825185",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.97,
+      "bid": 0.58,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "SEA -2.5",
+      "includesOTSO": true,
+      "team": "SEA",
+      "line": -2.5,
+      "marketId": "POLY-7478005-0",
+      "tokenId": "46380492916473220808007149695047469898509891875050178761893383282263904916810",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.13,
+      "bid": 0.11,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "DAL +2.5",
+      "includesOTSO": true,
+      "team": "DAL",
+      "line": 2.5,
+      "marketId": "POLY-7478005-1",
+      "tokenId": "40893297655778801146907502365713644835500490651869092623744737710142945511379",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.89,
+      "bid": 0.87,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "SEA -1.5",
+      "includesOTSO": true,
+      "team": "SEA",
+      "line": -1.5,
+      "marketId": "POLY-7478007-0",
+      "tokenId": "2126687444388814265686952383321142093541690434988079343324700739643683298638",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.2,
+      "bid": 0.19,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "DAL +1.5",
+      "includesOTSO": true,
+      "team": "DAL",
+      "line": 1.5,
+      "marketId": "POLY-7478007-1",
+      "tokenId": "99314772225304441540349958340740074293236301382758851638935311896763731342931",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.81,
+      "bid": 0.8,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "DAL -3.5",
+      "includesOTSO": true,
+      "team": "DAL",
+      "line": -3.5,
+      "marketId": "POLY-7478010-0",
+      "tokenId": "78266992689376070181480229951561029646083967824971058590118078094388851976274",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.61,
+      "bid": 0.03,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "SEA +3.5",
+      "includesOTSO": true,
+      "team": "SEA",
+      "line": 3.5,
+      "marketId": "POLY-7478010-1",
+      "tokenId": "33214566100859697266312101554757881081829551726172423165663977419331899100737",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.97,
+      "bid": 0.39,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "DAL -2.5",
+      "includesOTSO": true,
+      "team": "DAL",
+      "line": -2.5,
+      "marketId": "POLY-7478012-0",
+      "tokenId": "32070446572310108999588069828257771041369016014881700272782158484655311303734",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.26,
+      "bid": 0.24,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "SEA +2.5",
+      "includesOTSO": true,
+      "team": "SEA",
+      "line": 2.5,
+      "marketId": "POLY-7478012-1",
+      "tokenId": "37789975917653351976837993154067741379374392721440152245881545370586895905959",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.76,
+      "bid": 0.74,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 2.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 2.5,
+      "marketId": "POLY-7478014-0",
+      "tokenId": "69449395727220523357882897028266229061208947208631341685448621306950383119860",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.97,
+      "bid": 0.95,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 2.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 2.5,
+      "marketId": "POLY-7478014-1",
+      "tokenId": "67434139071442268317387176071171836396844312839649292778073907101767594833719",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.05,
+      "bid": 0.03,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 3.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 3.5,
+      "marketId": "POLY-7478017-0",
+      "tokenId": "53325462478697808591773834672116100644688124053209672853589640569854982861345",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.87,
+      "bid": 0.84,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 3.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 3.5,
+      "marketId": "POLY-7478017-1",
+      "tokenId": "27228162663510509150606380854034463926627777109401971645096892036758077134458",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.16,
+      "bid": 0.13,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 8.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 8.5,
+      "marketId": "POLY-7478019-0",
+      "tokenId": "75826486227788255347451700863217746334094598585152443730761630481439122072397",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.17,
+      "bid": 0.15,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 8.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 8.5,
+      "marketId": "POLY-7478019-1",
+      "tokenId": "76454613248208028332288912124909038627841896052584987601097161992375002251690",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.85,
+      "bid": 0.83,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 9.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 9.5,
+      "marketId": "POLY-7478021-0",
+      "tokenId": "72668160201226771615458748243132010251363173127782674059048288914425333059457",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.09,
+      "bid": 0.06,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 9.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 9.5,
+      "marketId": "POLY-7478021-1",
+      "tokenId": "59080804996387196573366806521750473417191410676328086340938241955225356337459",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.94,
+      "bid": 0.91,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -7312,11 +9674,11 @@
      }
     ],
     "extraIncludesOTSO": true,
-    "fetchedAt": "2026-11-30T08:48:43Z",
+    "fetchedAt": "2026-12-01T04:34:10Z",
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-11-30T08:48:45.248209+00:00",
+    "checkedAt": "2026-12-01T04:34:12.030845+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -7484,14 +9846,14 @@
        {
         "name": "Bobby McMann",
         "position": "C",
-        "status": "Day-To-Day",
-        "updatedAt": "2026-11-29T05:09Z"
+        "status": "Injured Reserve",
+        "updatedAt": "2026-11-30T19:10Z"
        },
        {
         "name": "Berkly Catton",
         "position": "C",
-        "status": "Day-To-Day",
-        "updatedAt": "2026-11-29T05:07Z"
+        "status": "Injured Reserve",
+        "updatedAt": "2026-11-30T19:10Z"
        },
        {
         "name": "Philipp Grubauer",
@@ -7504,12 +9866,6 @@
         "position": "C",
         "status": "Injured Reserve",
         "updatedAt": "2026-11-19T20:30Z"
-       },
-       {
-        "name": "Jared McCann",
-        "position": "LW",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-10-25T17:08Z"
        }
       ],
       "roster": [
@@ -7648,9 +10004,9 @@
     },
     "problems": [],
     "goalieNews": {
-     "checkedAt": "2026-11-30T08:48:46.218036+00:00",
+     "checkedAt": "2026-12-01T04:34:13.094357+00:00",
      "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-01&refresh=1796028526",
+     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-01&refresh=1796099653",
      "status": "available",
      "sides": {
       "away": {
@@ -7669,18 +10025,18 @@
     },
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
-     "dataThrough": "2026-11-29",
+     "dataThrough": "2026-11-30",
      "baseGoals": [
-      3.2173,
-      2.8406
+      3.2193,
+      2.8429
      ],
      "adjustedGoals": [
-      3.2350346264566157,
-      2.823841419732299
+      3.237369761208171,
+      2.823228868692686
      ],
      "featureDelta": [
-      0.13801509595852313,
-      -0.15178378101502846
+      0.13713326777598106,
+      -0.18126462862707726
      ],
      "priorOnlyPlayers": {
       "away": [],
@@ -7787,7 +10143,7 @@
          "id": 8478449,
          "status": "Day-To-Day",
          "baselineParticipation": 0.8863,
-         "productionAbovePositionMean": 0.1923
+         "productionAbovePositionMean": 0.1924
         },
         {
          "name": "Kyle Capobianco",
@@ -7808,7 +10164,7 @@
          "id": 8475168,
          "status": "Injured Reserve",
          "baselineParticipation": 0.1822,
-         "productionAbovePositionMean": 0.1942
+         "productionAbovePositionMean": 0.1943
         }
        ]
       },
@@ -7830,14 +10186,14 @@
          "name": "Jordan Eberle"
         },
         {
+         "id": 8477955,
+         "position": "L",
+         "name": "Jared McCann"
+        },
+        {
          "id": 8477919,
          "position": "C",
          "name": "Frederick Gaudreau"
-        },
-        {
-         "id": 8482259,
-         "position": "C",
-         "name": "Bobby McMann"
         },
         {
          "id": 8481554,
@@ -7848,11 +10204,6 @@
          "id": 8482713,
          "position": "R",
          "name": "Mackie Samoskevich"
-        },
-        {
-         "id": 8484800,
-         "position": "C",
-         "name": "Berkly Catton"
         },
         {
          "id": 8484241,
@@ -7873,6 +10224,11 @@
          "id": 8482874,
          "position": "R",
          "name": "Jacob Melanson"
+        },
+        {
+         "id": 8480876,
+         "position": "C",
+         "name": "Curtis Douglas"
         },
         {
          "id": 8477986,
@@ -7909,14 +10265,14 @@
         {
          "name": "Bobby McMann",
          "id": 8482259,
-         "status": "Day-To-Day",
+         "status": "Injured Reserve",
          "baselineParticipation": 0.8695,
-         "productionAbovePositionMean": 0.0176
+         "productionAbovePositionMean": 0.0177
         },
         {
          "name": "Berkly Catton",
          "id": 8484800,
-         "status": "Day-To-Day",
+         "status": "Injured Reserve",
          "baselineParticipation": 0.967,
          "productionAbovePositionMean": -0.048
         },
@@ -7927,13 +10283,6 @@
          "baselineParticipation": 0.0,
          "productionAbovePositionMean": 0.0,
          "note": "no recorded contribution in team baseline; position-average prior, not an estimated individual impact"
-        },
-        {
-         "name": "Jared McCann",
-         "id": 8477955,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.4553,
-         "productionAbovePositionMean": 0.1369
         }
        ]
       }
@@ -7942,37 +10291,30 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.8827,
-        2.5452
+        2.8845,
+        2.5472
        ]
       },
       {
        "label": "DAL questionable skaters OUT",
        "rates": [
-        2.8598270828777355,
-        2.5344951270514553
-       ]
-      },
-      {
-       "label": "SEA questionable skaters OUT",
-       "rates": [
-        2.9019281616719526,
-        2.5073589099447524
+        2.8618913334348113,
+        2.5339453469046553
        ]
       }
      ]
     },
     "skaterModelStatus": "adjusted",
-    "skaterCheckedAt": "2026-11-30T08:48:48.340411+00:00",
+    "skaterCheckedAt": "2026-12-01T04:34:20.028895+00:00",
     "skaterNote": null,
     "blockReason": null
    },
    "v4": {
     "version": "v4.2-independent-goalie-xga-skater-v1",
-    "la": 3.235,
-    "lh": 2.8238,
-    "ra": 2.8986,
-    "rh": 2.5302,
+    "la": 3.2374,
+    "lh": 2.8232,
+    "ra": 2.9007,
+    "rh": 2.5296,
     "sim": {
      "pull3": 0.4
     },
@@ -7980,15 +10322,15 @@
      {
       "label": "legacy team-shot-share goalie proxy",
       "rates": [
-       2.8757075473946987,
-       2.5408485336416637
+       2.8775891510806484,
+       2.5436468890733264
       ]
      }
     ],
     "goalieQualityPolicy": "goalie-specific-xga-v1",
     "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.41315,
-    "calib": 1.0127,
+    "betaGq": 0.41713,
+    "calib": 1.0134,
     "goalies": {
      "away": {
       "name": "Jake Oettinger",
@@ -8065,7 +10407,7 @@
       ]
      }
     },
-    "trainedThrough": "2026-11-29",
+    "trainedThrough": "2026-11-30",
     "rest": {
      "away": 3,
      "home": 3
@@ -8097,30 +10439,30 @@
       "gf": 0.986,
       "ga": 0.957,
       "xf": 0.98,
-      "xa": 1.0
+      "xa": 0.999
      },
      "home": {
-      "gf": 0.967,
+      "gf": 0.966,
       "ga": 1.024,
       "xf": 0.967,
       "xa": 1.033
      }
     },
-    "at": "2026-11-30T08:48:48Z",
+    "at": "2026-12-01T04:34:19Z",
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
-     "dataThrough": "2026-11-29",
+     "dataThrough": "2026-11-30",
      "baseGoals": [
-      3.2173,
-      2.8406
+      3.2193,
+      2.8429
      ],
      "adjustedGoals": [
-      3.2350346264566157,
-      2.823841419732299
+      3.237369761208171,
+      2.823228868692686
      ],
      "featureDelta": [
-      0.13801509595852313,
-      -0.15178378101502846
+      0.13713326777598106,
+      -0.18126462862707726
      ],
      "priorOnlyPlayers": {
       "away": [],
@@ -8227,7 +10569,7 @@
          "id": 8478449,
          "status": "Day-To-Day",
          "baselineParticipation": 0.8863,
-         "productionAbovePositionMean": 0.1923
+         "productionAbovePositionMean": 0.1924
         },
         {
          "name": "Kyle Capobianco",
@@ -8248,7 +10590,7 @@
          "id": 8475168,
          "status": "Injured Reserve",
          "baselineParticipation": 0.1822,
-         "productionAbovePositionMean": 0.1942
+         "productionAbovePositionMean": 0.1943
         }
        ]
       },
@@ -8270,14 +10612,14 @@
          "name": "Jordan Eberle"
         },
         {
+         "id": 8477955,
+         "position": "L",
+         "name": "Jared McCann"
+        },
+        {
          "id": 8477919,
          "position": "C",
          "name": "Frederick Gaudreau"
-        },
-        {
-         "id": 8482259,
-         "position": "C",
-         "name": "Bobby McMann"
         },
         {
          "id": 8481554,
@@ -8288,11 +10630,6 @@
          "id": 8482713,
          "position": "R",
          "name": "Mackie Samoskevich"
-        },
-        {
-         "id": 8484800,
-         "position": "C",
-         "name": "Berkly Catton"
         },
         {
          "id": 8484241,
@@ -8313,6 +10650,11 @@
          "id": 8482874,
          "position": "R",
          "name": "Jacob Melanson"
+        },
+        {
+         "id": 8480876,
+         "position": "C",
+         "name": "Curtis Douglas"
         },
         {
          "id": 8477986,
@@ -8349,14 +10691,14 @@
         {
          "name": "Bobby McMann",
          "id": 8482259,
-         "status": "Day-To-Day",
+         "status": "Injured Reserve",
          "baselineParticipation": 0.8695,
-         "productionAbovePositionMean": 0.0176
+         "productionAbovePositionMean": 0.0177
         },
         {
          "name": "Berkly Catton",
          "id": 8484800,
-         "status": "Day-To-Day",
+         "status": "Injured Reserve",
          "baselineParticipation": 0.967,
          "productionAbovePositionMean": -0.048
         },
@@ -8367,13 +10709,6 @@
          "baselineParticipation": 0.0,
          "productionAbovePositionMean": 0.0,
          "note": "no recorded contribution in team baseline; position-average prior, not an estimated individual impact"
-        },
-        {
-         "name": "Jared McCann",
-         "id": 8477955,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.4553,
-         "productionAbovePositionMean": 0.1369
         }
        ]
       }
@@ -8382,22 +10717,15 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.8827,
-        2.5452
+        2.8845,
+        2.5472
        ]
       },
       {
        "label": "DAL questionable skaters OUT",
        "rates": [
-        2.8598270828777355,
-        2.5344951270514553
-       ]
-      },
-      {
-       "label": "SEA questionable skaters OUT",
-       "rates": [
-        2.9019281616719526,
-        2.5073589099447524
+        2.8618913334348113,
+        2.5339453469046553
        ]
       }
      ]
@@ -8415,7 +10743,17 @@
    "state": "FUT",
    "final": null,
    "espnId": "401892838",
-   "odds": null,
+   "odds": {
+    "provider": "Draft Kings",
+    "details": "MIN -155",
+    "mlAway": -155.0,
+    "mlHome": 130.0,
+    "total": 6.5,
+    "over": -105.0,
+    "under": -115.0,
+    "mlAwayOpen": -155.0,
+    "mlHomeOpen": 130.0
+   },
    "goalies": {
     "away": {
      "name": "Jesper Wallstedt",
@@ -8447,7 +10785,7 @@
       "periodType": null,
       "ask": 0.6,
       "bid": 0.59,
-      "volume": 6.639343,
+      "volume": 3861.3637339999996,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -8462,7 +10800,7 @@
       "periodType": null,
       "ask": 0.41,
       "bid": 0.4,
-      "volume": 6.639343,
+      "volume": 3861.3637339999996,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -8480,9 +10818,9 @@
       "tokenId": "80459494901277460028852837088731717630750936084655452219365529665486372208309",
       "status": "open",
       "periodType": null,
-      "ask": 0.84,
-      "bid": 0.82,
-      "volume": null,
+      "ask": 0.83,
+      "bid": 0.81,
+      "volume": 11.52,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -8498,9 +10836,9 @@
       "tokenId": "48796026657555120199156495963823933906742081219990274106000944437551291367254",
       "status": "open",
       "periodType": null,
-      "ask": 0.18,
-      "bid": 0.16,
-      "volume": null,
+      "ask": 0.19,
+      "bid": 0.17,
+      "volume": 11.52,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -8516,7 +10854,7 @@
       "tokenId": "104547947761735479189910530672589105730271455818778659051164888380560775245895",
       "status": "open",
       "periodType": null,
-      "ask": 0.66,
+      "ask": 0.63,
       "bid": 0.61,
       "volume": null,
       "fee": {
@@ -8535,7 +10873,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.39,
-      "bid": 0.34,
+      "bid": 0.37,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -8552,7 +10890,7 @@
       "tokenId": "38272823776479620484269839365535656843807268375809760076140075927573397172939",
       "status": "open",
       "periodType": null,
-      "ask": 0.52,
+      "ask": 0.51,
       "bid": 0.5,
       "volume": null,
       "fee": {
@@ -8571,7 +10909,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.5,
-      "bid": 0.48,
+      "bid": 0.49,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -8588,8 +10926,8 @@
       "tokenId": "52860628756704960177347479365133337217447838357748873066934938624303155160343",
       "status": "open",
       "periodType": null,
-      "ask": 0.32,
-      "bid": 0.3,
+      "ask": 0.31,
+      "bid": 0.29,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -8606,8 +10944,368 @@
       "tokenId": "100858383539544264713863235107527788665337624522723338590718669080372648512607",
       "status": "open",
       "periodType": null,
-      "ask": 0.7,
-      "bid": 0.68,
+      "ask": 0.71,
+      "bid": 0.69,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "MIN -1.5",
+      "includesOTSO": true,
+      "team": "MIN",
+      "line": -1.5,
+      "marketId": "POLY-7477975-0",
+      "tokenId": "64761287400651595365285802774593536893725744411636713959561689390384466387438",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.38,
+      "bid": 0.37,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "ANA +1.5",
+      "includesOTSO": true,
+      "team": "ANA",
+      "line": 1.5,
+      "marketId": "POLY-7477975-1",
+      "tokenId": "1622453056125028892727102917265220047957179291325437361702687813303019805248",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.63,
+      "bid": 0.62,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "ANA -3.5",
+      "includesOTSO": true,
+      "team": "ANA",
+      "line": -3.5,
+      "marketId": "POLY-7477976-0",
+      "tokenId": "41926804662004462257937586956085669058073667932927452046102349702229281164047",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.44,
+      "bid": 0.03,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "MIN +3.5",
+      "includesOTSO": true,
+      "team": "MIN",
+      "line": 3.5,
+      "marketId": "POLY-7477976-1",
+      "tokenId": "80066621020442513292548787575774099023483356836637061375733528955197206344552",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.97,
+      "bid": 0.56,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "ANA -2.5",
+      "includesOTSO": true,
+      "team": "ANA",
+      "line": -2.5,
+      "marketId": "POLY-7477979-0",
+      "tokenId": "51452257625210785682581456999150172596538317581686352953746697759461381983313",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.13,
+      "bid": 0.12,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "MIN +2.5",
+      "includesOTSO": true,
+      "team": "MIN",
+      "line": 2.5,
+      "marketId": "POLY-7477979-1",
+      "tokenId": "73489273355218488954971161125851994622869125610244617707773875654174208467909",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.88,
+      "bid": 0.87,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "ANA -1.5",
+      "includesOTSO": true,
+      "team": "ANA",
+      "line": -1.5,
+      "marketId": "POLY-7477981-0",
+      "tokenId": "45038721978096255658528349121280832890188264142835407128043596638370813781948",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.22,
+      "bid": 0.2,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "MIN +1.5",
+      "includesOTSO": true,
+      "team": "MIN",
+      "line": 1.5,
+      "marketId": "POLY-7477981-1",
+      "tokenId": "28477465139618116037468008710864272577823475463842714869915617496046656776387",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.8,
+      "bid": 0.78,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "MIN -3.5",
+      "includesOTSO": true,
+      "team": "MIN",
+      "line": -3.5,
+      "marketId": "POLY-7477983-0",
+      "tokenId": "50787926275151514289963929259594471877931436095518328717805890314859486791546",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.6,
+      "bid": 0.03,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "ANA +3.5",
+      "includesOTSO": true,
+      "team": "ANA",
+      "line": 3.5,
+      "marketId": "POLY-7477983-1",
+      "tokenId": "15919969395910529028774196074231342648807656175496230764483647119144828382478",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.97,
+      "bid": 0.4,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "MIN -2.5",
+      "includesOTSO": true,
+      "team": "MIN",
+      "line": -2.5,
+      "marketId": "POLY-7477986-0",
+      "tokenId": "41826875908448728153343595681746032629740683841014664280265027040599006247496",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.26,
+      "bid": 0.25,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "ANA +2.5",
+      "includesOTSO": true,
+      "team": "ANA",
+      "line": 2.5,
+      "marketId": "POLY-7477986-1",
+      "tokenId": "51020267569258546425304387205779687519008357182419163569574253289663396148631",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.75,
+      "bid": 0.74,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 2.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 2.5,
+      "marketId": "POLY-7477988-0",
+      "tokenId": "27048987460592015675095510702438477547244557266106196296335090062451420384136",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.98,
+      "bid": 0.96,
+      "volume": 17.39998,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 2.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 2.5,
+      "marketId": "POLY-7477988-1",
+      "tokenId": "60198937630242634010030624852271941794607685425523887521231610395989629537061",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.04,
+      "bid": 0.02,
+      "volume": 17.39998,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 3.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 3.5,
+      "marketId": "POLY-7477990-0",
+      "tokenId": "109457985776864778062263317173609136981541458913448091013299426824521577465150",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.91,
+      "bid": 0.89,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 3.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 3.5,
+      "marketId": "POLY-7477990-1",
+      "tokenId": "61997075318126689362207376687310998406632116100412267562604412208206433850194",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.11,
+      "bid": 0.09,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 8.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 8.5,
+      "marketId": "POLY-7477993-0",
+      "tokenId": "39794383902145317095895525912159631510365714067463346513981874181109643971143",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.22,
+      "bid": 0.19,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 8.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 8.5,
+      "marketId": "POLY-7477993-1",
+      "tokenId": "108717253267230920237883351029797834356770392089141126532036813395133575116763",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.81,
+      "bid": 0.78,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 9.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 9.5,
+      "marketId": "POLY-7477995-0",
+      "tokenId": "43378547062477486115979902496115615753428501729330159403869988766652905416828",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.11,
+      "bid": 0.09,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 9.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 9.5,
+      "marketId": "POLY-7477995-1",
+      "tokenId": "98523398372585246251434530383315370734204618072770746259262784298468911978122",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.91,
+      "bid": 0.89,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -8616,11 +11314,11 @@
      }
     ],
     "extraIncludesOTSO": true,
-    "fetchedAt": "2026-11-30T08:48:43Z",
+    "fetchedAt": "2026-12-01T04:34:10Z",
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-11-30T08:48:45.248209+00:00",
+    "checkedAt": "2026-12-01T04:34:12.030845+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -8629,7 +11327,7 @@
         "name": "Danila Yurov",
         "position": "RW",
         "status": "Out",
-        "updatedAt": "2026-11-29T18:49Z"
+        "updatedAt": "2026-11-30T16:28Z"
        },
        {
         "name": "Olli Maatta",
@@ -8689,6 +11387,11 @@
         "id": 8477446,
         "position": "C",
         "name": "Michael McCarron"
+       },
+       {
+        "id": 8475752,
+        "position": "C",
+        "name": "Tyler Pitlick"
        },
        {
         "id": 8485702,
@@ -8769,6 +11472,12 @@
      },
      "home": {
       "injuries": [
+       {
+        "name": "Laurent Brossoit",
+        "position": "G",
+        "status": "Day-To-Day",
+        "updatedAt": "2026-11-30T18:49Z"
+       },
        {
         "name": "A.J. Greer",
         "position": "LW",
@@ -8918,9 +11627,9 @@
     },
     "problems": [],
     "goalieNews": {
-     "checkedAt": "2026-11-30T08:48:46.218036+00:00",
+     "checkedAt": "2026-12-01T04:34:13.094357+00:00",
      "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-01&refresh=1796028526",
+     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-01&refresh=1796099653",
      "status": "available",
      "sides": {
       "away": {
@@ -8939,18 +11648,18 @@
     },
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
-     "dataThrough": "2026-11-29",
+     "dataThrough": "2026-11-30",
      "baseGoals": [
       3.377,
-      2.9544
+      2.9535
      ],
      "adjustedGoals": [
-      3.340549552082735,
-      2.9690826028652864
+      3.340551590497498,
+      2.9681828529692584
      ],
      "featureDelta": [
-      -0.297325619335583,
-      0.1040733529742145
+      -0.29730198903513994,
+      0.1041218891404333
      ],
      "priorOnlyPlayers": {
       "away": [],
@@ -9057,21 +11766,21 @@
          "id": 8483525,
          "status": "Out",
          "baselineParticipation": 0.9395,
-         "productionAbovePositionMean": -0.0489
+         "productionAbovePositionMean": -0.0488
         },
         {
          "name": "Olli Maatta",
          "id": 8476874,
          "status": "Injured Reserve",
          "baselineParticipation": 0.4659,
-         "productionAbovePositionMean": -0.0332
+         "productionAbovePositionMean": -0.0333
         },
         {
          "name": "Quinn Hughes",
          "id": 8480800,
          "status": "Injured Reserve",
          "baselineParticipation": 0.7633,
-         "productionAbovePositionMean": 0.3863
+         "productionAbovePositionMean": 0.3862
         }
        ]
       },
@@ -9174,14 +11883,14 @@
          "id": 8478421,
          "status": "Injured Reserve",
          "baselineParticipation": 0.3052,
-         "productionAbovePositionMean": -0.0907
+         "productionAbovePositionMean": -0.0906
         },
         {
          "name": "Leo Carlsson",
          "id": 8484153,
          "status": "Injured Reserve",
          "baselineParticipation": 0.8145,
-         "productionAbovePositionMean": 0.2082
+         "productionAbovePositionMean": 0.2083
         }
        ]
       }
@@ -9190,23 +11899,23 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        3.0258,
-        2.6472
+        3.0257,
+        2.6464
        ]
       }
      ]
     },
     "skaterModelStatus": "adjusted",
-    "skaterCheckedAt": "2026-11-30T08:48:48.340411+00:00",
+    "skaterCheckedAt": "2026-12-01T04:34:20.028895+00:00",
     "skaterNote": null,
     "blockReason": null
    },
    "v4": {
     "version": "v4.2-independent-goalie-xga-skater-v1",
-    "la": 3.3405,
-    "lh": 2.9691,
+    "la": 3.3406,
+    "lh": 2.9682,
     "ra": 2.9931,
-    "rh": 2.6603,
+    "rh": 2.6595,
     "sim": {
      "pull3": 0.4
     },
@@ -9214,15 +11923,15 @@
      {
       "label": "legacy team-shot-share goalie proxy",
       "rates": [
-       3.0263214353592747,
-       2.6833184660869174
+       3.0265421589821115,
+       2.6821523635029165
       ]
      }
     ],
     "goalieQualityPolicy": "goalie-specific-xga-v1",
     "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.41315,
-    "calib": 1.0127,
+    "betaGq": 0.41713,
+    "calib": 1.0134,
     "goalies": {
      "away": {
       "name": "Jesper Wallstedt",
@@ -9234,7 +11943,7 @@
        {
         "id": 8479406,
         "name": "Filip Gustavsson",
-        "gq": -0.0347,
+        "gq": -0.0329,
         "mode": "named"
        },
        {
@@ -9261,7 +11970,7 @@
        {
         "id": 8479406,
         "name": "F. Gustavsson",
-        "gq": -0.0347,
+        "gq": -0.0329,
         "share": 0.245,
         "shots": 2658
        },
@@ -9325,7 +12034,7 @@
       ]
      }
     },
-    "trainedThrough": "2026-11-29",
+    "trainedThrough": "2026-11-30",
     "rest": {
      "away": 2,
      "home": 3
@@ -9342,11 +12051,11 @@
      "away": {
       "gf": 1.073,
       "ga": 0.875,
-      "xf": 1.063,
-      "xa": 0.919
+      "xf": 1.062,
+      "xa": 0.917
      },
      "home": {
-      "gf": 1.08,
+      "gf": 1.079,
       "ga": 1.115,
       "xf": 1.013,
       "xa": 1.038
@@ -9356,8 +12065,8 @@
      "away": {
       "gf": 1.07,
       "ga": 0.912,
-      "xf": 1.027,
-      "xa": 0.934
+      "xf": 1.025,
+      "xa": 0.931
      },
      "home": {
       "gf": 1.078,
@@ -9366,21 +12075,21 @@
       "xa": 1.009
      }
     },
-    "at": "2026-11-30T08:48:48Z",
+    "at": "2026-12-01T04:34:19Z",
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
-     "dataThrough": "2026-11-29",
+     "dataThrough": "2026-11-30",
      "baseGoals": [
       3.377,
-      2.9544
+      2.9535
      ],
      "adjustedGoals": [
-      3.340549552082735,
-      2.9690826028652864
+      3.340551590497498,
+      2.9681828529692584
      ],
      "featureDelta": [
-      -0.297325619335583,
-      0.1040733529742145
+      -0.29730198903513994,
+      0.1041218891404333
      ],
      "priorOnlyPlayers": {
       "away": [],
@@ -9487,21 +12196,21 @@
          "id": 8483525,
          "status": "Out",
          "baselineParticipation": 0.9395,
-         "productionAbovePositionMean": -0.0489
+         "productionAbovePositionMean": -0.0488
         },
         {
          "name": "Olli Maatta",
          "id": 8476874,
          "status": "Injured Reserve",
          "baselineParticipation": 0.4659,
-         "productionAbovePositionMean": -0.0332
+         "productionAbovePositionMean": -0.0333
         },
         {
          "name": "Quinn Hughes",
          "id": 8480800,
          "status": "Injured Reserve",
          "baselineParticipation": 0.7633,
-         "productionAbovePositionMean": 0.3863
+         "productionAbovePositionMean": 0.3862
         }
        ]
       },
@@ -9604,14 +12313,14 @@
          "id": 8478421,
          "status": "Injured Reserve",
          "baselineParticipation": 0.3052,
-         "productionAbovePositionMean": -0.0907
+         "productionAbovePositionMean": -0.0906
         },
         {
          "name": "Leo Carlsson",
          "id": 8484153,
          "status": "Injured Reserve",
          "baselineParticipation": 0.8145,
-         "productionAbovePositionMean": 0.2082
+         "productionAbovePositionMean": 0.2083
         }
        ]
       }
@@ -9620,8 +12329,8 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        3.0258,
-        2.6472
+        3.0257,
+        2.6464
        ]
       }
      ]
@@ -9639,7 +12348,17 @@
    "state": "FUT",
    "final": null,
    "espnId": "401892839",
-   "odds": null,
+   "odds": {
+    "provider": "Draft Kings",
+    "details": "VGK -125",
+    "mlAway": -125.0,
+    "mlHome": 105.0,
+    "total": 6.5,
+    "over": 114.0,
+    "under": -135.0,
+    "mlAwayOpen": -120.0,
+    "mlHomeOpen": 100.0
+   },
    "goalies": {
     "away": {
      "name": "Carter Hart",
@@ -9669,9 +12388,9 @@
       "tokenId": "71196074417456331207895828922732333129943104359672623482809737026962440162435",
       "status": "open",
       "periodType": null,
-      "ask": 0.54,
-      "bid": 0.53,
-      "volume": 46.437939,
+      "ask": 0.55,
+      "bid": 0.54,
+      "volume": 1279.8173489999997,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -9684,9 +12403,9 @@
       "tokenId": "61961918072277806204905754103535861419762328134846236364417937516944191797909",
       "status": "open",
       "periodType": null,
-      "ask": 0.47,
-      "bid": 0.46,
-      "volume": 46.437939,
+      "ask": 0.46,
+      "bid": 0.45,
+      "volume": 1279.8173489999997,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -9704,8 +12423,8 @@
       "tokenId": "39045152203860669766920464899257207663868291149696993156556781372050861707978",
       "status": "open",
       "periodType": null,
-      "ask": 0.81,
-      "bid": 0.77,
+      "ask": 0.8,
+      "bid": 0.78,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -9722,8 +12441,8 @@
       "tokenId": "29341403532528774311392337464812721226457864285253150521394141737633305437091",
       "status": "open",
       "periodType": null,
-      "ask": 0.23,
-      "bid": 0.19,
+      "ask": 0.22,
+      "bid": 0.2,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -9741,7 +12460,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.57,
-      "bid": 0.55,
+      "bid": 0.56,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -9758,7 +12477,7 @@
       "tokenId": "90675079429492546948051890701981736540215668914875277336063264540665406956948",
       "status": "open",
       "periodType": null,
-      "ask": 0.45,
+      "ask": 0.44,
       "bid": 0.43,
       "volume": null,
       "fee": {
@@ -9776,8 +12495,8 @@
       "tokenId": "20343793233713737004730438449254012666735422968220587066247081516273190387870",
       "status": "open",
       "periodType": null,
-      "ask": 0.45,
-      "bid": 0.43,
+      "ask": 0.47,
+      "bid": 0.45,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -9794,8 +12513,8 @@
       "tokenId": "95558104820390161960938420544183891024000315914501442844751325023198650697834",
       "status": "open",
       "periodType": null,
-      "ask": 0.57,
-      "bid": 0.55,
+      "ask": 0.55,
+      "bid": 0.53,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -9812,8 +12531,8 @@
       "tokenId": "30006000453576707824304813908518186767047681078104174276601811853116599968233",
       "status": "open",
       "periodType": null,
-      "ask": 0.26,
-      "bid": 0.23,
+      "ask": 0.27,
+      "bid": 0.24,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -9830,8 +12549,368 @@
       "tokenId": "111869199331102539796382295722032399354899011495823411848179619178181311300194",
       "status": "open",
       "periodType": null,
-      "ask": 0.77,
-      "bid": 0.74,
+      "ask": 0.76,
+      "bid": 0.73,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "VGK -1.5",
+      "includesOTSO": true,
+      "team": "VGK",
+      "line": -1.5,
+      "marketId": "POLY-7477962-0",
+      "tokenId": "107992197392755230440086390928205637609636024493827299726191175225677328971855",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.33,
+      "bid": 0.31,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "LAK +1.5",
+      "includesOTSO": true,
+      "team": "LAK",
+      "line": 1.5,
+      "marketId": "POLY-7477962-1",
+      "tokenId": "9476306565037504506513209754397968007676519661818123517739777272132042547088",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.69,
+      "bid": 0.67,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "LAK -3.5",
+      "includesOTSO": true,
+      "team": "LAK",
+      "line": -3.5,
+      "marketId": "POLY-7477963-0",
+      "tokenId": "109247522654144873696521294199008045281425242082638109922049364687968928231098",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.5,
+      "bid": 0.03,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "VGK +3.5",
+      "includesOTSO": true,
+      "team": "VGK",
+      "line": 3.5,
+      "marketId": "POLY-7477963-1",
+      "tokenId": "111177415421176954506546954769887805010589669883576613414488804004241307595861",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.97,
+      "bid": 0.5,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "LAK -2.5",
+      "includesOTSO": true,
+      "team": "LAK",
+      "line": -2.5,
+      "marketId": "POLY-7477964-0",
+      "tokenId": "61870260831388753070580737106976587273259064228332128030513337396570194978338",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.16,
+      "bid": 0.15,
+      "volume": 5.88,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "VGK +2.5",
+      "includesOTSO": true,
+      "team": "VGK",
+      "line": 2.5,
+      "marketId": "POLY-7477964-1",
+      "tokenId": "4974631377917013466477648474504392341213723782543107937248072212383710828831",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.85,
+      "bid": 0.84,
+      "volume": 5.88,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "LAK -1.5",
+      "includesOTSO": true,
+      "team": "LAK",
+      "line": -1.5,
+      "marketId": "POLY-7477965-0",
+      "tokenId": "100927275808229286078943297171087362446768995904305263843703467142191160467768",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.25,
+      "bid": 0.24,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "VGK +1.5",
+      "includesOTSO": true,
+      "team": "VGK",
+      "line": 1.5,
+      "marketId": "POLY-7477965-1",
+      "tokenId": "34372086889440586749731217743722658866255602422310240859955021804839044569333",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.76,
+      "bid": 0.75,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "VGK -3.5",
+      "includesOTSO": true,
+      "team": "VGK",
+      "line": -3.5,
+      "marketId": "POLY-7477966-0",
+      "tokenId": "24658632194487159078022155621611187774997156791659842606221280685438041240644",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.51,
+      "bid": 0.03,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "LAK +3.5",
+      "includesOTSO": true,
+      "team": "LAK",
+      "line": 3.5,
+      "marketId": "POLY-7477966-1",
+      "tokenId": "28912931434910249126936391206166496544933757340536459388735182799598216954472",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.97,
+      "bid": 0.49,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "VGK -2.5",
+      "includesOTSO": true,
+      "team": "VGK",
+      "line": -2.5,
+      "marketId": "POLY-7477967-0",
+      "tokenId": "102605097844438875423305002709340868149456375032426125694493006675041233055293",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.22,
+      "bid": 0.2,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "spreads",
+      "label": "LAK +2.5",
+      "includesOTSO": true,
+      "team": "LAK",
+      "line": 2.5,
+      "marketId": "POLY-7477967-1",
+      "tokenId": "15096313261397983226625352464382578429185785022350496333687497354142255895502",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.8,
+      "bid": 0.78,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 2.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 2.5,
+      "marketId": "POLY-7477968-0",
+      "tokenId": "79046196635780163731849072138338565205945658671645067991120403118736613334769",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.98,
+      "bid": 0.961,
+      "volume": 5.0,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 2.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 2.5,
+      "marketId": "POLY-7477968-1",
+      "tokenId": "84700988204127868615028995713699097300060580246355114486583613078950938650390",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.039,
+      "bid": 0.02,
+      "volume": 5.0,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 3.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 3.5,
+      "marketId": "POLY-7477969-0",
+      "tokenId": "49555076339089678220325572280007390050906594404901792196606213376119625256354",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.89,
+      "bid": 0.86,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 3.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 3.5,
+      "marketId": "POLY-7477969-1",
+      "tokenId": "30546554830044407015881275121744059168932695848627894189970027016426354365550",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.14,
+      "bid": 0.11,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 8.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 8.5,
+      "marketId": "POLY-7477972-0",
+      "tokenId": "32774753164914020643223231476259212583363022099892278601796278968885123666750",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.19,
+      "bid": 0.17,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 8.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 8.5,
+      "marketId": "POLY-7477972-1",
+      "tokenId": "16612517403057209438723584534878737491622602081465376654460631044112600285485",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.83,
+      "bid": 0.81,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "O 9.5",
+      "includesOTSO": true,
+      "ou": "O",
+      "line": 9.5,
+      "marketId": "POLY-7477974-0",
+      "tokenId": "38774911083328003893777322243826988200159997649895453145403747123752786111898",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.09,
+      "bid": 0.06,
+      "volume": null,
+      "fee": {
+       "rate": 0.05,
+       "exponent": 1.0
+      }
+     },
+     {
+      "type": "totals",
+      "label": "U 9.5",
+      "includesOTSO": true,
+      "ou": "U",
+      "line": 9.5,
+      "marketId": "POLY-7477974-1",
+      "tokenId": "55792498635971441515558212726251459024850720469282833077193438364916590773421",
+      "status": "open",
+      "periodType": null,
+      "ask": 0.94,
+      "bid": 0.91,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -9840,22 +12919,15 @@
      }
     ],
     "extraIncludesOTSO": true,
-    "fetchedAt": "2026-11-30T08:48:43Z",
+    "fetchedAt": "2026-12-01T04:34:10Z",
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-11-30T08:48:45.248209+00:00",
+    "checkedAt": "2026-12-01T04:34:12.030845+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
-      "injuries": [
-       {
-        "name": "Mark Stone",
-        "position": "RW",
-        "status": "Day-To-Day",
-        "updatedAt": "2026-11-29T14:03Z"
-       }
-      ],
+      "injuries": [],
       "roster": [
        {
         "id": 8477964,
@@ -10110,9 +13182,9 @@
     },
     "problems": [],
     "goalieNews": {
-     "checkedAt": "2026-11-30T08:48:46.218036+00:00",
+     "checkedAt": "2026-12-01T04:34:13.094357+00:00",
      "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-01&refresh=1796028526",
+     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-01&refresh=1796099653",
      "status": "available",
      "sides": {
       "away": {
@@ -10131,18 +13203,18 @@
     },
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
-     "dataThrough": "2026-11-29",
+     "dataThrough": "2026-11-30",
      "baseGoals": [
-      3.1938,
-      2.9081
+      3.1958,
+      2.9104
      ],
      "adjustedGoals": [
-      3.2120530538221144,
-      2.946508045179049
+      3.214215487144012,
+      2.948827071025166
      ],
      "featureDelta": [
-      0.21426016463985686,
-      0.4026967740550489
+      0.21561241301987288,
+      0.4027584873988855
      ],
      "priorOnlyPlayers": {
       "away": [],
@@ -10243,15 +13315,7 @@
          "name": "Jeremy Lauzon"
         }
        ],
-       "absences": [
-        {
-         "name": "Mark Stone",
-         "id": 8475913,
-         "status": "Day-To-Day",
-         "baselineParticipation": 0.9246,
-         "productionAbovePositionMean": 0.2989
-        }
-       ]
+       "absences": []
       },
       "home": {
        "players": [
@@ -10369,30 +13433,23 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.8616,
-        2.6056
-       ]
-      },
-      {
-       "label": "VGK questionable skaters OUT",
-       "rates": [
-        2.8353828631331144,
-        2.64508170455453
+        2.8634,
+        2.6077
        ]
       }
      ]
     },
     "skaterModelStatus": "adjusted",
-    "skaterCheckedAt": "2026-11-30T08:48:48.340411+00:00",
+    "skaterCheckedAt": "2026-12-01T04:34:20.028895+00:00",
     "skaterNote": null,
     "blockReason": null
    },
    "v4": {
     "version": "v4.2-independent-goalie-xga-skater-v1",
-    "la": 3.2121,
-    "lh": 2.9465,
-    "ra": 2.878,
-    "rh": 2.6401,
+    "la": 3.2142,
+    "lh": 2.9488,
+    "ra": 2.8799,
+    "rh": 2.6421,
     "sim": {
      "pull3": 0.4
     },
@@ -10400,15 +13457,15 @@
      {
       "label": "legacy team-shot-share goalie proxy",
       "rates": [
-       2.863652421026213,
-       2.605930221366935
+       2.8651528407761178,
+       2.6079354889012953
       ]
      }
     ],
     "goalieQualityPolicy": "goalie-specific-xga-v1",
     "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.41315,
-    "calib": 1.0127,
+    "betaGq": 0.41713,
+    "calib": 1.0134,
     "goalies": {
      "away": {
       "name": "Carter Hart",
@@ -10485,7 +13542,7 @@
       ]
      }
     },
-    "trainedThrough": "2026-11-29",
+    "trainedThrough": "2026-11-30",
     "rest": {
      "away": 3,
      "home": 3
@@ -10506,8 +13563,8 @@
       "xa": 0.93
      },
      "home": {
-      "gf": 0.944,
-      "ga": 0.994,
+      "gf": 0.943,
+      "ga": 0.993,
       "xf": 0.977,
       "xa": 0.94
      }
@@ -10526,21 +13583,21 @@
       "xa": 0.955
      }
     },
-    "at": "2026-11-30T08:48:48Z",
+    "at": "2026-12-01T04:34:19Z",
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
-     "dataThrough": "2026-11-29",
+     "dataThrough": "2026-11-30",
      "baseGoals": [
-      3.1938,
-      2.9081
+      3.1958,
+      2.9104
      ],
      "adjustedGoals": [
-      3.2120530538221144,
-      2.946508045179049
+      3.214215487144012,
+      2.948827071025166
      ],
      "featureDelta": [
-      0.21426016463985686,
-      0.4026967740550489
+      0.21561241301987288,
+      0.4027584873988855
      ],
      "priorOnlyPlayers": {
       "away": [],
@@ -10641,15 +13698,7 @@
          "name": "Jeremy Lauzon"
         }
        ],
-       "absences": [
-        {
-         "name": "Mark Stone",
-         "id": 8475913,
-         "status": "Day-To-Day",
-         "baselineParticipation": 0.9246,
-         "productionAbovePositionMean": 0.2989
-        }
-       ]
+       "absences": []
       },
       "home": {
        "players": [
@@ -10767,15 +13816,8 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.8616,
-        2.6056
-       ]
-      },
-      {
-       "label": "VGK questionable skaters OUT",
-       "rates": [
-        2.8353828631331144,
-        2.64508170455453
+        2.8634,
+        2.6077
        ]
       }
      ]
