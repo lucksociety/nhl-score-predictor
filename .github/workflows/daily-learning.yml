@@ -9,7 +9,6 @@ on:
       - scripts/bet_learning.py
       - scripts/test_bet_learning.py
       - learning/recovered/**
-      - scripts/exact_score_learning.py
       - scripts/model_learning.py
       - scripts/test_model_learning.py
       - learning/config.json
@@ -37,7 +36,6 @@ jobs:
         run: |
           python scripts/model_learning.py --collect
           python scripts/bet_learning.py --collect
-          python scripts/exact_score_learning.py
       - name: Save permanent evaluation record
         run: |
           git config user.name "model-learning-bot"
