@@ -32,24 +32,24 @@
     }
   },
   "forecast_policy": "Last pre-game freeze per event per model version. No retrospectively generated forecast is graded.",
-  "forecasts": 2668,
-  "generated_at": "2026-12-02T09:27:02.109473+00:00",
-  "last_successful_refresh": "2026-12-01T20:11:41+00:00",
+  "forecasts": 2731,
+  "generated_at": "2026-12-03T13:52:11.668326+00:00",
+  "last_successful_refresh": "2026-12-02T21:51:54+00:00",
   "project": "nhl-score-predictor",
   "recent_by_version": {
     "v4-independent": {
       "30d": {
-        "brier_multiclass_sum": 0.4748121981715953,
-        "log_loss": 0.6684504908362349,
-        "margin_bias_home_minus_away": 0.041504201680672245,
-        "margin_mae": 1.949218487394958,
-        "n": 119,
-        "score_mae_per_team": 1.2975,
-        "score_n": 119,
-        "score_rmse_per_team": 1.6576550474397624,
-        "total_bias": -0.14293277310924368,
-        "total_mae": 1.8788655462184873,
-        "winner_accuracy": 0.6218487394957983
+        "brier_multiclass_sum": 0.47485771967321605,
+        "log_loss": 0.6685961870450652,
+        "margin_bias_home_minus_away": 0.006365217391304319,
+        "margin_mae": 1.9609565217391305,
+        "n": 115,
+        "score_mae_per_team": 1.302095652173913,
+        "score_n": 115,
+        "score_rmse_per_team": 1.666200997844315,
+        "total_bias": -0.1716173913043478,
+        "total_mae": 1.8797391304347826,
+        "winner_accuracy": 0.6347826086956522
       },
       "7d": {
         "n": 0
@@ -88,17 +88,7 @@
         "winner_accuracy": 0.5588235294117647
       },
       "7d": {
-        "brier_multiclass_sum": 0.4846832142857143,
-        "log_loss": 0.6771856574389773,
-        "margin_bias_home_minus_away": -0.7450714285714285,
-        "margin_mae": 2.8307857142857142,
-        "n": 14,
-        "score_mae_per_team": 1.4890357142857142,
-        "score_n": 14,
-        "score_rmse_per_team": 1.837672780992307,
-        "total_bias": 0.14207142857142877,
-        "total_mae": 1.4176428571428572,
-        "winner_accuracy": 0.5714285714285714
+        "n": 0
       }
     },
     "v4.1-independent-skater-v1": {
@@ -116,17 +106,7 @@
         "winner_accuracy": 0.5365853658536586
       },
       "7d": {
-        "brier_multiclass_sum": 0.48396558142857143,
-        "log_loss": 0.6765055357354828,
-        "margin_bias_home_minus_away": -0.746642857142857,
-        "margin_mae": 2.8275,
-        "n": 14,
-        "score_mae_per_team": 1.48975,
-        "score_n": 14,
-        "score_rmse_per_team": 1.8375611068556528,
-        "total_bias": 0.14221428571428557,
-        "total_mae": 1.4223571428571427,
-        "winner_accuracy": 0.5714285714285714
+        "n": 0
       }
     },
     "v4.2-independent-goalie-xga": {
@@ -171,42 +151,42 @@
     },
     "v4.2-independent-goalie-xga-skater-v1": {
       "30d": {
-        "brier_multiclass_sum": 0.49386409764705885,
-        "log_loss": 0.6864147146482779,
-        "margin80_coverage": 0.9166666666666666,
-        "margin80_mean_width": 6.25,
-        "margin80_n": 36,
-        "margin_bias_home_minus_away": 0.12674509803921571,
-        "margin_mae": 2.086745098039216,
-        "n": 51,
-        "score_mae_per_team": 1.3917843137254902,
-        "score_n": 51,
-        "score_rmse_per_team": 1.704292107660918,
-        "total80_coverage": 0.8611111111111112,
-        "total80_mean_width": 6.194444444444445,
-        "total80_n": 36,
-        "total_bias": 0.3801176470588235,
-        "total_mae": 1.9603529411764706,
-        "winner_accuracy": 0.5490196078431373
+        "brier_multiclass_sum": 0.48049722466666667,
+        "log_loss": 0.672374294294799,
+        "margin80_coverage": 0.9333333333333333,
+        "margin80_mean_width": 6.266666666666667,
+        "margin80_n": 45,
+        "margin_bias_home_minus_away": 0.20240000000000002,
+        "margin_mae": 2.0305666666666666,
+        "n": 60,
+        "score_mae_per_team": 1.35805,
+        "score_n": 60,
+        "score_rmse_per_team": 1.6715791635456576,
+        "total80_coverage": 0.8666666666666667,
+        "total80_mean_width": 6.2,
+        "total80_n": 45,
+        "total_bias": 0.2887666666666666,
+        "total_mae": 1.9499666666666666,
+        "winner_accuracy": 0.5833333333333334
       },
       "7d": {
-        "brier_multiclass_sum": 0.49426241,
-        "log_loss": 0.6868012160164303,
-        "margin80_coverage": 0.9166666666666666,
-        "margin80_mean_width": 6.25,
-        "margin80_n": 36,
-        "margin_bias_home_minus_away": 0.09086000000000002,
-        "margin_mae": 2.0900600000000003,
-        "n": 50,
-        "score_mae_per_team": 1.40041,
-        "score_n": 50,
-        "score_rmse_per_team": 1.711887113684778,
-        "total80_coverage": 0.8611111111111112,
-        "total80_mean_width": 6.194444444444445,
-        "total80_n": 36,
-        "total_bias": 0.42081999999999997,
-        "total_mae": 1.9664599999999999,
-        "winner_accuracy": 0.54
+        "brier_multiclass_sum": 0.4767568342222222,
+        "log_loss": 0.6683231539239793,
+        "margin80_coverage": 0.9333333333333333,
+        "margin80_mean_width": 6.266666666666667,
+        "margin80_n": 45,
+        "margin_bias_home_minus_away": 0.4535333333333334,
+        "margin_mae": 1.7762444444444445,
+        "n": 45,
+        "score_mae_per_team": 1.3224555555555555,
+        "score_n": 45,
+        "score_rmse_per_team": 1.6195496459064032,
+        "total80_coverage": 0.8666666666666667,
+        "total80_mean_width": 6.2,
+        "total80_n": 45,
+        "total_bias": 0.3817999999999999,
+        "total_mae": 2.114288888888889,
+        "winner_accuracy": 0.5777777777777777
       }
     }
   },
@@ -283,23 +263,23 @@
       "winner_accuracy": 0.4666666666666667
     },
     "v4.2-independent-goalie-xga-skater-v1": {
-      "brier_multiclass_sum": 0.49386409764705885,
-      "log_loss": 0.6864147146482779,
-      "margin80_coverage": 0.9166666666666666,
-      "margin80_mean_width": 6.25,
-      "margin80_n": 36,
-      "margin_bias_home_minus_away": 0.12674509803921571,
-      "margin_mae": 2.086745098039216,
-      "n": 51,
-      "score_mae_per_team": 1.3917843137254902,
-      "score_n": 51,
-      "score_rmse_per_team": 1.704292107660918,
-      "total80_coverage": 0.8611111111111112,
-      "total80_mean_width": 6.194444444444445,
-      "total80_n": 36,
-      "total_bias": 0.3801176470588235,
-      "total_mae": 1.9603529411764706,
-      "winner_accuracy": 0.5490196078431373
+      "brier_multiclass_sum": 0.48049722466666667,
+      "log_loss": 0.672374294294799,
+      "margin80_coverage": 0.9333333333333333,
+      "margin80_mean_width": 6.266666666666667,
+      "margin80_n": 45,
+      "margin_bias_home_minus_away": 0.20240000000000002,
+      "margin_mae": 2.0305666666666666,
+      "n": 60,
+      "score_mae_per_team": 1.35805,
+      "score_n": 60,
+      "score_rmse_per_team": 1.6715791635456576,
+      "total80_coverage": 0.8666666666666667,
+      "total80_mean_width": 6.2,
+      "total80_n": 45,
+      "total_bias": 0.2887666666666666,
+      "total_mae": 1.9499666666666666,
+      "winner_accuracy": 0.5833333333333334
     }
   },
   "warnings": []
