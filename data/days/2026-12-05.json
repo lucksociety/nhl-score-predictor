@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generatedAt": "2026-12-04T10:47:00Z",
+ "generatedAt": "2026-12-04T12:21:54Z",
  "source": "api-web.nhle.com schedule + ESPN scoreboard (odds: none)",
  "games": [
   {
@@ -46,7 +46,7 @@
       "periodType": null,
       "ask": 0.41,
       "bid": 0.4,
-      "volume": 13.292683,
+      "volume": 15.731708000000001,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -61,7 +61,7 @@
       "periodType": null,
       "ask": 0.6,
       "bid": 0.59,
-      "volume": 13.292683,
+      "volume": 15.731708000000001,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -115,7 +115,7 @@
       "tokenId": "18080950658999113015685489325905907112639657945552207561541331929736710583673",
       "status": "open",
       "periodType": null,
-      "ask": 0.55,
+      "ask": 0.54,
       "bid": 0.51,
       "volume": null,
       "fee": {
@@ -134,7 +134,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.49,
-      "bid": 0.45,
+      "bid": 0.46,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -215,11 +215,11 @@
      }
     ],
     "extraIncludesOTSO": true,
-    "fetchedAt": "2026-12-04T10:46:57Z",
+    "fetchedAt": "2026-12-04T12:21:53Z",
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-12-04T10:47:00.125315+00:00",
+    "checkedAt": "2026-12-04T12:21:54.656892+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -530,9 +530,9 @@
     },
     "problems": [],
     "goalieNews": {
-     "checkedAt": "2026-12-04T10:47:00.999333+00:00",
+     "checkedAt": "2026-12-04T12:21:55.120750+00:00",
      "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796381220",
+     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796386915",
      "status": "available",
      "sides": {
       "away": {
@@ -553,12 +553,12 @@
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-03",
      "baseGoals": [
-      2.8096,
-      3.2121
+      2.8078,
+      3.2132
      ],
      "adjustedGoals": [
-      2.800534968357396,
-      3.1564629106403586
+      2.7987407759659364,
+      3.157543857435821
      ],
      "featureDelta": [
       -0.15858714643543398,
@@ -816,37 +816,37 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.5174,
-        2.878
+        2.5158,
+        2.879
        ]
       },
       {
        "label": "DET questionable skaters OUT",
        "rates": [
-        2.5169354500481065,
-        2.8270959256830066
+        2.5153229486920106,
+        2.828064079077438
        ]
       },
       {
        "label": "BOS questionable skaters OUT",
        "rates": [
-        2.5109529946780285,
-        2.813392352187166
+        2.509344326045333,
+        2.814355812723079
        ]
       }
      ]
     },
     "skaterModelStatus": "adjusted",
-    "skaterCheckedAt": "2026-12-04T10:47:03.268068+00:00",
+    "skaterCheckedAt": "2026-12-04T12:21:57.653445+00:00",
     "skaterNote": null,
     "blockReason": null
    },
    "v4": {
     "version": "v4.2-independent-goalie-xga-skater-v1",
-    "la": 2.8005,
-    "lh": 3.1565,
-    "ra": 2.5093,
-    "rh": 2.8282,
+    "la": 2.7987,
+    "lh": 3.1575,
+    "ra": 2.5077,
+    "rh": 2.8292,
     "sim": {
      "pull3": 0.4
     },
@@ -854,14 +854,14 @@
      {
       "label": "legacy team-shot-share goalie proxy",
       "rates": [
-       2.5212816539533955,
-       2.8635332165962626
+       2.521072111730392,
+       2.863348920366384
       ]
      }
     ],
     "goalieQualityPolicy": "goalie-specific-xga-v1",
     "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.421,
+    "betaGq": 0.42202,
     "calib": 1.0107,
     "goalies": {
      "away": {
@@ -986,17 +986,17 @@
       "xa": 1.032
      }
     },
-    "at": "2026-12-04T10:47:03Z",
+    "at": "2026-12-04T12:21:57Z",
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-03",
      "baseGoals": [
-      2.8096,
-      3.2121
+      2.8078,
+      3.2132
      ],
      "adjustedGoals": [
-      2.800534968357396,
-      3.1564629106403586
+      2.7987407759659364,
+      3.157543857435821
      ],
      "featureDelta": [
       -0.15858714643543398,
@@ -1254,22 +1254,22 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.5174,
-        2.878
+        2.5158,
+        2.879
        ]
       },
       {
        "label": "DET questionable skaters OUT",
        "rates": [
-        2.5169354500481065,
-        2.8270959256830066
+        2.5153229486920106,
+        2.828064079077438
        ]
       },
       {
        "label": "BOS questionable skaters OUT",
        "rates": [
-        2.5109529946780285,
-        2.813392352187166
+        2.509344326045333,
+        2.814355812723079
        ]
       }
      ]
@@ -1389,7 +1389,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.54,
-      "bid": 0.52,
+      "bid": 0.5,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -1406,7 +1406,7 @@
       "tokenId": "90838943376815667380621336717692599363679827439027284592546855257245573199869",
       "status": "open",
       "periodType": null,
-      "ask": 0.48,
+      "ask": 0.5,
       "bid": 0.46,
       "volume": null,
       "fee": {
@@ -1424,7 +1424,7 @@
       "tokenId": "115178213781262434558022320422299370408414693687135154814921372570378652985113",
       "status": "open",
       "periodType": null,
-      "ask": 0.44,
+      "ask": 0.43,
       "bid": 0.4,
       "volume": 13.291189,
       "fee": {
@@ -1443,7 +1443,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.6,
-      "bid": 0.56,
+      "bid": 0.57,
       "volume": 13.291189,
       "fee": {
        "rate": 0.05,
@@ -1461,7 +1461,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.23,
-      "bid": 0.21,
+      "bid": 0.2,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -1478,7 +1478,7 @@
       "tokenId": "4054814506152659391703602395158071165514830799381255225354186345037377943003",
       "status": "open",
       "periodType": null,
-      "ask": 0.79,
+      "ask": 0.8,
       "bid": 0.77,
       "volume": null,
       "fee": {
@@ -1488,11 +1488,11 @@
      }
     ],
     "extraIncludesOTSO": true,
-    "fetchedAt": "2026-12-04T10:46:57Z",
+    "fetchedAt": "2026-12-04T12:21:53Z",
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-12-04T10:47:00.125315+00:00",
+    "checkedAt": "2026-12-04T12:21:54.656892+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -1791,9 +1791,9 @@
     },
     "problems": [],
     "goalieNews": {
-     "checkedAt": "2026-12-04T10:47:00.999333+00:00",
+     "checkedAt": "2026-12-04T12:21:55.120750+00:00",
      "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796381220",
+     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796386915",
      "status": "available",
      "sides": {
       "away": {
@@ -1814,12 +1814,12 @@
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-03",
      "baseGoals": [
-      2.9752,
-      3.1412
+      2.9742,
+      3.1416
      ],
      "adjustedGoals": [
-      3.0480802873474526,
-      3.1823391883322345
+      3.047055791418659,
+      3.182744426991133
      ],
      "featureDelta": [
       0.7519980752580545,
@@ -2071,30 +2071,30 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.6658,
-        2.8145
+        2.6649,
+        2.8149
        ]
       },
       {
        "label": "MTL questionable skaters OUT",
        "rates": [
-        2.7320069270975047,
-        2.8437724300017195
+        2.731088667173098,
+        2.8441345556135875
        ]
       }
      ]
     },
     "skaterModelStatus": "adjusted",
-    "skaterCheckedAt": "2026-12-04T10:47:03.268068+00:00",
+    "skaterCheckedAt": "2026-12-04T12:21:57.653445+00:00",
     "skaterNote": null,
     "blockReason": null
    },
    "v4": {
     "version": "v4.2-independent-goalie-xga-skater-v1",
-    "la": 3.0481,
-    "lh": 3.1823,
-    "ra": 2.7311,
-    "rh": 2.8514,
+    "la": 3.0471,
+    "lh": 3.1827,
+    "ra": 2.7302,
+    "rh": 2.8517,
     "sim": {
      "pull3": 0.4
     },
@@ -2102,14 +2102,14 @@
      {
       "label": "legacy team-shot-share goalie proxy",
       "rates": [
-       2.6879108398763014,
-       2.81402219977111
+       2.6880989707343574,
+       2.814042507028636
       ]
      }
     ],
     "goalieQualityPolicy": "goalie-specific-xga-v1",
     "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.421,
+    "betaGq": 0.42202,
     "calib": 1.0107,
     "goalies": {
      "away": {
@@ -2228,17 +2228,17 @@
       "xa": 1.01
      }
     },
-    "at": "2026-12-04T10:47:03Z",
+    "at": "2026-12-04T12:21:57Z",
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-03",
      "baseGoals": [
-      2.9752,
-      3.1412
+      2.9742,
+      3.1416
      ],
      "adjustedGoals": [
-      3.0480802873474526,
-      3.1823391883322345
+      3.047055791418659,
+      3.182744426991133
      ],
      "featureDelta": [
       0.7519980752580545,
@@ -2490,15 +2490,15 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.6658,
-        2.8145
+        2.6649,
+        2.8149
        ]
       },
       {
        "label": "MTL questionable skaters OUT",
        "rates": [
-        2.7320069270975047,
-        2.8437724300017195
+        2.731088667173098,
+        2.8441345556135875
        ]
       }
      ]
@@ -2548,7 +2548,7 @@
       "periodType": null,
       "ask": 0.46,
       "bid": 0.45,
-      "volume": 1626.4409949999997,
+      "volume": 1628.6149089999997,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -2563,7 +2563,7 @@
       "periodType": null,
       "ask": 0.55,
       "bid": 0.54,
-      "volume": 1626.4409949999997,
+      "volume": 1628.6149089999997,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -2581,8 +2581,8 @@
       "tokenId": "96652861361630081139592762415851891114320283859626920191814953990605095753985",
       "status": "open",
       "periodType": null,
-      "ask": 0.81,
-      "bid": 0.75,
+      "ask": 0.8,
+      "bid": 0.76,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -2599,8 +2599,8 @@
       "tokenId": "1950045117138193985042280941601568549341707307394536999909650596598584698136",
       "status": "open",
       "periodType": null,
-      "ask": 0.25,
-      "bid": 0.19,
+      "ask": 0.24,
+      "bid": 0.2,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -2617,8 +2617,8 @@
       "tokenId": "45693466573781280694211295404800632223273946799296361810727094388543791970745",
       "status": "open",
       "periodType": null,
-      "ask": 0.56,
-      "bid": 0.51,
+      "ask": 0.55,
+      "bid": 0.52,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -2635,8 +2635,8 @@
       "tokenId": "77770492024201487241100893551099497442287816263211333541050635900587803891744",
       "status": "open",
       "periodType": null,
-      "ask": 0.49,
-      "bid": 0.44,
+      "ask": 0.48,
+      "bid": 0.45,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -2689,8 +2689,8 @@
       "tokenId": "73525751758976578505184887273498283213118143490277481420242597660819643573447",
       "status": "open",
       "periodType": null,
-      "ask": 0.26,
-      "bid": 0.21,
+      "ask": 0.25,
+      "bid": 0.22,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -2707,8 +2707,8 @@
       "tokenId": "67396499902095933127439607931208304762523538588052570593094588919634115343831",
       "status": "open",
       "periodType": null,
-      "ask": 0.79,
-      "bid": 0.74,
+      "ask": 0.78,
+      "bid": 0.75,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -2717,11 +2717,11 @@
      }
     ],
     "extraIncludesOTSO": true,
-    "fetchedAt": "2026-12-04T10:46:57Z",
+    "fetchedAt": "2026-12-04T12:21:53Z",
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-12-04T10:47:00.125315+00:00",
+    "checkedAt": "2026-12-04T12:21:54.656892+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -2979,9 +2979,9 @@
     },
     "problems": [],
     "goalieNews": {
-     "checkedAt": "2026-12-04T10:47:00.999333+00:00",
+     "checkedAt": "2026-12-04T12:21:55.120750+00:00",
      "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796381220",
+     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796386915",
      "status": "available",
      "sides": {
       "away": {
@@ -3002,12 +3002,12 @@
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-03",
      "baseGoals": [
-      2.9021,
-      3.3153
+      2.9016,
+      3.3157
      ],
      "adjustedGoals": [
-      2.90923271688452,
-      3.312474867944761
+      2.9087314879956323,
+      3.3128745270848623
      ],
      "featureDelta": [
       0.06824739159233001,
@@ -3222,23 +3222,23 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.6003,
-        2.9705
+        2.5998,
+        2.9708
        ]
       }
      ]
     },
     "skaterModelStatus": "adjusted",
-    "skaterCheckedAt": "2026-12-04T10:47:03.268068+00:00",
+    "skaterCheckedAt": "2026-12-04T12:21:57.653445+00:00",
     "skaterNote": null,
     "blockReason": null
    },
    "v4": {
     "version": "v4.2-independent-goalie-xga-skater-v1",
-    "la": 2.9092,
-    "lh": 3.3125,
-    "ra": 2.6067,
-    "rh": 2.968,
+    "la": 2.9087,
+    "lh": 3.3129,
+    "ra": 2.6062,
+    "rh": 2.9683,
     "sim": {
      "pull3": 0.4
     },
@@ -3246,14 +3246,14 @@
      {
       "label": "legacy team-shot-share goalie proxy",
       "rates": [
-       2.5818218440946645,
-       2.9621549083433094
+       2.581816829706344,
+       2.9619801110334434
       ]
      }
     ],
     "goalieQualityPolicy": "goalie-specific-xga-v1",
     "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.421,
+    "betaGq": 0.42202,
     "calib": 1.0107,
     "goalies": {
      "away": {
@@ -3372,17 +3372,17 @@
       "xa": 0.98
      }
     },
-    "at": "2026-12-04T10:47:03Z",
+    "at": "2026-12-04T12:21:57Z",
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-03",
      "baseGoals": [
-      2.9021,
-      3.3153
+      2.9016,
+      3.3157
      ],
      "adjustedGoals": [
-      2.90923271688452,
-      3.312474867944761
+      2.9087314879956323,
+      3.3128745270848623
      ],
      "featureDelta": [
       0.06824739159233001,
@@ -3597,8 +3597,8 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.6003,
-        2.9705
+        2.5998,
+        2.9708
        ]
       }
      ]
@@ -3647,7 +3647,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.57,
-      "bid": 0.56,
+      "bid": 0.55,
       "volume": 117.71091000000001,
       "fee": {
        "rate": 0.05,
@@ -3661,7 +3661,7 @@
       "tokenId": "22995259643958773146741448855337299057685052309214513398772390006995362492308",
       "status": "open",
       "periodType": null,
-      "ask": 0.44,
+      "ask": 0.45,
       "bid": 0.43,
       "volume": 117.71091000000001,
       "fee": {
@@ -3817,11 +3817,11 @@
      }
     ],
     "extraIncludesOTSO": true,
-    "fetchedAt": "2026-12-04T10:46:57Z",
+    "fetchedAt": "2026-12-04T12:21:53Z",
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-12-04T10:47:00.125315+00:00",
+    "checkedAt": "2026-12-04T12:21:54.656892+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -4144,9 +4144,9 @@
     },
     "problems": [],
     "goalieNews": {
-     "checkedAt": "2026-12-04T10:47:00.999333+00:00",
+     "checkedAt": "2026-12-04T12:21:55.120750+00:00",
      "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796381220",
+     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796386915",
      "status": "available",
      "sides": {
       "away": {
@@ -4170,10 +4170,10 @@
    },
    "v4": {
     "version": "v4.2-independent-goalie-xga",
-    "la": 3.5448,
-    "lh": 3.0691,
-    "ra": 3.1761,
-    "rh": 2.7499,
+    "la": 3.5439,
+    "lh": 3.0693,
+    "ra": 3.1753,
+    "rh": 2.7501,
     "sim": {
      "pull3": 0.4
     },
@@ -4181,14 +4181,14 @@
      {
       "label": "legacy team-shot-share goalie proxy",
       "rates": [
-       3.160761841137707,
-       2.746812535256927
+       3.16051589488171,
+       2.747120477871608
       ]
      }
     ],
     "goalieQualityPolicy": "goalie-specific-xga-v1",
     "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.421,
+    "betaGq": 0.42202,
     "calib": 1.0107,
     "goalies": {
      "away": {
@@ -4307,7 +4307,7 @@
       "xa": 1.006
      }
     },
-    "at": "2026-12-04T10:47:03Z"
+    "at": "2026-12-04T12:21:57Z"
    }
   },
   {
@@ -4386,8 +4386,8 @@
       "tokenId": "2034642457383236699504407606398008092603048919764215878330693239139886104439",
       "status": "open",
       "periodType": null,
-      "ask": 0.82,
-      "bid": 0.79,
+      "ask": 0.81,
+      "bid": 0.78,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -4404,8 +4404,8 @@
       "tokenId": "18455965829508607608139820517590732632841650704471333371433041387591315065827",
       "status": "open",
       "periodType": null,
-      "ask": 0.21,
-      "bid": 0.18,
+      "ask": 0.22,
+      "bid": 0.19,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -4522,11 +4522,11 @@
      }
     ],
     "extraIncludesOTSO": true,
-    "fetchedAt": "2026-12-04T10:46:57Z",
+    "fetchedAt": "2026-12-04T12:21:53Z",
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-12-04T10:47:00.125315+00:00",
+    "checkedAt": "2026-12-04T12:21:54.656892+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -4830,9 +4830,9 @@
     },
     "problems": [],
     "goalieNews": {
-     "checkedAt": "2026-12-04T10:47:00.999333+00:00",
+     "checkedAt": "2026-12-04T12:21:55.120750+00:00",
      "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796381220",
+     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796386915",
      "status": "available",
      "sides": {
       "away": {
@@ -4853,12 +4853,12 @@
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-03",
      "baseGoals": [
-      3.4575,
-      2.8518
+      3.4581,
+      2.8499
      ],
      "adjustedGoals": [
-      3.433480373216293,
-      2.84705321828342
+      3.4340762049513414,
+      2.845156380807181
      ],
      "featureDelta": [
       -0.2089258784865513,
@@ -5109,23 +5109,23 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        3.0979,
-        2.5553
+        3.0985,
+        2.5535
        ]
       }
      ]
     },
     "skaterModelStatus": "adjusted",
-    "skaterCheckedAt": "2026-12-04T10:47:03.268068+00:00",
+    "skaterCheckedAt": "2026-12-04T12:21:57.653445+00:00",
     "skaterNote": null,
     "blockReason": null
    },
    "v4": {
     "version": "v4.2-independent-goalie-xga-skater-v1",
-    "la": 3.4335,
-    "lh": 2.8471,
-    "ra": 3.0764,
-    "rh": 2.551,
+    "la": 3.4341,
+    "lh": 2.8452,
+    "ra": 3.0769,
+    "rh": 2.5493,
     "sim": {
      "pull3": 0.4
     },
@@ -5133,14 +5133,14 @@
      {
       "label": "legacy team-shot-share goalie proxy",
       "rates": [
-       3.1210152910435265,
-       2.5575915966030456
+       3.1208446728283645,
+       2.5573713615215983
       ]
      }
     ],
     "goalieQualityPolicy": "goalie-specific-xga-v1",
     "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.421,
+    "betaGq": 0.42202,
     "calib": 1.0107,
     "goalies": {
      "away": {
@@ -5272,17 +5272,17 @@
       "xa": 1.037
      }
     },
-    "at": "2026-12-04T10:47:03Z",
+    "at": "2026-12-04T12:21:57Z",
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-03",
      "baseGoals": [
-      3.4575,
-      2.8518
+      3.4581,
+      2.8499
      ],
      "adjustedGoals": [
-      3.433480373216293,
-      2.84705321828342
+      3.4340762049513414,
+      2.845156380807181
      ],
      "featureDelta": [
       -0.2089258784865513,
@@ -5533,8 +5533,8 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        3.0979,
-        2.5553
+        3.0985,
+        2.5535
        ]
       }
      ]
@@ -5653,8 +5653,8 @@
       "tokenId": "65795344249594983441188282988910601984747994849919555068602688826945488678360",
       "status": "open",
       "periodType": null,
-      "ask": 0.57,
-      "bid": 0.53,
+      "ask": 0.58,
+      "bid": 0.52,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -5671,8 +5671,8 @@
       "tokenId": "62829843593154626732544960756368489791639396683933654616808459647721161390961",
       "status": "open",
       "periodType": null,
-      "ask": 0.47,
-      "bid": 0.43,
+      "ask": 0.48,
+      "bid": 0.42,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -5753,11 +5753,11 @@
      }
     ],
     "extraIncludesOTSO": true,
-    "fetchedAt": "2026-12-04T10:46:57Z",
+    "fetchedAt": "2026-12-04T12:21:53Z",
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-12-04T10:47:00.125315+00:00",
+    "checkedAt": "2026-12-04T12:21:54.656892+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -6123,9 +6123,9 @@
     },
     "problems": [],
     "goalieNews": {
-     "checkedAt": "2026-12-04T10:47:00.999333+00:00",
+     "checkedAt": "2026-12-04T12:21:55.120750+00:00",
      "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796381220",
+     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796386915",
      "status": "available",
      "sides": {
       "away": {
@@ -6146,12 +6146,12 @@
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-03",
      "baseGoals": [
-      3.4592,
-      2.9555
+      3.4597,
+      2.9565
      ],
      "adjustedGoals": [
-      3.38504863310889,
-      2.917825560255714
+      3.385537915115295,
+      2.9188128130252133
      ],
      "featureDelta": [
       -0.6776887034735516,
@@ -6446,23 +6446,23 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        3.0995,
-        2.6482
+        3.0999,
+        2.649
        ]
       }
      ]
     },
     "skaterModelStatus": "adjusted",
-    "skaterCheckedAt": "2026-12-04T10:47:03.268068+00:00",
+    "skaterCheckedAt": "2026-12-04T12:21:57.653445+00:00",
     "skaterNote": null,
     "blockReason": null
    },
    "v4": {
     "version": "v4.2-independent-goalie-xga-skater-v1",
-    "la": 3.385,
-    "lh": 2.9178,
-    "ra": 3.033,
-    "rh": 2.6144,
+    "la": 3.3855,
+    "lh": 2.9188,
+    "ra": 3.0334,
+    "rh": 2.6153,
     "sim": {
      "pull3": 0.4
     },
@@ -6470,14 +6470,14 @@
      {
       "label": "legacy team-shot-share goalie proxy",
       "rates": [
-       3.101920577216447,
-       2.619183984432598
+       3.1020576047624058,
+       2.6189648770272935
       ]
      }
     ],
     "goalieQualityPolicy": "goalie-specific-xga-v1",
     "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.421,
+    "betaGq": 0.42202,
     "calib": 1.0107,
     "goalies": {
      "away": {
@@ -6596,17 +6596,17 @@
       "xa": 0.981
      }
     },
-    "at": "2026-12-04T10:47:03Z",
+    "at": "2026-12-04T12:21:57Z",
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-03",
      "baseGoals": [
-      3.4592,
-      2.9555
+      3.4597,
+      2.9565
      ],
      "adjustedGoals": [
-      3.38504863310889,
-      2.917825560255714
+      3.385537915115295,
+      2.9188128130252133
      ],
      "featureDelta": [
       -0.6776887034735516,
@@ -6901,8 +6901,8 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        3.0995,
-        2.6482
+        3.0999,
+        2.649
        ]
       }
      ]
@@ -7121,11 +7121,11 @@
      }
     ],
     "extraIncludesOTSO": true,
-    "fetchedAt": "2026-12-04T10:46:57Z",
+    "fetchedAt": "2026-12-04T12:21:53Z",
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-12-04T10:47:00.125315+00:00",
+    "checkedAt": "2026-12-04T12:21:54.656892+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -7442,9 +7442,9 @@
     },
     "problems": [],
     "goalieNews": {
-     "checkedAt": "2026-12-04T10:47:00.999333+00:00",
+     "checkedAt": "2026-12-04T12:21:55.120750+00:00",
      "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796381220",
+     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796386915",
      "status": "available",
      "sides": {
       "away": {
@@ -7468,10 +7468,10 @@
    },
    "v4": {
     "version": "v4.2-independent-goalie-xga",
-    "la": 2.9733,
-    "lh": 2.8832,
+    "la": 2.9734,
+    "lh": 2.8827,
     "ra": 2.6641,
-    "rh": 2.5833,
+    "rh": 2.5829,
     "sim": {
      "pull3": 0.4
     },
@@ -7479,14 +7479,14 @@
      {
       "label": "legacy team-shot-share goalie proxy",
       "rates": [
-       2.6730908572857404,
-       2.579768267637931
+       2.6739370260295727,
+       2.5803048198226515
       ]
      }
     ],
     "goalieQualityPolicy": "goalie-specific-xga-v1",
     "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.421,
+    "betaGq": 0.42202,
     "calib": 1.0107,
     "goalies": {
      "away": {
@@ -7612,7 +7612,7 @@
       "xa": 0.953
      }
     },
-    "at": "2026-12-04T10:47:03Z"
+    "at": "2026-12-04T12:21:57Z"
    }
   },
   {
@@ -7656,9 +7656,9 @@
       "tokenId": "112127555300351655693929743393633314986773316991529994173763452447101038951987",
       "status": "open",
       "periodType": null,
-      "ask": 0.28,
-      "bid": 0.27,
-      "volume": 248.402848,
+      "ask": 0.29,
+      "bid": 0.28,
+      "volume": 254.06284800000003,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -7671,9 +7671,9 @@
       "tokenId": "2897631713436250456720055545262314749653347368777044919752522313500479554303",
       "status": "open",
       "periodType": null,
-      "ask": 0.73,
-      "bid": 0.72,
-      "volume": 248.402848,
+      "ask": 0.72,
+      "bid": 0.71,
+      "volume": 254.06284800000003,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -7799,7 +7799,7 @@
       "tokenId": "26232352742409782782104165677033244609815561484401529262478003877301907747577",
       "status": "open",
       "periodType": null,
-      "ask": 0.29,
+      "ask": 0.3,
       "bid": 0.26,
       "volume": null,
       "fee": {
@@ -7818,7 +7818,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.74,
-      "bid": 0.71,
+      "bid": 0.7,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -7827,11 +7827,11 @@
      }
     ],
     "extraIncludesOTSO": true,
-    "fetchedAt": "2026-12-04T10:46:57Z",
+    "fetchedAt": "2026-12-04T12:21:53Z",
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-12-04T10:47:00.125315+00:00",
+    "checkedAt": "2026-12-04T12:21:54.656892+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -8154,9 +8154,9 @@
     },
     "problems": [],
     "goalieNews": {
-     "checkedAt": "2026-12-04T10:47:00.999333+00:00",
+     "checkedAt": "2026-12-04T12:21:55.120750+00:00",
      "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796381220",
+     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796386915",
      "status": "available",
      "sides": {
       "away": {
@@ -8177,12 +8177,12 @@
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-03",
      "baseGoals": [
-      2.4457,
-      4.1746
+      2.4471,
+      4.1742
      ],
      "adjustedGoals": [
-      2.4871496085181932,
-      4.119642318499785
+      2.4885733356523163,
+      4.119247584410914
      ],
      "featureDelta": [
       0.4398259952283464,
@@ -8455,23 +8455,23 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.1914,
-        3.7404
+        2.1926,
+        3.7401
        ]
       }
      ]
     },
     "skaterModelStatus": "adjusted",
-    "skaterCheckedAt": "2026-12-04T10:47:03.268068+00:00",
+    "skaterCheckedAt": "2026-12-04T12:21:57.653445+00:00",
     "skaterNote": null,
     "blockReason": null
    },
    "v4": {
     "version": "v4.2-independent-goalie-xga-skater-v1",
-    "la": 2.4871,
-    "lh": 4.1196,
-    "ra": 2.2285,
-    "rh": 3.6912,
+    "la": 2.4886,
+    "lh": 4.1192,
+    "ra": 2.2298,
+    "rh": 3.6908,
     "sim": {
      "pull3": 0.4
     },
@@ -8479,14 +8479,14 @@
      {
       "label": "legacy team-shot-share goalie proxy",
       "rates": [
-       2.1998048362156104,
-       3.749378528564571
+       2.1994786702800346,
+       3.7492928722391845
       ]
      }
     ],
     "goalieQualityPolicy": "goalie-specific-xga-v1",
     "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.421,
+    "betaGq": 0.42202,
     "calib": 1.0107,
     "goalies": {
      "away": {
@@ -8605,17 +8605,17 @@
       "xa": 0.925
      }
     },
-    "at": "2026-12-04T10:47:03Z",
+    "at": "2026-12-04T12:21:57Z",
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-03",
      "baseGoals": [
-      2.4457,
-      4.1746
+      2.4471,
+      4.1742
      ],
      "adjustedGoals": [
-      2.4871496085181932,
-      4.119642318499785
+      2.4885733356523163,
+      4.119247584410914
      ],
      "featureDelta": [
       0.4398259952283464,
@@ -8888,8 +8888,8 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.1914,
-        3.7404
+        2.1926,
+        3.7401
        ]
       }
      ]
@@ -8937,9 +8937,9 @@
       "tokenId": "76767372920587708463007961352066807434132858452280824312462221107114645170383",
       "status": "open",
       "periodType": null,
-      "ask": 0.41,
-      "bid": 0.4,
-      "volume": 946.688338,
+      "ask": 0.42,
+      "bid": 0.39,
+      "volume": 969.1273630000001,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -8952,9 +8952,9 @@
       "tokenId": "115697391146426102499607936076017944455318198074800290466717509408619979147516",
       "status": "open",
       "periodType": null,
-      "ask": 0.6,
-      "bid": 0.59,
-      "volume": 946.688338,
+      "ask": 0.61,
+      "bid": 0.58,
+      "volume": 969.1273630000001,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -8972,8 +8972,8 @@
       "tokenId": "99535551462507244192583531504724259565025900435139364602179120062906112595038",
       "status": "open",
       "periodType": null,
-      "ask": 0.83,
-      "bid": 0.78,
+      "ask": 0.82,
+      "bid": 0.79,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -8990,8 +8990,8 @@
       "tokenId": "82789839342824888116181249842757716843833784775415739983238312342511874949692",
       "status": "open",
       "periodType": null,
-      "ask": 0.22,
-      "bid": 0.17,
+      "ask": 0.21,
+      "bid": 0.18,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -9009,7 +9009,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.6,
-      "bid": 0.56,
+      "bid": 0.57,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -9026,7 +9026,7 @@
       "tokenId": "56527280200961193305032099035859358431863794363677431315323235257105033164157",
       "status": "open",
       "periodType": null,
-      "ask": 0.44,
+      "ask": 0.43,
       "bid": 0.4,
       "volume": null,
       "fee": {
@@ -9108,11 +9108,11 @@
      }
     ],
     "extraIncludesOTSO": true,
-    "fetchedAt": "2026-12-04T10:46:57Z",
+    "fetchedAt": "2026-12-04T12:21:53Z",
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-12-04T10:47:00.125315+00:00",
+    "checkedAt": "2026-12-04T12:21:54.656892+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -9393,9 +9393,9 @@
     },
     "problems": [],
     "goalieNews": {
-     "checkedAt": "2026-12-04T10:47:00.999333+00:00",
+     "checkedAt": "2026-12-04T12:21:55.120750+00:00",
      "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796381220",
+     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796386915",
      "status": "available",
      "sides": {
       "away": {
@@ -9416,12 +9416,12 @@
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-03",
      "baseGoals": [
-      2.8865,
-      3.5109
+      2.8868,
+      3.511
      ],
      "adjustedGoals": [
-      2.8986555939193153,
-      3.544348772699879
+      2.8989568572756905,
+      3.5444497254120813
      ],
      "featureDelta": [
       0.1572807223951448,
@@ -9657,23 +9657,23 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.5863,
-        3.1458
+        2.5866,
+        3.1459
        ]
       }
      ]
     },
     "skaterModelStatus": "adjusted",
-    "skaterCheckedAt": "2026-12-04T10:47:03.268068+00:00",
+    "skaterCheckedAt": "2026-12-04T12:21:57.653445+00:00",
     "skaterNote": null,
     "blockReason": null
    },
    "v4": {
     "version": "v4.2-independent-goalie-xga-skater-v1",
-    "la": 2.8987,
-    "lh": 3.5443,
-    "ra": 2.5972,
-    "rh": 3.1757,
+    "la": 2.899,
+    "lh": 3.5444,
+    "ra": 2.5975,
+    "rh": 3.1758,
     "sim": {
      "pull3": 0.4
     },
@@ -9681,14 +9681,14 @@
      {
       "label": "legacy team-shot-share goalie proxy",
       "rates": [
-       2.587378010123807,
-       3.14099637841342
+       2.5870181317502507,
+       3.141110108068751
       ]
      }
     ],
     "goalieQualityPolicy": "goalie-specific-xga-v1",
     "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.421,
+    "betaGq": 0.42202,
     "calib": 1.0107,
     "goalies": {
      "away": {
@@ -9807,17 +9807,17 @@
       "xa": 0.975
      }
     },
-    "at": "2026-12-04T10:47:03Z",
+    "at": "2026-12-04T12:21:57Z",
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-03",
      "baseGoals": [
-      2.8865,
-      3.5109
+      2.8868,
+      3.511
      ],
      "adjustedGoals": [
-      2.8986555939193153,
-      3.544348772699879
+      2.8989568572756905,
+      3.5444497254120813
      ],
      "featureDelta": [
       0.1572807223951448,
@@ -10053,8 +10053,8 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.5863,
-        3.1458
+        2.5866,
+        3.1459
        ]
       }
      ]
@@ -10209,8 +10209,8 @@
       "tokenId": "110051314747792395148533227840839552036131733927588925250121151821136845986787",
       "status": "open",
       "periodType": null,
-      "ask": 0.44,
-      "bid": 0.41,
+      "ask": 0.45,
+      "bid": 0.4,
       "volume": 10.869566,
       "fee": {
        "rate": 0.05,
@@ -10227,8 +10227,8 @@
       "tokenId": "3881253460551933846416634415956781389004847910820516181845460917192012883904",
       "status": "open",
       "periodType": null,
-      "ask": 0.59,
-      "bid": 0.56,
+      "ask": 0.6,
+      "bid": 0.55,
       "volume": 10.869566,
       "fee": {
        "rate": 0.05,
@@ -10245,8 +10245,8 @@
       "tokenId": "34990338252862570642778206907754614102963905597909667109836783466051372548146",
       "status": "open",
       "periodType": null,
-      "ask": 0.24,
-      "bid": 0.21,
+      "ask": 0.25,
+      "bid": 0.2,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -10263,8 +10263,8 @@
       "tokenId": "12165770569955650560437333922389085636823004637827872614705215938682074039973",
       "status": "open",
       "periodType": null,
-      "ask": 0.79,
-      "bid": 0.76,
+      "ask": 0.8,
+      "bid": 0.75,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -10273,11 +10273,11 @@
      }
     ],
     "extraIncludesOTSO": true,
-    "fetchedAt": "2026-12-04T10:46:57Z",
+    "fetchedAt": "2026-12-04T12:21:53Z",
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-12-04T10:47:00.125315+00:00",
+    "checkedAt": "2026-12-04T12:21:54.656892+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -10553,9 +10553,9 @@
     },
     "problems": [],
     "goalieNews": {
-     "checkedAt": "2026-12-04T10:47:00.999333+00:00",
+     "checkedAt": "2026-12-04T12:21:55.120750+00:00",
      "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796381220",
+     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796386915",
      "status": "available",
      "sides": {
       "away": {
@@ -10576,12 +10576,12 @@
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-03",
      "baseGoals": [
-      2.495,
-      3.3805
+      2.4947,
+      3.3795
      ],
      "adjustedGoals": [
-      2.516361811223482,
-      3.3965528846203354
+      2.516059242669026,
+      3.3955481359486535
      ],
      "featureDelta": [
       0.2654813365770169,
@@ -10811,23 +10811,23 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.2355,
-        3.0289
+        2.2353,
+        3.028
        ]
       }
      ]
     },
     "skaterModelStatus": "adjusted",
-    "skaterCheckedAt": "2026-12-04T10:47:03.268068+00:00",
+    "skaterCheckedAt": "2026-12-04T12:21:57.653445+00:00",
     "skaterNote": null,
     "blockReason": null
    },
    "v4": {
     "version": "v4.2-independent-goalie-xga-skater-v1",
-    "la": 2.5164,
-    "lh": 3.3966,
-    "ra": 2.2547,
-    "rh": 3.0433,
+    "la": 2.5161,
+    "lh": 3.3955,
+    "ra": 2.2544,
+    "rh": 3.0424,
     "sim": {
      "pull3": 0.4
     },
@@ -10835,14 +10835,14 @@
      {
       "label": "legacy team-shot-share goalie proxy",
       "rates": [
-       2.2680119855472873,
-       3.032719537250828
+       2.2678757066198334,
+       3.033748299674066
       ]
      }
     ],
     "goalieQualityPolicy": "goalie-specific-xga-v1",
     "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.421,
+    "betaGq": 0.42202,
     "calib": 1.0107,
     "goalies": {
      "away": {
@@ -10968,17 +10968,17 @@
       "xa": 0.934
      }
     },
-    "at": "2026-12-04T10:47:03Z",
+    "at": "2026-12-04T12:21:57Z",
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-03",
      "baseGoals": [
-      2.495,
-      3.3805
+      2.4947,
+      3.3795
      ],
      "adjustedGoals": [
-      2.516361811223482,
-      3.3965528846203354
+      2.516059242669026,
+      3.3955481359486535
      ],
      "featureDelta": [
       0.2654813365770169,
@@ -11208,8 +11208,8 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.2355,
-        3.0289
+        2.2353,
+        3.028
        ]
       }
      ]
@@ -11428,11 +11428,11 @@
      }
     ],
     "extraIncludesOTSO": true,
-    "fetchedAt": "2026-12-04T10:46:57Z",
+    "fetchedAt": "2026-12-04T12:21:53Z",
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-12-04T10:47:00.125315+00:00",
+    "checkedAt": "2026-12-04T12:21:54.656892+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -11792,9 +11792,9 @@
     },
     "problems": [],
     "goalieNews": {
-     "checkedAt": "2026-12-04T10:47:00.999333+00:00",
+     "checkedAt": "2026-12-04T12:21:55.120750+00:00",
      "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796381220",
+     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796386915",
      "status": "available",
      "sides": {
       "away": {
@@ -11815,12 +11815,12 @@
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-03",
      "baseGoals": [
-      4.0619,
-      2.3175
+      4.0624,
+      2.3176
      ],
      "adjustedGoals": [
-      4.084666029707522,
-      2.292826360040529
+      4.0851688320943005,
+      2.292925295374296
      ],
      "featureDelta": [
       0.12299624660948694,
@@ -12107,30 +12107,30 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        3.6395,
-        2.0765
+        3.6399,
+        2.0766
        ]
       },
       {
        "label": "VAN questionable skaters OUT",
        "rates": [
-        3.65986076261794,
-        2.0543724185963144
+        3.660311273556493,
+        2.0544610646553694
        ]
       }
      ]
     },
     "skaterModelStatus": "adjusted",
-    "skaterCheckedAt": "2026-12-04T10:47:03.268068+00:00",
+    "skaterCheckedAt": "2026-12-04T12:21:57.653445+00:00",
     "skaterNote": null,
     "blockReason": null
    },
    "v4": {
     "version": "v4.2-independent-goalie-xga-skater-v1",
-    "la": 4.0847,
-    "lh": 2.2928,
-    "ra": 3.6599,
-    "rh": 2.0544,
+    "la": 4.0852,
+    "lh": 2.2929,
+    "ra": 3.6603,
+    "rh": 2.0545,
     "sim": {
      "pull3": 0.4
     },
@@ -12138,14 +12138,14 @@
      {
       "label": "legacy team-shot-share goalie proxy",
       "rates": [
-       3.6099403709538964,
-       2.0744422730981675
+       3.609996705502675,
+       2.074427227509751
       ]
      }
     ],
     "goalieQualityPolicy": "goalie-specific-xga-v1",
     "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.421,
+    "betaGq": 0.42202,
     "calib": 1.0107,
     "goalies": {
      "away": {
@@ -12271,17 +12271,17 @@
       "xa": 1.093
      }
     },
-    "at": "2026-12-04T10:47:03Z",
+    "at": "2026-12-04T12:21:57Z",
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-03",
      "baseGoals": [
-      4.0619,
-      2.3175
+      4.0624,
+      2.3176
      ],
      "adjustedGoals": [
-      4.084666029707522,
-      2.292826360040529
+      4.0851688320943005,
+      2.292925295374296
      ],
      "featureDelta": [
       0.12299624660948694,
@@ -12568,15 +12568,15 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        3.6395,
-        2.0765
+        3.6399,
+        2.0766
        ]
       },
       {
        "label": "VAN questionable skaters OUT",
        "rates": [
-        3.65986076261794,
-        2.0543724185963144
+        3.660311273556493,
+        2.0544610646553694
        ]
       }
      ]
@@ -12795,11 +12795,11 @@
      }
     ],
     "extraIncludesOTSO": true,
-    "fetchedAt": "2026-12-04T10:46:57Z",
+    "fetchedAt": "2026-12-04T12:21:53Z",
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-12-04T10:47:00.125315+00:00",
+    "checkedAt": "2026-12-04T12:21:54.656892+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -13121,9 +13121,9 @@
     },
     "problems": [],
     "goalieNews": {
-     "checkedAt": "2026-12-04T10:47:00.999333+00:00",
+     "checkedAt": "2026-12-04T12:21:55.120750+00:00",
      "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796381220",
+     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796386915",
      "status": "available",
      "sides": {
       "away": {
@@ -13144,12 +13144,12 @@
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-03",
      "baseGoals": [
-      3.1919,
-      3.0589
+      3.1921,
+      3.0576
      ],
      "adjustedGoals": [
-      3.1471599520801177,
-      3.1038508882191524
+      3.1473571487311456,
+      3.1025317845692504
      ],
      "featureDelta": [
       -0.356645436262139,
@@ -13422,23 +13422,23 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.86,
-        2.7407
+        2.8601,
+        2.7396
        ]
       }
      ]
     },
     "skaterModelStatus": "adjusted",
-    "skaterCheckedAt": "2026-12-04T10:47:03.268068+00:00",
+    "skaterCheckedAt": "2026-12-04T12:21:57.653445+00:00",
     "skaterNote": null,
     "blockReason": null
    },
    "v4": {
     "version": "v4.2-independent-goalie-xga-skater-v1",
-    "la": 3.1472,
-    "lh": 3.1039,
-    "ra": 2.8199,
-    "rh": 2.7811,
+    "la": 3.1474,
+    "lh": 3.1025,
+    "ra": 2.82,
+    "rh": 2.7799,
     "sim": {
      "pull3": 0.4
     },
@@ -13446,14 +13446,14 @@
      {
       "label": "legacy team-shot-share goalie proxy",
       "rates": [
-       2.8480048415552606,
-       2.730961566001013
+       2.8484954595170917,
+       2.731211170434754
       ]
      }
     ],
     "goalieQualityPolicy": "goalie-specific-xga-v1",
     "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.421,
+    "betaGq": 0.42202,
     "calib": 1.0107,
     "goalies": {
      "away": {
@@ -13572,17 +13572,17 @@
       "xa": 0.955
      }
     },
-    "at": "2026-12-04T10:47:03Z",
+    "at": "2026-12-04T12:21:57Z",
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-03",
      "baseGoals": [
-      3.1919,
-      3.0589
+      3.1921,
+      3.0576
      ],
      "adjustedGoals": [
-      3.1471599520801177,
-      3.1038508882191524
+      3.1473571487311456,
+      3.1025317845692504
      ],
      "featureDelta": [
       -0.356645436262139,
@@ -13855,8 +13855,8 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.86,
-        2.7407
+        2.8601,
+        2.7396
        ]
       }
      ]
