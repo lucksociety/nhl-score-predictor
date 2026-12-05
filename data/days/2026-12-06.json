@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "generatedAt": "2026-12-05T05:31:58Z",
+ "generatedAt": "2026-12-05T08:11:47Z",
  "source": "api-web.nhle.com schedule + ESPN scoreboard (odds: none)",
  "games": [
   {
@@ -187,7 +187,7 @@
       "tokenId": "91471846393308230630906742867384969634581229936854828112127810877239870290603",
       "status": "open",
       "periodType": null,
-      "ask": 0.34,
+      "ask": 0.33,
       "bid": 0.29,
       "volume": null,
       "fee": {
@@ -206,7 +206,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.71,
-      "bid": 0.66,
+      "bid": 0.67,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -215,11 +215,11 @@
      }
     ],
     "extraIncludesOTSO": true,
-    "fetchedAt": "2026-12-05T05:31:57Z",
+    "fetchedAt": "2026-12-05T08:11:45Z",
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-12-05T05:31:58.561512+00:00",
+    "checkedAt": "2026-12-05T08:11:47.037278+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -379,6 +379,18 @@
         "position": "RW",
         "status": "Injured Reserve",
         "updatedAt": "2026-11-26T03:11Z"
+       },
+       {
+        "name": "Nick Robertson",
+        "position": "LW",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-11-20T16:08Z"
+       },
+       {
+        "name": "Ryan Graves",
+        "position": "D",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-09-27T15:21Z"
        }
       ],
       "roster": [
@@ -517,9 +529,9 @@
     },
     "problems": [],
     "goalieNews": {
-     "checkedAt": "2026-12-05T05:31:59.610629+00:00",
+     "checkedAt": "2026-12-05T08:11:48.322008+00:00",
      "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-06&refresh=1796448719",
+     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-06&refresh=1796458308",
      "status": "available",
      "sides": {
       "away": {
@@ -540,16 +552,16 @@
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-04",
      "baseGoals": [
-      3.2258,
-      3.6499
+      3.2323,
+      3.6567
      ],
      "adjustedGoals": [
-      3.242987784764953,
-      3.6802069591767963
+      3.2498351906551344,
+      3.684237225707136
      ],
      "featureDelta": [
-      0.18513309340510964,
-      0.260161683763126
+      0.18509787666229216,
+      0.23821412605713635
      ],
      "priorOnlyPlayers": {
       "away": [],
@@ -721,14 +733,14 @@
          "name": "Rutger McGroarty"
         },
         {
-         "id": 8481582,
-         "position": "L",
-         "name": "Nick Robertson"
-        },
-        {
          "id": 8479638,
          "position": "R",
          "name": "Justin Brazeau"
+        },
+        {
+         "id": 8482993,
+         "position": "R",
+         "name": "Avery Hayes"
         },
         {
          "id": 8474578,
@@ -774,7 +786,21 @@
          "id": 8482475,
          "status": "Injured Reserve",
          "baselineParticipation": 0.6554,
-         "productionAbovePositionMean": 0.0157
+         "productionAbovePositionMean": 0.0156
+        },
+        {
+         "name": "Nick Robertson",
+         "id": 8481582,
+         "status": "Injured Reserve",
+         "baselineParticipation": 0.5108,
+         "productionAbovePositionMean": -0.0534
+        },
+        {
+         "name": "Ryan Graves",
+         "id": 8477435,
+         "status": "Injured Reserve",
+         "baselineParticipation": 0.0429,
+         "productionAbovePositionMean": -0.115
         }
        ]
       }
@@ -783,23 +809,23 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.8903,
-        3.2703
+        2.8961,
+        3.2764
        ]
       }
      ]
     },
     "skaterModelStatus": "adjusted",
-    "skaterCheckedAt": "2026-12-05T05:32:07.000131+00:00",
+    "skaterCheckedAt": "2026-12-05T08:11:51.246316+00:00",
     "skaterNote": null,
     "blockReason": null
    },
    "v4": {
     "version": "v4.2-independent-goalie-xga-skater-v1",
-    "la": 3.243,
-    "lh": 3.6802,
-    "ra": 2.9057,
-    "rh": 3.2975,
+    "la": 3.2498,
+    "lh": 3.6842,
+    "ra": 2.9119,
+    "rh": 3.3011,
     "sim": {
      "pull3": 0.4
     },
@@ -807,15 +833,15 @@
      {
       "label": "legacy team-shot-share goalie proxy",
       "rates": [
-       2.9042096791287224,
-       3.273570848807171
+       2.9093775892903224,
+       3.278848923638587
       ]
      }
     ],
     "goalieQualityPolicy": "goalie-specific-xga-v1",
     "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.42288,
-    "calib": 1.01,
+    "betaGq": 0.42052,
+    "calib": 1.011,
     "goalies": {
      "away": {
       "name": "Yaroslav Askarov",
@@ -908,7 +934,7 @@
     "form": {
      "away": {
       "gf": 0.913,
-      "ga": 1.145,
+      "ga": 1.144,
       "xf": 0.957,
       "xa": 1.079
      },
@@ -927,27 +953,27 @@
       "xa": 1.047
      },
      "home": {
-      "gf": 0.975,
+      "gf": 0.974,
       "ga": 1.051,
       "xf": 1.01,
       "xa": 1.006
      }
     },
-    "at": "2026-12-05T05:32:06Z",
+    "at": "2026-12-05T08:11:51Z",
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-04",
      "baseGoals": [
-      3.2258,
-      3.6499
+      3.2323,
+      3.6567
      ],
      "adjustedGoals": [
-      3.242987784764953,
-      3.6802069591767963
+      3.2498351906551344,
+      3.684237225707136
      ],
      "featureDelta": [
-      0.18513309340510964,
-      0.260161683763126
+      0.18509787666229216,
+      0.23821412605713635
      ],
      "priorOnlyPlayers": {
       "away": [],
@@ -1119,14 +1145,14 @@
          "name": "Rutger McGroarty"
         },
         {
-         "id": 8481582,
-         "position": "L",
-         "name": "Nick Robertson"
-        },
-        {
          "id": 8479638,
          "position": "R",
          "name": "Justin Brazeau"
+        },
+        {
+         "id": 8482993,
+         "position": "R",
+         "name": "Avery Hayes"
         },
         {
          "id": 8474578,
@@ -1172,7 +1198,21 @@
          "id": 8482475,
          "status": "Injured Reserve",
          "baselineParticipation": 0.6554,
-         "productionAbovePositionMean": 0.0157
+         "productionAbovePositionMean": 0.0156
+        },
+        {
+         "name": "Nick Robertson",
+         "id": 8481582,
+         "status": "Injured Reserve",
+         "baselineParticipation": 0.5108,
+         "productionAbovePositionMean": -0.0534
+        },
+        {
+         "name": "Ryan Graves",
+         "id": 8477435,
+         "status": "Injured Reserve",
+         "baselineParticipation": 0.0429,
+         "productionAbovePositionMean": -0.115
         }
        ]
       }
@@ -1181,8 +1221,8 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.8903,
-        3.2703
+        2.8961,
+        3.2764
        ]
       }
      ]
@@ -1373,8 +1413,8 @@
       "tokenId": "14311977694021244887867493324660334114215886307743854605369871465805986871765",
       "status": "open",
       "periodType": null,
-      "ask": 0.27,
-      "bid": 0.25,
+      "ask": 0.28,
+      "bid": 0.24,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -1391,8 +1431,8 @@
       "tokenId": "114658224045255336561398236296578165416229296272178130728452933318301838893975",
       "status": "open",
       "periodType": null,
-      "ask": 0.75,
-      "bid": 0.73,
+      "ask": 0.76,
+      "bid": 0.72,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -1401,11 +1441,11 @@
      }
     ],
     "extraIncludesOTSO": true,
-    "fetchedAt": "2026-12-05T05:31:57Z",
+    "fetchedAt": "2026-12-05T08:11:45Z",
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-12-05T05:31:58.561512+00:00",
+    "checkedAt": "2026-12-05T08:11:47.037278+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -1535,6 +1575,24 @@
         "position": "LW",
         "status": "Out",
         "updatedAt": "2026-12-04T23:50Z"
+       },
+       {
+        "name": "Torey Krug",
+        "position": "D",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-10-13T01:42Z"
+       },
+       {
+        "name": "Dillon Dube",
+        "position": "C",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-10-10T21:13Z"
+       },
+       {
+        "name": "Tyler Tucker",
+        "position": "D",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-09-30T19:39Z"
        }
       ],
       "roster": [
@@ -1668,9 +1726,9 @@
     },
     "problems": [],
     "goalieNews": {
-     "checkedAt": "2026-12-05T05:31:59.610629+00:00",
+     "checkedAt": "2026-12-05T08:11:48.322008+00:00",
      "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-06&refresh=1796448719",
+     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-06&refresh=1796458308",
      "status": "available",
      "sides": {
       "away": {
@@ -1691,16 +1749,16 @@
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-04",
      "baseGoals": [
-      2.8532,
-      3.3779
+      2.859,
+      3.3852
      ],
      "adjustedGoals": [
-      2.8519011177759324,
-      3.3759551230022273
+      2.8570924251782976,
+      3.3833396125600204
      ],
      "featureDelta": [
-      -0.015372997263313731,
-      -0.01843468553248287
+      -0.021445184666692194,
+      -0.018456265865741894
      ],
      "priorOnlyPlayers": {
       "away": [],
@@ -1903,6 +1961,28 @@
          "status": "Out",
          "baselineParticipation": 0.8964,
          "productionAbovePositionMean": 0.0695
+        },
+        {
+         "name": "Torey Krug",
+         "id": null,
+         "status": "Injured Reserve",
+         "baselineParticipation": 0.0,
+         "productionAbovePositionMean": null,
+         "note": "not on current official roster and no recorded participation; no baseline contribution to remove"
+        },
+        {
+         "name": "Dillon Dube",
+         "id": 8479346,
+         "status": "Injured Reserve",
+         "baselineParticipation": 0.059,
+         "productionAbovePositionMean": -0.0043
+        },
+        {
+         "name": "Tyler Tucker",
+         "id": 8481006,
+         "status": "Injured Reserve",
+         "baselineParticipation": 0.1442,
+         "productionAbovePositionMean": -0.0517
         }
        ]
       }
@@ -1911,23 +1991,23 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.5565,
-        3.0266
+        2.5617,
+        3.0332
        ]
       }
      ]
     },
     "skaterModelStatus": "adjusted",
-    "skaterCheckedAt": "2026-12-05T05:32:07.000131+00:00",
+    "skaterCheckedAt": "2026-12-05T08:11:51.246316+00:00",
     "skaterNote": null,
     "blockReason": null
    },
    "v4": {
     "version": "v4.2-independent-goalie-xga-skater-v1",
-    "la": 2.8519,
-    "lh": 3.376,
-    "ra": 2.5553,
-    "rh": 3.0249,
+    "la": 2.8571,
+    "lh": 3.3833,
+    "ra": 2.56,
+    "rh": 3.0315,
     "sim": {
      "pull3": 0.4
     },
@@ -1935,15 +2015,15 @@
      {
       "label": "legacy team-shot-share goalie proxy",
       "rates": [
-       2.5492494881754664,
-       3.0111525254030176
+       2.5546321312951386,
+       3.018396225895641
       ]
      }
     ],
     "goalieQualityPolicy": "goalie-specific-xga-v1",
     "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.42288,
-    "calib": 1.01,
+    "betaGq": 0.42052,
+    "calib": 1.011,
     "goalies": {
      "away": {
       "name": "Justus Annunen",
@@ -2035,8 +2115,8 @@
     },
     "form": {
      "away": {
-      "gf": 0.996,
-      "ga": 0.955,
+      "gf": 0.995,
+      "ga": 0.954,
       "xf": 0.995,
       "xa": 1.002
      },
@@ -2061,21 +2141,21 @@
       "xa": 1.004
      }
     },
-    "at": "2026-12-05T05:32:06Z",
+    "at": "2026-12-05T08:11:51Z",
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-04",
      "baseGoals": [
-      2.8532,
-      3.3779
+      2.859,
+      3.3852
      ],
      "adjustedGoals": [
-      2.8519011177759324,
-      3.3759551230022273
+      2.8570924251782976,
+      3.3833396125600204
      ],
      "featureDelta": [
-      -0.015372997263313731,
-      -0.01843468553248287
+      -0.021445184666692194,
+      -0.018456265865741894
      ],
      "priorOnlyPlayers": {
       "away": [],
@@ -2278,6 +2358,28 @@
          "status": "Out",
          "baselineParticipation": 0.8964,
          "productionAbovePositionMean": 0.0695
+        },
+        {
+         "name": "Torey Krug",
+         "id": null,
+         "status": "Injured Reserve",
+         "baselineParticipation": 0.0,
+         "productionAbovePositionMean": null,
+         "note": "not on current official roster and no recorded participation; no baseline contribution to remove"
+        },
+        {
+         "name": "Dillon Dube",
+         "id": 8479346,
+         "status": "Injured Reserve",
+         "baselineParticipation": 0.059,
+         "productionAbovePositionMean": -0.0043
+        },
+        {
+         "name": "Tyler Tucker",
+         "id": 8481006,
+         "status": "Injured Reserve",
+         "baselineParticipation": 0.1442,
+         "productionAbovePositionMean": -0.0517
         }
        ]
       }
@@ -2286,8 +2388,8 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.5565,
-        3.0266
+        2.5617,
+        3.0332
        ]
       }
      ]
@@ -2506,11 +2608,11 @@
      }
     ],
     "extraIncludesOTSO": true,
-    "fetchedAt": "2026-12-05T05:31:57Z",
+    "fetchedAt": "2026-12-05T08:11:45Z",
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-12-05T05:31:58.561512+00:00",
+    "checkedAt": "2026-12-05T08:11:47.037278+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -2847,9 +2949,9 @@
     },
     "problems": [],
     "goalieNews": {
-     "checkedAt": "2026-12-05T05:31:59.610629+00:00",
+     "checkedAt": "2026-12-05T08:11:48.322008+00:00",
      "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-06&refresh=1796448719",
+     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-06&refresh=1796458308",
      "status": "available",
      "sides": {
       "away": {
@@ -2870,16 +2972,16 @@
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-04",
      "baseGoals": [
-      3.622,
-      2.6479
+      3.63,
+      2.6521
      ],
      "adjustedGoals": [
-      3.6290493357475193,
-      2.6152427352641787
+      3.6370650190232534,
+      2.6193901133003794
      ],
      "featureDelta": [
-      0.010677948257076686,
-      -0.3537664414425863
+      0.010677693417016076,
+      -0.3537754564502412
      ],
      "priorOnlyPlayers": {
       "away": [],
@@ -2986,7 +3088,7 @@
          "id": 8475786,
          "status": "Out",
          "baselineParticipation": 0.5024,
-         "productionAbovePositionMean": 0.1662
+         "productionAbovePositionMean": 0.1661
         },
         {
          "name": "Filip Hallander",
@@ -3000,14 +3102,14 @@
          "id": 8480831,
          "status": "Injured Reserve",
          "baselineParticipation": 0.0351,
-         "productionAbovePositionMean": -0.0788
+         "productionAbovePositionMean": -0.0789
         },
         {
          "name": "Mattias Janmark",
          "id": 8477406,
          "status": "Injured Reserve",
          "baselineParticipation": 0.0723,
-         "productionAbovePositionMean": -0.1941
+         "productionAbovePositionMean": -0.1942
         }
        ]
       },
@@ -3110,14 +3212,14 @@
          "id": 8483466,
          "status": "Out",
          "baselineParticipation": 0.3169,
-         "productionAbovePositionMean": -0.0754
+         "productionAbovePositionMean": -0.0755
         },
         {
          "name": "Patrick Kane",
          "id": 8474141,
          "status": "Injured Reserve",
          "baselineParticipation": 0.5515,
-         "productionAbovePositionMean": 0.1368
+         "productionAbovePositionMean": 0.1367
         },
         {
          "name": "Connor Bedard",
@@ -3131,7 +3233,7 @@
          "id": 8481524,
          "status": "Injured Reserve",
          "baselineParticipation": 0.1171,
-         "productionAbovePositionMean": 0.0688
+         "productionAbovePositionMean": 0.0687
         }
        ]
       }
@@ -3140,23 +3242,23 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        3.2453,
-        2.3725
+        3.2524,
+        2.3763
        ]
       }
      ]
     },
     "skaterModelStatus": "adjusted",
-    "skaterCheckedAt": "2026-12-05T05:32:07.000131+00:00",
+    "skaterCheckedAt": "2026-12-05T08:11:51.246316+00:00",
     "skaterNote": null,
     "blockReason": null
    },
    "v4": {
     "version": "v4.2-independent-goalie-xga-skater-v1",
-    "la": 3.629,
-    "lh": 2.6152,
-    "ra": 3.2516,
-    "rh": 2.3433,
+    "la": 3.6371,
+    "lh": 2.6194,
+    "ra": 3.2588,
+    "rh": 2.347,
     "sim": {
      "pull3": 0.4
     },
@@ -3164,15 +3266,15 @@
      {
       "label": "legacy team-shot-share goalie proxy",
       "rates": [
-       3.245430431567845,
-       2.3820491482420088
+       3.2524302735246504,
+       2.3859788698141617
       ]
      }
     ],
     "goalieQualityPolicy": "goalie-specific-xga-v1",
     "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.42288,
-    "calib": 1.01,
+    "betaGq": 0.42052,
+    "calib": 1.011,
     "goalies": {
      "away": {
       "name": "Devon Levi",
@@ -3272,46 +3374,46 @@
     "form": {
      "away": {
       "gf": 1.091,
-      "ga": 0.965,
+      "ga": 0.964,
       "xf": 0.988,
-      "xa": 0.958
+      "xa": 0.959
      },
      "home": {
-      "gf": 0.873,
-      "ga": 1.091,
+      "gf": 0.872,
+      "ga": 1.09,
       "xf": 0.882,
       "xa": 1.066
      }
     },
     "recent": {
      "away": {
-      "gf": 1.031,
+      "gf": 1.03,
       "ga": 0.965,
-      "xf": 0.984,
+      "xf": 0.985,
       "xa": 0.981
      },
      "home": {
       "gf": 0.92,
-      "ga": 1.04,
+      "ga": 1.039,
       "xf": 0.918,
       "xa": 1.039
      }
     },
-    "at": "2026-12-05T05:32:06Z",
+    "at": "2026-12-05T08:11:51Z",
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-04",
      "baseGoals": [
-      3.622,
-      2.6479
+      3.63,
+      2.6521
      ],
      "adjustedGoals": [
-      3.6290493357475193,
-      2.6152427352641787
+      3.6370650190232534,
+      2.6193901133003794
      ],
      "featureDelta": [
-      0.010677948257076686,
-      -0.3537664414425863
+      0.010677693417016076,
+      -0.3537754564502412
      ],
      "priorOnlyPlayers": {
       "away": [],
@@ -3418,7 +3520,7 @@
          "id": 8475786,
          "status": "Out",
          "baselineParticipation": 0.5024,
-         "productionAbovePositionMean": 0.1662
+         "productionAbovePositionMean": 0.1661
         },
         {
          "name": "Filip Hallander",
@@ -3432,14 +3534,14 @@
          "id": 8480831,
          "status": "Injured Reserve",
          "baselineParticipation": 0.0351,
-         "productionAbovePositionMean": -0.0788
+         "productionAbovePositionMean": -0.0789
         },
         {
          "name": "Mattias Janmark",
          "id": 8477406,
          "status": "Injured Reserve",
          "baselineParticipation": 0.0723,
-         "productionAbovePositionMean": -0.1941
+         "productionAbovePositionMean": -0.1942
         }
        ]
       },
@@ -3542,14 +3644,14 @@
          "id": 8483466,
          "status": "Out",
          "baselineParticipation": 0.3169,
-         "productionAbovePositionMean": -0.0754
+         "productionAbovePositionMean": -0.0755
         },
         {
          "name": "Patrick Kane",
          "id": 8474141,
          "status": "Injured Reserve",
          "baselineParticipation": 0.5515,
-         "productionAbovePositionMean": 0.1368
+         "productionAbovePositionMean": 0.1367
         },
         {
          "name": "Connor Bedard",
@@ -3563,7 +3665,7 @@
          "id": 8481524,
          "status": "Injured Reserve",
          "baselineParticipation": 0.1171,
-         "productionAbovePositionMean": 0.0688
+         "productionAbovePositionMean": 0.0687
         }
        ]
       }
@@ -3572,8 +3674,8 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        3.2453,
-        2.3725
+        3.2524,
+        2.3763
        ]
       }
      ]
@@ -3621,7 +3723,7 @@
       "tokenId": "107232382354449232793757833160533144186979399620309293613114903961722893406516",
       "status": "open",
       "periodType": null,
-      "ask": 0.5,
+      "ask": 0.49,
       "bid": 0.48,
       "volume": 244.067773,
       "fee": {
@@ -3637,7 +3739,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.52,
-      "bid": 0.5,
+      "bid": 0.51,
       "volume": 244.067773,
       "fee": {
        "rate": 0.05,
@@ -3657,7 +3759,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.79,
-      "bid": 0.75,
+      "bid": 0.76,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -3674,7 +3776,7 @@
       "tokenId": "20862000045717700642572602297940164202602614534910519925090555403214622376574",
       "status": "open",
       "periodType": null,
-      "ask": 0.25,
+      "ask": 0.24,
       "bid": 0.21,
       "volume": null,
       "fee": {
@@ -3692,7 +3794,7 @@
       "tokenId": "62174026449769761977679812427309319575447477760874035323360599683792125476507",
       "status": "open",
       "periodType": null,
-      "ask": 0.56,
+      "ask": 0.57,
       "bid": 0.51,
       "volume": null,
       "fee": {
@@ -3711,7 +3813,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.49,
-      "bid": 0.44,
+      "bid": 0.43,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -3764,8 +3866,8 @@
       "tokenId": "42005566612190528391396691590095767042862107503916357196465006484346444769235",
       "status": "open",
       "periodType": null,
-      "ask": 0.25,
-      "bid": 0.21,
+      "ask": 0.26,
+      "bid": 0.22,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -3782,8 +3884,8 @@
       "tokenId": "3289547300475967748235068240447799998817929109160859406233059114759920130743",
       "status": "open",
       "periodType": null,
-      "ask": 0.79,
-      "bid": 0.75,
+      "ask": 0.78,
+      "bid": 0.74,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -3792,11 +3894,11 @@
      }
     ],
     "extraIncludesOTSO": true,
-    "fetchedAt": "2026-12-05T05:31:57Z",
+    "fetchedAt": "2026-12-05T08:11:45Z",
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-12-05T05:31:58.561512+00:00",
+    "checkedAt": "2026-12-05T08:11:47.037278+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -3945,6 +4047,12 @@
         "position": "D",
         "status": "Injured Reserve",
         "updatedAt": "2026-11-24T14:59Z"
+       },
+       {
+        "name": "Chris Kreider",
+        "position": "LW",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-11-15T18:04Z"
        }
       ],
       "roster": [
@@ -4078,9 +4186,9 @@
     },
     "problems": [],
     "goalieNews": {
-     "checkedAt": "2026-12-05T05:31:59.610629+00:00",
+     "checkedAt": "2026-12-05T08:11:48.322008+00:00",
      "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-06&refresh=1796448719",
+     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-06&refresh=1796458308",
      "status": "available",
      "sides": {
       "away": {
@@ -4101,16 +4209,16 @@
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-04",
      "baseGoals": [
-      3.0311,
-      3.1082
+      3.0371,
+      3.1148
      ],
      "adjustedGoals": [
-      3.029828301194719,
-      3.1635089571014623
+      3.0374371440365158,
+      3.1569711390124624
      ],
      "featureDelta": [
-      0.05299656394076063,
-      0.5114667252859861
+      0.052941880035622724,
+      0.39156043119989337
      ],
      "priorOnlyPlayers": {
       "away": [],
@@ -4217,7 +4325,7 @@
          "id": 8482667,
          "status": "Injured Reserve",
          "baselineParticipation": 0.0745,
-         "productionAbovePositionMean": 0.0721
+         "productionAbovePositionMean": 0.072
         }
        ]
       },
@@ -4249,11 +4357,6 @@
          "name": "Phillip Danault"
         },
         {
-         "id": 8475184,
-         "position": "L",
-         "name": "Chris Kreider"
-        },
-        {
          "id": 8484984,
          "position": "R",
          "name": "Ivan Demidov"
@@ -4282,6 +4385,11 @@
          "id": 8480074,
          "position": "L",
          "name": "Alexandre Texier"
+        },
+        {
+         "id": 8482775,
+         "position": "C",
+         "name": "Oliver Kapanen"
         },
         {
          "id": 8483457,
@@ -4320,7 +4428,7 @@
          "id": 8482087,
          "status": "Out",
          "baselineParticipation": 0.7396,
-         "productionAbovePositionMean": -0.015
+         "productionAbovePositionMean": -0.0151
         },
         {
          "name": "Zack Bolduc",
@@ -4335,7 +4443,14 @@
          "id": 8476875,
          "status": "Injured Reserve",
          "baselineParticipation": 0.3761,
-         "productionAbovePositionMean": 0.0494
+         "productionAbovePositionMean": 0.0492
+        },
+        {
+         "name": "Chris Kreider",
+         "id": 8475184,
+         "status": "Injured Reserve",
+         "baselineParticipation": 0.4587,
+         "productionAbovePositionMean": 0.0443
         }
        ]
       }
@@ -4344,30 +4459,30 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.7159,
-        2.785
+        2.7213,
+        2.7909
        ]
       },
       {
        "label": "MTL questionable skaters OUT",
        "rates": [
-        2.7147261578704684,
-        2.8345040255629104
+        2.721543681056718,
+        2.828646140555166
        ]
       }
      ]
     },
     "skaterModelStatus": "adjusted",
-    "skaterCheckedAt": "2026-12-05T05:32:07.000131+00:00",
+    "skaterCheckedAt": "2026-12-05T08:11:51.246316+00:00",
     "skaterNote": null,
     "blockReason": null
    },
    "v4": {
     "version": "v4.2-independent-goalie-xga-skater-v1",
-    "la": 3.0298,
-    "lh": 3.1635,
-    "ra": 2.7147,
-    "rh": 2.8345,
+    "la": 3.0374,
+    "lh": 3.157,
+    "ra": 2.7215,
+    "rh": 2.8286,
     "sim": {
      "pull3": 0.4
     },
@@ -4375,15 +4490,15 @@
      {
       "label": "legacy team-shot-share goalie proxy",
       "rates": [
-       2.7068920733509896,
-       2.7713927014258446
+       2.7121311763153053,
+       2.776182376719537
       ]
      }
     ],
     "goalieQualityPolicy": "goalie-specific-xga-v1",
     "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.42288,
-    "calib": 1.01,
+    "betaGq": 0.42052,
+    "calib": 1.011,
     "goalies": {
      "away": {
       "name": "Samuel Ersson",
@@ -4484,7 +4599,7 @@
      "away": {
       "gf": 1.018,
       "ga": 0.958,
-      "xf": 1.019,
+      "xf": 1.02,
       "xa": 0.929
      },
      "home": {
@@ -4508,21 +4623,21 @@
       "xa": 1.01
      }
     },
-    "at": "2026-12-05T05:32:06Z",
+    "at": "2026-12-05T08:11:51Z",
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-04",
      "baseGoals": [
-      3.0311,
-      3.1082
+      3.0371,
+      3.1148
      ],
      "adjustedGoals": [
-      3.029828301194719,
-      3.1635089571014623
+      3.0374371440365158,
+      3.1569711390124624
      ],
      "featureDelta": [
-      0.05299656394076063,
-      0.5114667252859861
+      0.052941880035622724,
+      0.39156043119989337
      ],
      "priorOnlyPlayers": {
       "away": [],
@@ -4629,7 +4744,7 @@
          "id": 8482667,
          "status": "Injured Reserve",
          "baselineParticipation": 0.0745,
-         "productionAbovePositionMean": 0.0721
+         "productionAbovePositionMean": 0.072
         }
        ]
       },
@@ -4661,11 +4776,6 @@
          "name": "Phillip Danault"
         },
         {
-         "id": 8475184,
-         "position": "L",
-         "name": "Chris Kreider"
-        },
-        {
          "id": 8484984,
          "position": "R",
          "name": "Ivan Demidov"
@@ -4694,6 +4804,11 @@
          "id": 8480074,
          "position": "L",
          "name": "Alexandre Texier"
+        },
+        {
+         "id": 8482775,
+         "position": "C",
+         "name": "Oliver Kapanen"
         },
         {
          "id": 8483457,
@@ -4732,7 +4847,7 @@
          "id": 8482087,
          "status": "Out",
          "baselineParticipation": 0.7396,
-         "productionAbovePositionMean": -0.015
+         "productionAbovePositionMean": -0.0151
         },
         {
          "name": "Zack Bolduc",
@@ -4747,7 +4862,14 @@
          "id": 8476875,
          "status": "Injured Reserve",
          "baselineParticipation": 0.3761,
-         "productionAbovePositionMean": 0.0494
+         "productionAbovePositionMean": 0.0492
+        },
+        {
+         "name": "Chris Kreider",
+         "id": 8475184,
+         "status": "Injured Reserve",
+         "baselineParticipation": 0.4587,
+         "productionAbovePositionMean": 0.0443
         }
        ]
       }
@@ -4756,15 +4878,15 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.7159,
-        2.785
+        2.7213,
+        2.7909
        ]
       },
       {
        "label": "MTL questionable skaters OUT",
        "rates": [
-        2.7147261578704684,
-        2.8345040255629104
+        2.721543681056718,
+        2.828646140555166
        ]
       }
      ]
@@ -4848,7 +4970,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.82,
-      "bid": 0.78,
+      "bid": 0.79,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -4865,7 +4987,7 @@
       "tokenId": "37137542867664970456798512360723528437946944056948758735080763702952792966129",
       "status": "open",
       "periodType": null,
-      "ask": 0.22,
+      "ask": 0.21,
       "bid": 0.18,
       "volume": null,
       "fee": {
@@ -4884,7 +5006,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.62,
-      "bid": 0.56,
+      "bid": 0.57,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -4901,7 +5023,7 @@
       "tokenId": "108869117050904624387642224848605728616187437992167348953673179583630639359355",
       "status": "open",
       "periodType": null,
-      "ask": 0.44,
+      "ask": 0.43,
       "bid": 0.38,
       "volume": null,
       "fee": {
@@ -4983,11 +5105,11 @@
      }
     ],
     "extraIncludesOTSO": true,
-    "fetchedAt": "2026-12-05T05:31:57Z",
+    "fetchedAt": "2026-12-05T08:11:45Z",
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-12-05T05:31:58.561512+00:00",
+    "checkedAt": "2026-12-05T08:11:47.037278+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -5009,6 +5131,12 @@
         "position": "C",
         "status": "Injured Reserve",
         "updatedAt": "2026-11-27T19:25Z"
+       },
+       {
+        "name": "Matt Grzelcyk",
+        "position": "D",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-10-13T20:51Z"
        }
       ],
       "roster": [
@@ -5163,6 +5291,12 @@
         "position": "G",
         "status": "Injured Reserve",
         "updatedAt": "2026-11-28T17:09Z"
+       },
+       {
+        "name": "Jared McCann",
+        "position": "LW",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-10-25T17:08Z"
        }
       ],
       "roster": [
@@ -5306,9 +5440,9 @@
     },
     "problems": [],
     "goalieNews": {
-     "checkedAt": "2026-12-05T05:31:59.610629+00:00",
+     "checkedAt": "2026-12-05T08:11:48.322008+00:00",
      "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-06&refresh=1796448719",
+     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-06&refresh=1796458308",
      "status": "available",
      "sides": {
       "away": {
@@ -5329,16 +5463,16 @@
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-04",
      "baseGoals": [
-      3.3069,
-      3.1552
+      3.3438,
+      3.1351
      ],
      "adjustedGoals": [
-      3.3098120573297747,
-      3.1662460617677457
+      3.345646911405393,
+      3.114031361129375
      ],
      "featureDelta": [
-      0.03852083867814998,
-      0.10490288628706847
+      -0.008865564213569654,
+      -0.19408251820410827
      ],
      "priorOnlyPlayers": {
       "away": [],
@@ -5419,11 +5553,6 @@
          "name": "Owen Power"
         },
         {
-         "id": 8476891,
-         "position": "D",
-         "name": "Matt Grzelcyk"
-        },
-        {
          "id": 8479982,
          "position": "D",
          "name": "Conor Timmins"
@@ -5437,6 +5566,11 @@
          "id": 8481806,
          "position": "D",
          "name": "Louis Crevier"
+        },
+        {
+         "id": 8484305,
+         "position": "D",
+         "name": "Zach Metsa"
         }
        ],
        "absences": [
@@ -5445,7 +5579,7 @@
          "id": 8480807,
          "status": "Out",
          "baselineParticipation": 0.9485,
-         "productionAbovePositionMean": 0.0773
+         "productionAbovePositionMean": 0.0772
         },
         {
          "name": "Noah Ostlund",
@@ -5460,6 +5594,13 @@
          "status": "Injured Reserve",
          "baselineParticipation": 0.5161,
          "productionAbovePositionMean": -0.1781
+        },
+        {
+         "name": "Matt Grzelcyk",
+         "id": 8476891,
+         "status": "Injured Reserve",
+         "baselineParticipation": 0.0186,
+         "productionAbovePositionMean": -0.0402
         }
        ]
       },
@@ -5479,11 +5620,6 @@
          "id": 8474586,
          "position": "R",
          "name": "Jordan Eberle"
-        },
-        {
-         "id": 8477955,
-         "position": "L",
-         "name": "Jared McCann"
         },
         {
          "id": 8477919,
@@ -5506,14 +5642,14 @@
          "name": "Matthew Wood"
         },
         {
-         "id": 8482751,
-         "position": "C",
-         "name": "Ryan Winterton"
-        },
-        {
          "id": 8483442,
          "position": "R",
          "name": "Jagger Firkus"
+        },
+        {
+         "id": 8482751,
+         "position": "C",
+         "name": "Ryan Winterton"
         },
         {
          "id": 8483570,
@@ -5524,6 +5660,11 @@
          "id": 8483497,
          "position": "R",
          "name": "Jani Nyman"
+        },
+        {
+         "id": 8482874,
+         "position": "R",
+         "name": "Jacob Melanson"
         },
         {
          "id": 8477986,
@@ -5561,15 +5702,22 @@
          "name": "Berkly Catton",
          "id": 8484800,
          "status": "Injured Reserve",
-         "baselineParticipation": 0.8866,
+         "baselineParticipation": 0.8498,
          "productionAbovePositionMean": -0.0479
         },
         {
          "name": "Bobby McMann",
          "id": 8482259,
          "status": "Injured Reserve",
-         "baselineParticipation": 0.7972,
+         "baselineParticipation": 0.7641,
          "productionAbovePositionMean": 0.0178
+        },
+        {
+         "name": "Jared McCann",
+         "id": 8477955,
+         "status": "Injured Reserve",
+         "baselineParticipation": 0.4001,
+         "productionAbovePositionMean": 0.1371
         }
        ]
       }
@@ -5578,23 +5726,23 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.963,
-        2.8271
+        2.9961,
+        2.809
        ]
       }
      ]
     },
     "skaterModelStatus": "adjusted",
-    "skaterCheckedAt": "2026-12-05T05:32:07.000131+00:00",
+    "skaterCheckedAt": "2026-12-05T08:11:51.246316+00:00",
     "skaterNote": null,
     "blockReason": null
    },
    "v4": {
     "version": "v4.2-independent-goalie-xga-skater-v1",
-    "la": 3.3098,
-    "lh": 3.1662,
-    "ra": 2.9656,
-    "rh": 2.837,
+    "la": 3.3456,
+    "lh": 3.114,
+    "ra": 2.9977,
+    "rh": 2.7902,
     "sim": {
      "pull3": 0.4
     },
@@ -5602,15 +5750,15 @@
      {
       "label": "legacy team-shot-share goalie proxy",
       "rates": [
-       2.9545554348698313,
-       2.8226601538674942
+       2.9877275150895,
+       2.804571115588275
       ]
      }
     ],
     "goalieQualityPolicy": "goalie-specific-xga-v1",
     "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.42288,
-    "calib": 1.01,
+    "betaGq": 0.42052,
+    "calib": 1.011,
     "goalies": {
      "away": {
       "name": "Ukko-Pekka Luukkonen",
@@ -5665,14 +5813,14 @@
      "home": {
       "name": "Joey Daccord",
       "id": 8478916,
-      "gq": -0.0238,
+      "gq": -0.0122,
       "mode": "named",
       "status": "Expected",
       "candidates": [
        {
         "id": 8478916,
         "name": "Joey Daccord",
-        "gq": -0.0238,
+        "gq": -0.0122,
         "mode": "named"
        },
        {
@@ -5686,22 +5834,22 @@
        {
         "id": 8478916,
         "name": "J. Daccord",
-        "gq": -0.0238,
-        "share": 0.493,
-        "shots": 2592
+        "gq": -0.0122,
+        "share": 0.57,
+        "shots": 2619
        },
        {
         "id": 8475831,
         "name": "P. Grubauer",
         "gq": 0.0391,
-        "share": 0.352,
+        "share": 0.299,
         "shots": 2102
        },
        {
         "id": 8483668,
         "name": "N. Kokko",
         "gq": 0.0216,
-        "share": 0.154,
+        "share": 0.13,
         "shots": 83
        }
       ]
@@ -5710,7 +5858,7 @@
     "trainedThrough": "2026-12-04",
     "rest": {
      "away": 2,
-     "home": 3
+     "home": 2
     },
     "b2b": {
      "away": 0,
@@ -5718,20 +5866,20 @@
     },
     "km": {
      "away": 192,
-     "home": 0
+     "home": 1581
     },
     "form": {
      "away": {
       "gf": 1.044,
-      "ga": 1.004,
+      "ga": 1.003,
       "xf": 0.99,
       "xa": 1.022
      },
      "home": {
-      "gf": 0.965,
-      "ga": 1.041,
-      "xf": 0.92,
-      "xa": 1.046
+      "gf": 0.97,
+      "ga": 1.062,
+      "xf": 0.915,
+      "xa": 1.045
      }
     },
     "recent": {
@@ -5742,27 +5890,27 @@
       "xa": 1.016
      },
      "home": {
-      "gf": 0.969,
-      "ga": 1.027,
-      "xf": 0.946,
-      "xa": 1.048
+      "gf": 0.98,
+      "ga": 1.062,
+      "xf": 0.938,
+      "xa": 1.044
      }
     },
-    "at": "2026-12-05T05:32:06Z",
+    "at": "2026-12-05T08:11:51Z",
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-04",
      "baseGoals": [
-      3.3069,
-      3.1552
+      3.3438,
+      3.1351
      ],
      "adjustedGoals": [
-      3.3098120573297747,
-      3.1662460617677457
+      3.345646911405393,
+      3.114031361129375
      ],
      "featureDelta": [
-      0.03852083867814998,
-      0.10490288628706847
+      -0.008865564213569654,
+      -0.19408251820410827
      ],
      "priorOnlyPlayers": {
       "away": [],
@@ -5843,11 +5991,6 @@
          "name": "Owen Power"
         },
         {
-         "id": 8476891,
-         "position": "D",
-         "name": "Matt Grzelcyk"
-        },
-        {
          "id": 8479982,
          "position": "D",
          "name": "Conor Timmins"
@@ -5861,6 +6004,11 @@
          "id": 8481806,
          "position": "D",
          "name": "Louis Crevier"
+        },
+        {
+         "id": 8484305,
+         "position": "D",
+         "name": "Zach Metsa"
         }
        ],
        "absences": [
@@ -5869,7 +6017,7 @@
          "id": 8480807,
          "status": "Out",
          "baselineParticipation": 0.9485,
-         "productionAbovePositionMean": 0.0773
+         "productionAbovePositionMean": 0.0772
         },
         {
          "name": "Noah Ostlund",
@@ -5884,6 +6032,13 @@
          "status": "Injured Reserve",
          "baselineParticipation": 0.5161,
          "productionAbovePositionMean": -0.1781
+        },
+        {
+         "name": "Matt Grzelcyk",
+         "id": 8476891,
+         "status": "Injured Reserve",
+         "baselineParticipation": 0.0186,
+         "productionAbovePositionMean": -0.0402
         }
        ]
       },
@@ -5903,11 +6058,6 @@
          "id": 8474586,
          "position": "R",
          "name": "Jordan Eberle"
-        },
-        {
-         "id": 8477955,
-         "position": "L",
-         "name": "Jared McCann"
         },
         {
          "id": 8477919,
@@ -5930,14 +6080,14 @@
          "name": "Matthew Wood"
         },
         {
-         "id": 8482751,
-         "position": "C",
-         "name": "Ryan Winterton"
-        },
-        {
          "id": 8483442,
          "position": "R",
          "name": "Jagger Firkus"
+        },
+        {
+         "id": 8482751,
+         "position": "C",
+         "name": "Ryan Winterton"
         },
         {
          "id": 8483570,
@@ -5948,6 +6098,11 @@
          "id": 8483497,
          "position": "R",
          "name": "Jani Nyman"
+        },
+        {
+         "id": 8482874,
+         "position": "R",
+         "name": "Jacob Melanson"
         },
         {
          "id": 8477986,
@@ -5985,15 +6140,22 @@
          "name": "Berkly Catton",
          "id": 8484800,
          "status": "Injured Reserve",
-         "baselineParticipation": 0.8866,
+         "baselineParticipation": 0.8498,
          "productionAbovePositionMean": -0.0479
         },
         {
          "name": "Bobby McMann",
          "id": 8482259,
          "status": "Injured Reserve",
-         "baselineParticipation": 0.7972,
+         "baselineParticipation": 0.7641,
          "productionAbovePositionMean": 0.0178
+        },
+        {
+         "name": "Jared McCann",
+         "id": 8477955,
+         "status": "Injured Reserve",
+         "baselineParticipation": 0.4001,
+         "productionAbovePositionMean": 0.1371
         }
        ]
       }
@@ -6002,8 +6164,8 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.963,
-        2.8271
+        2.9961,
+        2.809
        ]
       }
      ]
@@ -6123,7 +6285,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.67,
-      "bid": 0.61,
+      "bid": 0.62,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -6140,7 +6302,7 @@
       "tokenId": "90422876881364995448464194094735777736994482803774700635645463230710681484127",
       "status": "open",
       "periodType": null,
-      "ask": 0.39,
+      "ask": 0.38,
       "bid": 0.33,
       "volume": null,
       "fee": {
@@ -6222,11 +6384,11 @@
      }
     ],
     "extraIncludesOTSO": true,
-    "fetchedAt": "2026-12-05T05:31:57Z",
+    "fetchedAt": "2026-12-05T08:11:45Z",
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-12-05T05:31:58.561512+00:00",
+    "checkedAt": "2026-12-05T08:11:47.037278+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -6236,6 +6398,24 @@
         "position": "RW",
         "status": "Injured Reserve",
         "updatedAt": "2026-12-04T21:12Z"
+       },
+       {
+        "name": "Dylan DeMelo",
+        "position": "D",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-11-19T16:39Z"
+       },
+       {
+        "name": "Vladislav Namestnikov",
+        "position": "C",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-10-23T18:11Z"
+       },
+       {
+        "name": "Nick Bjugstad",
+        "position": "C",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-10-23T16:48Z"
        }
       ],
       "roster": [
@@ -6517,9 +6697,9 @@
     },
     "problems": [],
     "goalieNews": {
-     "checkedAt": "2026-12-05T05:31:59.610629+00:00",
+     "checkedAt": "2026-12-05T08:11:48.322008+00:00",
      "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-06&refresh=1796448719",
+     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-06&refresh=1796458308",
      "status": "available",
      "sides": {
       "away": {
@@ -6540,16 +6720,16 @@
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-04",
      "baseGoals": [
-      2.9354,
-      3.6878
+      2.9066,
+      3.6974
      ],
      "adjustedGoals": [
-      2.954190868210044,
-      3.744952364748363
+      2.9161942923851076,
+      3.7592233739275422
      ],
      "featureDelta": [
-      0.2424491546793514,
-      0.4708948402283098
+      0.15715044273724676,
+      0.4944987131629045
      ],
      "priorOnlyPlayers": {
       "away": [],
@@ -6600,11 +6780,6 @@
          "name": "Alex Iafallo"
         },
         {
-         "id": 8476480,
-         "position": "C",
-         "name": "Vladislav Namestnikov"
-        },
-        {
          "id": 8475799,
          "position": "R",
          "name": "Nino Niederreiter"
@@ -6618,6 +6793,11 @@
          "id": 8484242,
          "position": "C",
          "name": "Brayden Yager"
+        },
+        {
+         "id": 8481043,
+         "position": "L",
+         "name": "Cole Koepke"
         },
         {
          "id": 8477504,
@@ -6635,11 +6815,6 @@
          "name": "Dylan Samberg"
         },
         {
-         "id": 8476331,
-         "position": "D",
-         "name": "Dylan DeMelo"
-        },
-        {
          "id": 8479983,
          "position": "D",
          "name": "Mario Ferraro"
@@ -6648,6 +6823,11 @@
          "id": 8483510,
          "position": "D",
          "name": "Elias Salomonsson"
+        },
+        {
+         "id": 8481567,
+         "position": "D",
+         "name": "Henry Thrun"
         }
        ],
        "absences": [
@@ -6656,7 +6836,28 @@
          "id": 8482765,
          "status": "Injured Reserve",
          "baselineParticipation": 0.5276,
-         "productionAbovePositionMean": -0.1531
+         "productionAbovePositionMean": -0.1532
+        },
+        {
+         "name": "Dylan DeMelo",
+         "id": 8476331,
+         "status": "Injured Reserve",
+         "baselineParticipation": 0.6468,
+         "productionAbovePositionMean": -0.0502
+        },
+        {
+         "name": "Vladislav Namestnikov",
+         "id": 8476480,
+         "status": "Injured Reserve",
+         "baselineParticipation": 0.2106,
+         "productionAbovePositionMean": -0.1072
+        },
+        {
+         "name": "Nick Bjugstad",
+         "id": 8475760,
+         "status": "Injured Reserve",
+         "baselineParticipation": 0.0,
+         "productionAbovePositionMean": -0.1645
         }
        ]
       },
@@ -6758,14 +6959,14 @@
          "name": "Roger McQueen",
          "id": 8485400,
          "status": "Out",
-         "baselineParticipation": 0.6778,
-         "productionAbovePositionMean": -0.1029
+         "baselineParticipation": 0.6507,
+         "productionAbovePositionMean": -0.103
         },
         {
          "name": "A.J. Greer",
          "id": 8478421,
          "status": "Injured Reserve",
-         "baselineParticipation": 0.2929,
+         "baselineParticipation": 0.2812,
          "productionAbovePositionMean": -0.0905
         }
        ]
@@ -6775,23 +6976,23 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.6301,
-        3.3043
+        2.6043,
+        3.3128
        ]
       }
      ]
     },
     "skaterModelStatus": "adjusted",
-    "skaterCheckedAt": "2026-12-05T05:32:07.000131+00:00",
+    "skaterCheckedAt": "2026-12-05T08:11:51.246316+00:00",
     "skaterNote": null,
     "blockReason": null
    },
    "v4": {
     "version": "v4.2-independent-goalie-xga-skater-v1",
-    "la": 2.9542,
-    "lh": 3.745,
-    "ra": 2.647,
-    "rh": 3.3555,
+    "la": 2.9162,
+    "lh": 3.7592,
+    "ra": 2.6129,
+    "rh": 3.3683,
     "sim": {
      "pull3": 0.4
     },
@@ -6799,15 +7000,15 @@
      {
       "label": "legacy team-shot-share goalie proxy",
       "rates": [
-       2.6293173321156282,
-       3.3037687563451144
+       2.6032150890576835,
+       3.3123072728334773
       ]
      }
     ],
     "goalieQualityPolicy": "goalie-specific-xga-v1",
     "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.42288,
-    "calib": 1.01,
+    "betaGq": 0.42052,
+    "calib": 1.011,
     "goalies": {
      "away": {
       "name": "Nico Daws",
@@ -6849,7 +7050,7 @@
      "home": {
       "name": "Lukas Dostal",
       "id": 8480843,
-      "gq": 0.0113,
+      "gq": 0.0168,
       "mode": "named",
       "status": "Expected",
       "candidates": [
@@ -6862,7 +7063,7 @@
        {
         "id": 8480843,
         "name": "Lukas Dostal",
-        "gq": 0.0113,
+        "gq": 0.0168,
         "mode": "named"
        },
        {
@@ -6874,24 +7075,24 @@
       ],
       "table": [
        {
+        "id": 8480843,
+        "name": "L. Dostal",
+        "gq": 0.0168,
+        "share": 0.458,
+        "shots": 2862
+       },
+       {
         "id": 8476316,
         "name": "L. Brossoit",
         "gq": -0.0277,
-        "share": 0.454,
+        "share": 0.385,
         "shots": 605
-       },
-       {
-        "id": 8480843,
-        "name": "L. Dostal",
-        "gq": 0.0113,
-        "share": 0.362,
-        "shots": 2846
        },
        {
         "id": 8478024,
         "name": "V. Husso",
         "gq": 0.0453,
-        "share": 0.184,
+        "share": 0.156,
         "shots": 1507
        }
       ]
@@ -6900,7 +7101,7 @@
     "trainedThrough": "2026-12-04",
     "rest": {
      "away": 1,
-     "home": 5
+     "home": 2
     },
     "b2b": {
      "away": 1,
@@ -6912,47 +7113,47 @@
     },
     "form": {
      "away": {
-      "gf": 0.98,
-      "ga": 1.006,
+      "gf": 0.979,
+      "ga": 1.005,
       "xf": 1.006,
       "xa": 1.01
      },
      "home": {
-      "gf": 1.082,
-      "ga": 1.123,
+      "gf": 1.102,
+      "ga": 1.125,
       "xf": 1.011,
-      "xa": 1.039
+      "xa": 1.031
      }
     },
     "recent": {
      "away": {
-      "gf": 1.018,
+      "gf": 1.017,
       "ga": 0.999,
       "xf": 1.025,
       "xa": 1.0
      },
      "home": {
-      "gf": 1.081,
-      "ga": 1.098,
+      "gf": 1.112,
+      "ga": 1.099,
       "xf": 0.987,
-      "xa": 1.011
+      "xa": 0.998
      }
     },
-    "at": "2026-12-05T05:32:06Z",
+    "at": "2026-12-05T08:11:51Z",
     "skaterAdjustment": {
      "policy": "skater-context-sensitivity-v1",
      "dataThrough": "2026-12-04",
      "baseGoals": [
-      2.9354,
-      3.6878
+      2.9066,
+      3.6974
      ],
      "adjustedGoals": [
-      2.954190868210044,
-      3.744952364748363
+      2.9161942923851076,
+      3.7592233739275422
      ],
      "featureDelta": [
-      0.2424491546793514,
-      0.4708948402283098
+      0.15715044273724676,
+      0.4944987131629045
      ],
      "priorOnlyPlayers": {
       "away": [],
@@ -7003,11 +7204,6 @@
          "name": "Alex Iafallo"
         },
         {
-         "id": 8476480,
-         "position": "C",
-         "name": "Vladislav Namestnikov"
-        },
-        {
          "id": 8475799,
          "position": "R",
          "name": "Nino Niederreiter"
@@ -7021,6 +7217,11 @@
          "id": 8484242,
          "position": "C",
          "name": "Brayden Yager"
+        },
+        {
+         "id": 8481043,
+         "position": "L",
+         "name": "Cole Koepke"
         },
         {
          "id": 8477504,
@@ -7038,11 +7239,6 @@
          "name": "Dylan Samberg"
         },
         {
-         "id": 8476331,
-         "position": "D",
-         "name": "Dylan DeMelo"
-        },
-        {
          "id": 8479983,
          "position": "D",
          "name": "Mario Ferraro"
@@ -7051,6 +7247,11 @@
          "id": 8483510,
          "position": "D",
          "name": "Elias Salomonsson"
+        },
+        {
+         "id": 8481567,
+         "position": "D",
+         "name": "Henry Thrun"
         }
        ],
        "absences": [
@@ -7059,7 +7260,28 @@
          "id": 8482765,
          "status": "Injured Reserve",
          "baselineParticipation": 0.5276,
-         "productionAbovePositionMean": -0.1531
+         "productionAbovePositionMean": -0.1532
+        },
+        {
+         "name": "Dylan DeMelo",
+         "id": 8476331,
+         "status": "Injured Reserve",
+         "baselineParticipation": 0.6468,
+         "productionAbovePositionMean": -0.0502
+        },
+        {
+         "name": "Vladislav Namestnikov",
+         "id": 8476480,
+         "status": "Injured Reserve",
+         "baselineParticipation": 0.2106,
+         "productionAbovePositionMean": -0.1072
+        },
+        {
+         "name": "Nick Bjugstad",
+         "id": 8475760,
+         "status": "Injured Reserve",
+         "baselineParticipation": 0.0,
+         "productionAbovePositionMean": -0.1645
         }
        ]
       },
@@ -7161,14 +7383,14 @@
          "name": "Roger McQueen",
          "id": 8485400,
          "status": "Out",
-         "baselineParticipation": 0.6778,
-         "productionAbovePositionMean": -0.1029
+         "baselineParticipation": 0.6507,
+         "productionAbovePositionMean": -0.103
         },
         {
          "name": "A.J. Greer",
          "id": 8478421,
          "status": "Injured Reserve",
-         "baselineParticipation": 0.2929,
+         "baselineParticipation": 0.2812,
          "productionAbovePositionMean": -0.0905
         }
        ]
@@ -7178,8 +7400,8 @@
       {
        "label": "unadjusted team baseline",
        "rates": [
-        2.6301,
-        3.3043
+        2.6043,
+        3.3128
        ]
       }
      ]
