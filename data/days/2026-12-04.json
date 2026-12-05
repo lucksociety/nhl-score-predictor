@@ -1,7 +1,7 @@
 {
  "date": "2026-12-04",
- "generatedAt": "2026-12-05T03:28:47Z",
- "source": "api-web.nhle.com schedule + ESPN scoreboard (odds: DraftKings)",
+ "generatedAt": "2026-12-05T05:31:57Z",
+ "source": "api-web.nhle.com schedule + ESPN scoreboard (odds: Draft Kings)",
  "games": [
   {
    "id": 2026020460,
@@ -969,7 +969,7 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-12-05T03:28:48.015465+00:00",
+    "checkedAt": "2026-12-05T05:31:58.561512+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -1284,8 +1284,12 @@
    "awayName": "Chicago Blackhawks",
    "homeName": "St. Louis Blues",
    "venue": "Enterprise Center",
-   "state": "CRIT",
-   "final": null,
+   "state": "OFF",
+   "final": [
+    0,
+    3,
+    "REG"
+   ],
    "espnId": "401892856",
    "odds": {
     "provider": "Draft Kings",
@@ -2242,7 +2246,7 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-12-05T03:28:48.015465+00:00",
+    "checkedAt": "2026-12-05T05:31:58.561512+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -2250,8 +2254,8 @@
        {
         "name": "Kevin Korchinski",
         "position": "D",
-        "status": "Day-To-Day",
-        "updatedAt": "2026-12-05T03:01Z"
+        "status": "Out",
+        "updatedAt": "2026-12-05T04:05Z"
        },
        {
         "name": "Patrick Kane",
@@ -2545,7 +2549,7 @@
     },
     "problems": [],
     "skaterNote": null,
-    "blockReason": "STL recent skater absences not individually modeled: Pavel Buchnevich"
+    "blockReason": "CHI recent skater absences not individually modeled: Kevin Korchinski; STL recent skater absences not individually modeled: Pavel Buchnevich"
    }
   },
   {
@@ -2556,8 +2560,12 @@
    "awayName": "Buffalo Sabres",
    "homeName": "Vancouver Canucks",
    "venue": "Rogers Arena",
-   "state": "LIVE",
-   "final": null,
+   "state": "OFF",
+   "final": [
+    6,
+    4,
+    "REG"
+   ],
    "espnId": "401892857",
    "odds": {
     "provider": "Draft Kings",
@@ -3571,7 +3579,7 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-12-05T03:28:48.015465+00:00",
+    "checkedAt": "2026-12-05T05:31:58.561512+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -3918,7 +3926,7 @@
    "awayName": "Seattle Kraken",
    "homeName": "Anaheim Ducks",
    "venue": "Honda Center",
-   "state": "LIVE",
+   "state": "CRIT",
    "final": null,
    "espnId": "401892858",
    "odds": {
@@ -4496,7 +4504,7 @@
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-12-05T03:28:48.015465+00:00",
+    "checkedAt": "2026-12-05T05:31:58.561512+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -4580,11 +4588,6 @@
         "id": 8483497,
         "position": "R",
         "name": "Jani Nyman"
-       },
-       {
-        "id": 8485383,
-        "position": "C",
-        "name": "Jake O'Brien"
        },
        {
         "id": 8482713,
