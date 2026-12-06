@@ -1,7 +1,7 @@
 {
  "date": "2026-12-05",
- "generatedAt": "2026-12-06T07:56:39Z",
- "source": "api-web.nhle.com schedule + ESPN scoreboard (odds: DraftKings)",
+ "generatedAt": "2026-12-06T21:41:53Z",
+ "source": "api-web.nhle.com schedule + ESPN scoreboard (odds: Draft Kings)",
  "games": [
   {
    "id": 2026020464,
@@ -709,16 +709,22 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-12-06T07:56:39.856515+00:00",
+    "checkedAt": "2026-12-06T21:41:53.623143+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
       "injuries": [
        {
+        "name": "Michael Rasmussen",
+        "position": "C",
+        "status": "Day-To-Day",
+        "updatedAt": "2026-12-06T13:46Z"
+       },
+       {
         "name": "William Wallinder",
         "position": "D",
-        "status": "Out",
-        "updatedAt": "2026-12-05T18:01Z"
+        "status": "Day-To-Day",
+        "updatedAt": "2026-12-06T13:46Z"
        },
        {
         "name": "Simon Edvinsson",
@@ -731,12 +737,6 @@
         "position": "C",
         "status": "Injured Reserve",
         "updatedAt": "2026-12-05T03:26Z"
-       },
-       {
-        "name": "Michael Rasmussen",
-        "position": "C",
-        "status": "Out",
-        "updatedAt": "2026-12-04T17:29Z"
        },
        {
         "name": "Sam Montembeault",
@@ -998,7 +998,7 @@
     },
     "problems": [],
     "skaterNote": null,
-    "blockReason": "DET recent skater absences not individually modeled: William Wallinder, Simon Edvinsson, Mason Appleton"
+    "blockReason": "DET recent skater absences not individually modeled: Simon Edvinsson, Mason Appleton"
    }
   },
   {
@@ -1994,7 +1994,7 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-12-06T07:56:39.856515+00:00",
+    "checkedAt": "2026-12-06T21:41:53.623143+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -2004,12 +2004,6 @@
         "position": "RW",
         "status": "Out",
         "updatedAt": "2026-11-28T21:05Z"
-       },
-       {
-        "name": "Jonah Gadjovich",
-        "position": "LW",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-11-19T16:20Z"
        }
       ],
       "roster": [
@@ -2138,28 +2132,22 @@
      "home": {
       "injuries": [
        {
-        "name": "Zack Bolduc",
-        "position": "RW",
-        "status": "Out",
-        "updatedAt": "2026-12-05T17:46Z"
-       },
-       {
         "name": "Kaiden Guhle",
         "position": "D",
         "status": "Out",
-        "updatedAt": "2026-12-04T17:38Z"
+        "updatedAt": "2026-12-06T16:21Z"
+       },
+       {
+        "name": "Zack Bolduc",
+        "position": "RW",
+        "status": "Day-To-Day",
+        "updatedAt": "2026-12-06T13:46Z"
        },
        {
         "name": "Mike Matheson",
         "position": "D",
         "status": "Injured Reserve",
         "updatedAt": "2026-11-24T14:59Z"
-       },
-       {
-        "name": "Chris Kreider",
-        "position": "LW",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-11-15T18:04Z"
        }
       ],
       "roster": [
@@ -2293,7 +2281,7 @@
     },
     "problems": [],
     "skaterNote": null,
-    "blockReason": "MTL recent skater absences not individually modeled: Zack Bolduc"
+    "blockReason": "MTL recent skater absences not individually modeled: Kaiden Guhle"
    }
   },
   {
@@ -3265,7 +3253,7 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-12-06T07:56:39.856515+00:00",
+    "checkedAt": "2026-12-06T21:41:53.623143+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -3394,7 +3382,14 @@
       ]
      },
      "home": {
-      "injuries": [],
+      "injuries": [
+       {
+        "name": "Nino Niederreiter",
+        "position": "RW",
+        "status": "Out",
+        "updatedAt": "2026-12-06T21:18Z"
+       }
+      ],
       "roster": [
        {
         "id": 8482145,
@@ -3516,7 +3511,7 @@
     },
     "problems": [],
     "skaterNote": null,
-    "blockReason": null
+    "blockReason": "NSH recent skater absences not individually modeled: Nino Niederreiter"
    }
   },
   {
@@ -4531,7 +4526,7 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-12-06T07:56:39.856515+00:00",
+    "checkedAt": "2026-12-06T21:41:53.623143+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -4559,12 +4554,6 @@
         "position": "D",
         "status": "Injured Reserve",
         "updatedAt": "2026-12-04T17:06Z"
-       },
-       {
-        "name": "Anthony Mantha",
-        "position": "RW",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-11-17T18:07Z"
        }
       ],
       "roster": [
@@ -4693,6 +4682,12 @@
      "home": {
       "injuries": [
        {
+        "name": "Hendrix Lapierre",
+        "position": "C",
+        "status": "Out",
+        "updatedAt": "2026-12-06T18:14Z"
+       },
+       {
         "name": "Elmer Soderblom",
         "position": "LW",
         "status": "Injured Reserve",
@@ -4703,18 +4698,6 @@
         "position": "RW",
         "status": "Injured Reserve",
         "updatedAt": "2026-11-26T03:11Z"
-       },
-       {
-        "name": "Nick Robertson",
-        "position": "LW",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-11-20T16:08Z"
-       },
-       {
-        "name": "Ryan Graves",
-        "position": "D",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-09-27T15:21Z"
        }
       ],
       "roster": [
@@ -4853,7 +4836,7 @@
     },
     "problems": [],
     "skaterNote": null,
-    "blockReason": "NJD recent skater absences not individually modeled: Amadeus Lombardi"
+    "blockReason": "NJD recent skater absences not individually modeled: Amadeus Lombardi; PIT recent skater absences not individually modeled: Hendrix Lapierre"
    }
   },
   {
@@ -5861,7 +5844,7 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-12-06T07:56:39.856515+00:00",
+    "checkedAt": "2026-12-06T21:41:53.623143+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -6023,8 +6006,8 @@
        {
         "name": "Brennan Othmann",
         "position": "LW",
-        "status": "Out",
-        "updatedAt": "2026-12-05T20:12Z"
+        "status": "Day-To-Day",
+        "updatedAt": "2026-12-06T13:46Z"
        },
        {
         "name": "Jonathan Huberdeau",
@@ -6170,7 +6153,7 @@
     },
     "problems": [],
     "skaterNote": null,
-    "blockReason": "CGY recent skater absences not individually modeled: Brennan Othmann"
+    "blockReason": null
    }
   },
   {
@@ -7242,7 +7225,7 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-12-06T07:56:39.856515+00:00",
+    "checkedAt": "2026-12-06T21:41:53.623143+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -7250,8 +7233,8 @@
        {
         "name": "Fedor Svechkov",
         "position": "C",
-        "status": "Out",
-        "updatedAt": "2026-12-05T23:39Z"
+        "status": "Day-To-Day",
+        "updatedAt": "2026-12-06T13:46Z"
        },
        {
         "name": "Mackenzie Blackwood",
@@ -7270,12 +7253,6 @@
         "position": "C",
         "status": "Injured Reserve",
         "updatedAt": "2026-11-28T18:52Z"
-       },
-       {
-        "name": "Josh Manson",
-        "position": "D",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-11-09T22:18Z"
        }
       ],
       "roster": [
@@ -7416,8 +7393,8 @@
        {
         "name": "Adam Fox",
         "position": "D",
-        "status": "Out",
-        "updatedAt": "2026-12-05T23:32Z"
+        "status": "Day-To-Day",
+        "updatedAt": "2026-12-06T13:46Z"
        },
        {
         "name": "Pavel Dorofeyev",
@@ -7432,28 +7409,10 @@
         "updatedAt": "2026-11-26T19:38Z"
        },
        {
-        "name": "Oliver Bjorkstrand",
-        "position": "RW",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-11-21T16:33Z"
-       },
-       {
         "name": "Alberts Smits",
         "position": "D",
         "status": "Injured Reserve",
         "updatedAt": "2026-11-21T16:18Z"
-       },
-       {
-        "name": "Joe Veleno",
-        "position": "C",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-11-20T16:23Z"
-       },
-       {
-        "name": "Igor Shesterkin",
-        "position": "G",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-10-11T21:06Z"
        },
        {
         "name": "Aidan Thompson",
@@ -7619,7 +7578,7 @@
     },
     "problems": [],
     "skaterNote": null,
-    "blockReason": "COL recent skater absences not individually modeled: Fedor Svechkov; NYR recent skater absences not individually modeled: Adam Fox, Pavel Dorofeyev"
+    "blockReason": "NYR recent skater absences not individually modeled: Pavel Dorofeyev"
    }
   },
   {
@@ -8635,11 +8594,29 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-12-06T07:56:39.856515+00:00",
+    "checkedAt": "2026-12-06T21:41:53.623143+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
       "injuries": [
+       {
+        "name": "Nikita Kucherov",
+        "position": "RW",
+        "status": "Day-To-Day",
+        "updatedAt": "2026-12-06T13:46Z"
+       },
+       {
+        "name": "Anthony Cirelli",
+        "position": "C",
+        "status": "Day-To-Day",
+        "updatedAt": "2026-12-06T13:46Z"
+       },
+       {
+        "name": "Sam O'Reilly",
+        "position": "RW",
+        "status": "Day-To-Day",
+        "updatedAt": "2026-12-06T13:46Z"
+       },
        {
         "name": "Emil Lilleberg",
         "position": "D",
@@ -8647,28 +8624,10 @@
         "updatedAt": "2026-12-06T03:11Z"
        },
        {
-        "name": "Sam O'Reilly",
-        "position": "RW",
-        "status": "Out",
-        "updatedAt": "2026-12-05T17:08Z"
-       },
-       {
-        "name": "Nikita Kucherov",
-        "position": "RW",
-        "status": "Out",
-        "updatedAt": "2026-12-05T17:00Z"
-       },
-       {
         "name": "Victor Hedman",
         "position": "D",
         "status": "Injured Reserve",
         "updatedAt": "2026-12-05T16:56Z"
-       },
-       {
-        "name": "Anthony Cirelli",
-        "position": "C",
-        "status": "Out",
-        "updatedAt": "2026-12-05T16:55Z"
        },
        {
         "name": "Brandon Hagel",
@@ -8700,11 +8659,6 @@
         "id": 8478519,
         "position": "C",
         "name": "Anthony Cirelli"
-       },
-       {
-        "id": 8482663,
-        "position": "L",
-        "name": "Dylan Duke"
        },
        {
         "id": 8483447,
@@ -8974,7 +8928,7 @@
     },
     "problems": [],
     "skaterNote": null,
-    "blockReason": "TBL recent skater absences not individually modeled: Emil Lilleberg, Sam O'Reilly, Nikita Kucherov; OTT recent skater absences not individually modeled: Warren Foegele"
+    "blockReason": "TBL recent skater absences not individually modeled: Emil Lilleberg, Victor Hedman, Brandon Hagel; OTT recent skater absences not individually modeled: Warren Foegele"
    }
   },
   {
@@ -9985,7 +9939,7 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-12-06T07:56:39.856515+00:00",
+    "checkedAt": "2026-12-06T21:41:53.623143+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -9993,8 +9947,8 @@
        {
         "name": "Gavin McKenna",
         "position": "LW",
-        "status": "Out",
-        "updatedAt": "2026-12-05T23:44Z"
+        "status": "Day-To-Day",
+        "updatedAt": "2026-12-06T13:46Z"
        },
        {
         "name": "Chris Tanev",
@@ -10009,22 +9963,10 @@
         "updatedAt": "2026-11-21T15:10Z"
        },
        {
-        "name": "Miles Wood",
-        "position": "LW",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-10-29T00:11Z"
-       },
-       {
         "name": "Marshall Rifai",
         "position": "D",
         "status": "Injured Reserve",
         "updatedAt": "2026-10-23T02:22Z"
-       },
-       {
-        "name": "Max Domi",
-        "position": "C",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-09-30T18:51Z"
        },
        {
         "name": "Cade Webber",
@@ -10181,16 +10123,16 @@
      "home": {
       "injuries": [
        {
-        "name": "Andrei Svechnikov",
-        "position": "LW",
-        "status": "Out",
-        "updatedAt": "2026-12-05T15:49Z"
-       },
-       {
         "name": "Nikolaj Ehlers",
         "position": "LW",
-        "status": "Out",
-        "updatedAt": "2026-12-05T15:46Z"
+        "status": "Day-To-Day",
+        "updatedAt": "2026-12-06T13:46Z"
+       },
+       {
+        "name": "Andrei Svechnikov",
+        "position": "LW",
+        "status": "Day-To-Day",
+        "updatedAt": "2026-12-06T13:46Z"
        }
       ],
       "roster": [
@@ -10314,7 +10256,7 @@
     },
     "problems": [],
     "skaterNote": null,
-    "blockReason": "TOR recent skater absences not individually modeled: Gavin McKenna; CAR recent skater absences not individually modeled: Andrei Svechnikov, Nikolaj Ehlers"
+    "blockReason": null
    }
   },
   {
@@ -11301,30 +11243,11 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-12-06T07:56:39.856515+00:00",
+    "checkedAt": "2026-12-06T21:41:53.623143+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
-      "injuries": [
-       {
-        "name": "Dylan DeMelo",
-        "position": "D",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-11-19T16:39Z"
-       },
-       {
-        "name": "Vladislav Namestnikov",
-        "position": "C",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-10-23T18:11Z"
-       },
-       {
-        "name": "Nick Bjugstad",
-        "position": "C",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-10-23T16:48Z"
-       }
-      ],
+      "injuries": [],
       "roster": [
        {
         "id": 8480289,
@@ -11412,11 +11335,6 @@
         "name": "Haydn Fleury"
        },
        {
-        "id": 8480950,
-        "position": "D",
-        "name": "Ilya Lyubushkin"
-       },
-       {
         "id": 8477504,
         "position": "D",
         "name": "Josh Morrissey"
@@ -11456,16 +11374,16 @@
      "home": {
       "injuries": [
        {
-        "name": "Nic Dowd",
-        "position": "C",
-        "status": "Out",
-        "updatedAt": "2026-12-05T23:32Z"
-       },
-       {
         "name": "Mark Stone",
         "position": "RW",
-        "status": "Out",
-        "updatedAt": "2026-12-04T21:08Z"
+        "status": "Day-To-Day",
+        "updatedAt": "2026-12-06T13:46Z"
+       },
+       {
+        "name": "Nic Dowd",
+        "position": "C",
+        "status": "Day-To-Day",
+        "updatedAt": "2026-12-06T13:46Z"
        }
       ],
       "roster": [
@@ -11503,11 +11421,6 @@
         "id": 8476881,
         "position": "C",
         "name": "Tomas Hertl"
-       },
-       {
-        "id": 8482125,
-        "position": "R",
-        "name": "Alexander Holtz"
        },
        {
         "id": 8479353,
@@ -11589,7 +11502,7 @@
     },
     "problems": [],
     "skaterNote": null,
-    "blockReason": "VGK recent skater absences not individually modeled: Nic Dowd"
+    "blockReason": null
    }
   },
   {
@@ -12557,28 +12470,22 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-12-06T07:56:39.856515+00:00",
+    "checkedAt": "2026-12-06T21:41:53.623143+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
       "injuries": [
        {
+        "name": "Noel Acciari",
+        "position": "C",
+        "status": "Day-To-Day",
+        "updatedAt": "2026-12-06T13:46Z"
+       },
+       {
         "name": "Dan Vladar",
         "position": "G",
         "status": "Injured Reserve",
         "updatedAt": "2026-12-05T22:20Z"
-       },
-       {
-        "name": "Noel Acciari",
-        "position": "C",
-        "status": "Out",
-        "updatedAt": "2026-12-05T17:23Z"
-       },
-       {
-        "name": "Nikita Grebenkin",
-        "position": "RW",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-10-10T16:58Z"
        }
       ],
       "roster": [
@@ -12714,8 +12621,8 @@
        {
         "name": "Yakov Trenin",
         "position": "C",
-        "status": "Out",
-        "updatedAt": "2026-12-06T00:32Z"
+        "status": "Day-To-Day",
+        "updatedAt": "2026-12-06T13:46Z"
        },
        {
         "name": "Olli Maatta",
@@ -12856,7 +12763,7 @@
     },
     "problems": [],
     "skaterNote": null,
-    "blockReason": "PHI recent skater absences not individually modeled: Noel Acciari; MIN recent skater absences not individually modeled: Yakov Trenin, Olli Maatta"
+    "blockReason": "MIN recent skater absences not individually modeled: Olli Maatta"
    }
   },
   {
@@ -13449,7 +13356,7 @@
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-12-06T07:56:39.856515+00:00",
+    "checkedAt": "2026-12-06T21:41:53.623143+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -13471,12 +13378,6 @@
         "position": "D",
         "status": "Injured Reserve",
         "updatedAt": "2026-11-14T15:10Z"
-       },
-       {
-        "name": "Matt Duchene",
-        "position": "C",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-10-12T16:46Z"
        }
       ],
       "roster": [
@@ -13617,8 +13518,8 @@
        {
         "name": "Jake DeBrusk",
         "position": "LW",
-        "status": "Out",
-        "updatedAt": "2026-12-06T02:36Z"
+        "status": "Day-To-Day",
+        "updatedAt": "2026-12-06T13:46Z"
        },
        {
         "name": "Zeev Buium",
@@ -13639,12 +13540,6 @@
         "updatedAt": "2026-12-03T18:29Z"
        },
        {
-        "name": "Brendan Gallagher",
-        "position": "RW",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-11-21T17:13Z"
-       },
-       {
         "name": "Guillaume Brisebois",
         "position": "D",
         "status": "Injured Reserve",
@@ -13655,12 +13550,6 @@
         "position": "LW",
         "status": "Injured Reserve",
         "updatedAt": "2026-09-29T17:03Z"
-       },
-       {
-        "name": "Thatcher Demko",
-        "position": "G",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-09-28T17:58Z"
        }
       ],
       "roster": [
@@ -14402,7 +14291,7 @@
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-12-06T07:56:39.856515+00:00",
+    "checkedAt": "2026-12-06T21:41:53.623143+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -14410,8 +14299,8 @@
        {
         "name": "Kailer Yamamoto",
         "position": "RW",
-        "status": "Out",
-        "updatedAt": "2026-12-05T20:31Z"
+        "status": "Day-To-Day",
+        "updatedAt": "2026-12-06T13:46Z"
        },
        {
         "name": "Nate Schmidt",
@@ -14595,12 +14484,6 @@
         "position": "D",
         "status": "Injured Reserve",
         "updatedAt": "2026-11-23T22:00Z"
-       },
-       {
-        "name": "Jakub Dvorak",
-        "position": "D",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-09-24T19:49Z"
        }
       ],
       "roster": [
