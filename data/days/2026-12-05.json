@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generatedAt": "2026-12-06T02:38:45Z",
+ "generatedAt": "2026-12-06T03:05:51Z",
  "source": "api-web.nhle.com schedule + ESPN scoreboard (odds: DraftKings)",
  "games": [
   {
@@ -709,7 +709,7 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-12-06T02:38:46.198600+00:00",
+    "checkedAt": "2026-12-06T03:05:51.689530+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -1994,7 +1994,7 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-12-06T02:38:46.198600+00:00",
+    "checkedAt": "2026-12-06T03:05:51.689530+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -3265,7 +3265,7 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-12-06T02:38:46.198600+00:00",
+    "checkedAt": "2026-12-06T03:05:51.689530+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -4531,7 +4531,7 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-12-06T02:38:46.198600+00:00",
+    "checkedAt": "2026-12-06T03:05:51.689530+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -5861,7 +5861,7 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-12-06T02:38:46.198600+00:00",
+    "checkedAt": "2026-12-06T03:05:51.689530+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -6181,8 +6181,12 @@
    "awayName": "Colorado Avalanche",
    "homeName": "New York Rangers",
    "venue": "Madison Square Garden",
-   "state": "CRIT",
-   "final": null,
+   "state": "FINAL",
+   "final": [
+    4,
+    3,
+    "OT"
+   ],
    "espnId": "401892865",
    "odds": {
     "provider": "DraftKings",
@@ -7238,7 +7242,7 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-12-06T02:38:46.198600+00:00",
+    "checkedAt": "2026-12-06T03:05:51.689530+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -7631,8 +7635,12 @@
    "awayName": "Tampa Bay Lightning",
    "homeName": "Ottawa Senators",
    "venue": "Canadian Tire Centre",
-   "state": "CRIT",
-   "final": null,
+   "state": "FINAL",
+   "final": [
+    0,
+    4,
+    "REG"
+   ],
    "espnId": "401892864",
    "odds": {
     "provider": "DraftKings",
@@ -8632,7 +8640,7 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-12-06T02:38:46.198600+00:00",
+    "checkedAt": "2026-12-06T03:05:51.689530+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -8982,8 +8990,12 @@
    "awayName": "Toronto Maple Leafs",
    "homeName": "Carolina Hurricanes",
    "venue": "Lenovo Center",
-   "state": "LIVE",
-   "final": null,
+   "state": "FINAL",
+   "final": [
+    3,
+    4,
+    "OT"
+   ],
    "espnId": "401892866",
    "odds": {
     "provider": "DraftKings",
@@ -9978,7 +9990,7 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-12-06T02:38:46.198600+00:00",
+    "checkedAt": "2026-12-06T03:05:51.689530+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -10318,8 +10330,12 @@
    "awayName": "Winnipeg Jets",
    "homeName": "Vegas Golden Knights",
    "venue": "T-Mobile Arena",
-   "state": "CRIT",
-   "final": null,
+   "state": "FINAL",
+   "final": [
+    2,
+    3,
+    "REG"
+   ],
    "espnId": "401892867",
    "odds": {
     "provider": "DraftKings",
@@ -11290,7 +11306,7 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-12-06T02:38:46.198600+00:00",
+    "checkedAt": "2026-12-06T03:05:51.689530+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -12542,7 +12558,7 @@
     "frozen": true
    },
    "availability": {
-    "checkedAt": "2026-12-06T02:38:46.198600+00:00",
+    "checkedAt": "2026-12-06T03:05:51.689530+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -12869,17 +12885,11 @@
    "goalies": {
     "away": {
      "name": "Jake Oettinger",
-     "status": "Confirmed",
-     "source": "RotoWire",
-     "sourceUrl": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796524726",
-     "checkedAt": "2026-12-06T02:38:46.912088+00:00"
+     "status": "Confirmed"
     },
     "home": {
      "name": "Kevin Lankinen",
-     "status": "Confirmed",
-     "source": "RotoWire",
-     "sourceUrl": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796524726",
-     "checkedAt": "2026-12-06T02:38:46.912088+00:00"
+     "status": "Confirmed"
     }
    },
    "market": {
@@ -12901,9 +12911,9 @@
       "tokenId": "98837557410890727238741270488272618502573593566374174069039398285157237222704",
       "status": "open",
       "periodType": null,
-      "ask": 0.77,
-      "bid": 0.76,
-      "volume": 31755.641116,
+      "ask": 0.78,
+      "bid": 0.77,
+      "volume": 60907.316882,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -12916,9 +12926,9 @@
       "tokenId": "68569786651168321796088236717103210483980745606133526700073193904664033840896",
       "status": "open",
       "periodType": null,
-      "ask": 0.24,
-      "bid": 0.23,
-      "volume": 31755.641116,
+      "ask": 0.23,
+      "bid": 0.22,
+      "volume": 60907.316882,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -12937,7 +12947,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.81,
-      "bid": 0.79,
+      "bid": 0.78,
       "volume": 447.66666299999997,
       "fee": {
        "rate": 0.05,
@@ -12954,7 +12964,7 @@
       "tokenId": "49140138485014526841186007196346687177911555474088538618053674325164512235750",
       "status": "open",
       "periodType": null,
-      "ask": 0.21,
+      "ask": 0.22,
       "bid": 0.19,
       "volume": 447.66666299999997,
       "fee": {
@@ -12972,9 +12982,9 @@
       "tokenId": "84362550204645115011861481882547829586457738619349179856599368119926073704479",
       "status": "open",
       "periodType": null,
-      "ask": 0.59,
-      "bid": 0.58,
-      "volume": 23.305083000000003,
+      "ask": 0.58,
+      "bid": 0.57,
+      "volume": 1736.6384170000001,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -12990,9 +13000,9 @@
       "tokenId": "39403031722115221317918859155814619545811321852663955178103243180953160189238",
       "status": "open",
       "periodType": null,
-      "ask": 0.42,
-      "bid": 0.41,
-      "volume": 23.305083000000003,
+      "ask": 0.43,
+      "bid": 0.42,
+      "volume": 1736.6384170000001,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -13008,8 +13018,8 @@
       "tokenId": "36850487608927225980713657731381379455146771476146637917860432666594369048701",
       "status": "open",
       "periodType": null,
-      "ask": 0.47,
-      "bid": 0.46,
+      "ask": 0.46,
+      "bid": 0.45,
       "volume": 63.363896000000004,
       "fee": {
        "rate": 0.05,
@@ -13026,8 +13036,8 @@
       "tokenId": "13942269892033859403345403262695400924362073765019010776061067571713113480954",
       "status": "open",
       "periodType": null,
-      "ask": 0.54,
-      "bid": 0.53,
+      "ask": 0.55,
+      "bid": 0.54,
       "volume": 63.363896000000004,
       "fee": {
        "rate": 0.05,
@@ -13044,8 +13054,8 @@
       "tokenId": "23525733522225253324950189314557592486107099061210980566775200797210001587384",
       "status": "open",
       "periodType": null,
-      "ask": 0.27,
-      "bid": 0.26,
+      "ask": 0.28,
+      "bid": 0.25,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -13062,8 +13072,8 @@
       "tokenId": "114895984824472101301588953748735351772776588992479150143810088168688175869228",
       "status": "open",
       "periodType": null,
-      "ask": 0.74,
-      "bid": 0.73,
+      "ask": 0.75,
+      "bid": 0.72,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -13080,9 +13090,9 @@
       "tokenId": "92603599411368141374821585272609512546166631355595966486723055457000275556227",
       "status": "open",
       "periodType": null,
-      "ask": 0.57,
-      "bid": 0.56,
-      "volume": 46544.493507000014,
+      "ask": 0.56,
+      "bid": 0.55,
+      "volume": 48103.493507000014,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -13098,9 +13108,9 @@
       "tokenId": "70283782637514533765674190548791861731353188143221320545019672870038403405395",
       "status": "open",
       "periodType": null,
-      "ask": 0.44,
-      "bid": 0.43,
-      "volume": 46544.493507000014,
+      "ask": 0.45,
+      "bid": 0.44,
+      "volume": 48103.493507000014,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -13116,8 +13126,8 @@
       "tokenId": "48755680058365031581123415240818085613425412444670414293736911439941707028328",
       "status": "open",
       "periodType": null,
-      "ask": 0.042,
-      "bid": 0.004,
+      "ask": 0.286,
+      "bid": null,
       "volume": 28.092766000000005,
       "fee": {
        "rate": 0.05,
@@ -13134,8 +13144,8 @@
       "tokenId": "54110476013032667842508009837478434605910409101292456999450910241536215041232",
       "status": "open",
       "periodType": null,
-      "ask": 0.996,
-      "bid": 0.958,
+      "ask": null,
+      "bid": 0.714,
       "volume": 28.092766000000005,
       "fee": {
        "rate": 0.05,
@@ -13188,7 +13198,7 @@
       "tokenId": "22723123885451625000010376347557951944294888819077723078107582916005608438341",
       "status": "open",
       "periodType": null,
-      "ask": 0.11,
+      "ask": 0.12,
       "bid": 0.09,
       "volume": 5.52,
       "fee": {
@@ -13207,7 +13217,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.91,
-      "bid": 0.89,
+      "bid": 0.88,
       "volume": 5.52,
       "fee": {
        "rate": 0.05,
@@ -13260,8 +13270,8 @@
       "tokenId": "54661455887180978082768280776374422144739964173868325721363123320451705361338",
       "status": "open",
       "periodType": null,
-      "ask": 0.26,
-      "bid": 0.21,
+      "ask": 0.24,
+      "bid": 0.19,
       "volume": 4.0,
       "fee": {
        "rate": 0.05,
@@ -13278,8 +13288,8 @@
       "tokenId": "42967871553585962919683573844094003606242639812312483815921298558444298433197",
       "status": "open",
       "periodType": null,
-      "ask": 0.79,
-      "bid": 0.74,
+      "ask": 0.81,
+      "bid": 0.76,
       "volume": 4.0,
       "fee": {
        "rate": 0.05,
@@ -13296,8 +13306,8 @@
       "tokenId": "87746769865677435997813172432136000106658109389528924936766079680029434691483",
       "status": "open",
       "periodType": null,
-      "ask": 0.98,
-      "bid": 0.967,
+      "ask": 0.984,
+      "bid": 0.963,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -13314,8 +13324,8 @@
       "tokenId": "43452422445736962512742068464626541983924644278619577807968208206896288821078",
       "status": "open",
       "periodType": null,
-      "ask": 0.033,
-      "bid": 0.02,
+      "ask": 0.037,
+      "bid": 0.016,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -13332,7 +13342,7 @@
       "tokenId": "12898648753197199943328219442263659149892864159757789344615220549438760259573",
       "status": "open",
       "periodType": null,
-      "ask": 0.89,
+      "ask": 0.9,
       "bid": 0.87,
       "volume": 6.741562,
       "fee": {
@@ -13351,7 +13361,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.13,
-      "bid": 0.11,
+      "bid": 0.1,
       "volume": 6.741562,
       "fee": {
        "rate": 0.05,
@@ -13369,7 +13379,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.19,
-      "bid": 0.18,
+      "bid": 0.17,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -13386,7 +13396,7 @@
       "tokenId": "64423873377256750580843224850026819039071111776432676653010571680513194794935",
       "status": "open",
       "periodType": null,
-      "ask": 0.82,
+      "ask": 0.83,
       "bid": 0.81,
       "volume": null,
       "fee": {
@@ -13432,11 +13442,11 @@
      }
     ],
     "extraIncludesOTSO": true,
-    "fetchedAt": "2026-12-06T02:38:45Z",
+    "fetchedAt": "2026-12-06T03:05:50Z",
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-12-06T02:38:46.198600+00:00",
+    "checkedAt": "2026-12-06T03:05:51.689530+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -13601,6 +13611,12 @@
      },
      "home": {
       "injuries": [
+       {
+        "name": "Jake DeBrusk",
+        "position": "LW",
+        "status": "Out",
+        "updatedAt": "2026-12-06T02:36Z"
+       },
        {
         "name": "Zeev Buium",
         "position": "D",
@@ -13789,740 +13805,8 @@
      }
     },
     "problems": [],
-    "goalieNews": {
-     "checkedAt": "2026-12-06T02:38:46.912088+00:00",
-     "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796524726",
-     "status": "available",
-     "sides": {
-      "away": {
-       "name": "Jake Oettinger",
-       "status": "Confirmed",
-       "resolution": "confirmed",
-       "playerId": 8479979
-      },
-      "home": {
-       "name": "Kevin Lankinen",
-       "status": "Confirmed",
-       "resolution": "confirmed",
-       "playerId": 8480947
-      }
-     }
-    },
-    "skaterAdjustment": {
-     "policy": "skater-context-sensitivity-v1",
-     "dataThrough": "2026-12-04",
-     "baseGoals": [
-      4.0062,
-      2.328
-     ],
-     "adjustedGoals": [
-      4.028534565695308,
-      2.3037188349053954
-     ],
-     "featureDelta": [
-      0.12294433521990206,
-      -0.2844084328844174
-     ],
-     "priorOnlyPlayers": {
-      "away": [],
-      "home": []
-     },
-     "lineupStatus": "EXPECTED \u2014 ranked by prior ice time; not confirmed game-day actives",
-     "sides": {
-      "away": {
-       "players": [
-        {
-         "id": 8478420,
-         "position": "R",
-         "name": "Mikko Rantanen"
-        },
-        {
-         "id": 8482740,
-         "position": "C",
-         "name": "Wyatt Johnston"
-        },
-        {
-         "id": 8480027,
-         "position": "L",
-         "name": "Jason Robertson"
-        },
-        {
-         "id": 8478449,
-         "position": "C",
-         "name": "Roope Hintz"
-        },
-        {
-         "id": 8475794,
-         "position": "C",
-         "name": "Tyler Seguin"
-        },
-        {
-         "id": 8479351,
-         "position": "C",
-         "name": "Sam Steel"
-        },
-        {
-         "id": 8473994,
-         "position": "L",
-         "name": "Jamie Benn"
-        },
-        {
-         "id": 8484829,
-         "position": "C",
-         "name": "Justin Hryckowian"
-        },
-        {
-         "id": 8484938,
-         "position": "R",
-         "name": "Arttu Hyry"
-        },
-        {
-         "id": 8474102,
-         "position": "L",
-         "name": "David Perron"
-        },
-        {
-         "id": 8480840,
-         "position": "C",
-         "name": "Oskar B\u00e4ck"
-        },
-        {
-         "id": 8476278,
-         "position": "C",
-         "name": "Colin Blackwell"
-        },
-        {
-         "id": 8480036,
-         "position": "D",
-         "name": "Miro Heiskanen"
-        },
-        {
-         "id": 8481581,
-         "position": "D",
-         "name": "Thomas Harley"
-        },
-        {
-         "id": 8476902,
-         "position": "D",
-         "name": "Esa Lindell"
-        },
-        {
-         "id": 8474574,
-         "position": "D",
-         "name": "Tyler Myers"
-        },
-        {
-         "id": 8480878,
-         "position": "D",
-         "name": "Nils Lundkvist"
-        },
-        {
-         "id": 8485468,
-         "position": "D",
-         "name": "Trey Taylor"
-        }
-       ],
-       "absences": [
-        {
-         "name": "Radek Faksa",
-         "id": 8476889,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.7536,
-         "productionAbovePositionMean": -0.1936
-        },
-        {
-         "name": "Kyle Capobianco",
-         "id": 8478476,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.1843,
-         "productionAbovePositionMean": -0.0722
-        },
-        {
-         "name": "Lian Bichsel",
-         "id": 8483425,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.5702,
-         "productionAbovePositionMean": -0.0768
-        },
-        {
-         "name": "Matt Duchene",
-         "id": 8475168,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.1674,
-         "productionAbovePositionMean": 0.1943
-        }
-       ]
-      },
-      "home": {
-       "players": [
-        {
-         "id": 8478444,
-         "position": "R",
-         "name": "Brock Boeser"
-        },
-        {
-         "id": 8482079,
-         "position": "C",
-         "name": "Marco Rossi"
-        },
-        {
-         "id": 8478498,
-         "position": "L",
-         "name": "Jake DeBrusk"
-        },
-        {
-         "id": 8482055,
-         "position": "L",
-         "name": "Drew O'Connor"
-        },
-        {
-         "id": 8483476,
-         "position": "R",
-         "name": "Jonathan Lekkerim\u00e4ki"
-        },
-        {
-         "id": 8483499,
-         "position": "L",
-         "name": "Liam Ohgren"
-        },
-        {
-         "id": 8484406,
-         "position": "C",
-         "name": "Ty Mueller"
-        },
-        {
-         "id": 8481024,
-         "position": "C",
-         "name": "Linus Karlsson"
-        },
-        {
-         "id": 8481032,
-         "position": "L",
-         "name": "Paul Cotter"
-        },
-        {
-         "id": 8484901,
-         "position": "C",
-         "name": "Jacob Quillan"
-        },
-        {
-         "id": 8481133,
-         "position": "L",
-         "name": "Cole Reinhardt"
-        },
-        {
-         "id": 8483395,
-         "position": "L",
-         "name": "Arshdeep Bains"
-        },
-        {
-         "id": 8479425,
-         "position": "D",
-         "name": "Filip Hronek"
-        },
-        {
-         "id": 8484240,
-         "position": "D",
-         "name": "Tom Willander"
-        },
-        {
-         "id": 8476467,
-         "position": "D",
-         "name": "Jamie Oleksiak"
-        },
-        {
-         "id": 8483467,
-         "position": "D",
-         "name": "Kirill Kudryavtsev"
-        },
-        {
-         "id": 8483678,
-         "position": "D",
-         "name": "Elias Pettersson"
-        },
-        {
-         "id": 8474568,
-         "position": "D",
-         "name": "Luke Schenn"
-        }
-       ],
-       "absences": [
-        {
-         "name": "Zeev Buium",
-         "id": 8484798,
-         "status": "Out",
-         "baselineParticipation": 0.8779,
-         "productionAbovePositionMean": 0.0056
-        },
-        {
-         "name": "Filip Chytil",
-         "id": 8480078,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.4451,
-         "productionAbovePositionMean": -0.0208
-        },
-        {
-         "name": "Elias Pettersson",
-         "id": 8480012,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.7338,
-         "productionAbovePositionMean": 0.1025
-        },
-        {
-         "name": "Brendan Gallagher",
-         "id": 8475848,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.5076,
-         "productionAbovePositionMean": -0.1163
-        },
-        {
-         "name": "Guillaume Brisebois",
-         "id": 8478465,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.1558,
-         "productionAbovePositionMean": -0.0385
-        },
-        {
-         "name": "Mackenzie MacEachern",
-         "id": 8476907,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.0068,
-         "productionAbovePositionMean": -0.0118
-        }
-       ]
-      }
-     },
-     "scenarios": [
-      {
-       "label": "unadjusted team baseline",
-       "rates": [
-        3.5896,
-        2.0859
-       ]
-      }
-     ]
-    },
-    "skaterModelStatus": "adjusted",
-    "skaterCheckedAt": "2026-12-06T02:38:50.367345+00:00",
     "skaterNote": null,
     "blockReason": null
-   },
-   "v4": {
-    "version": "v4.2-independent-goalie-xga-skater-v1",
-    "la": 4.0285,
-    "lh": 2.3037,
-    "ra": 3.6096,
-    "rh": 2.0641,
-    "sim": {
-     "pull3": 0.4
-    },
-    "rateScenarios": [
-     {
-      "label": "legacy team-shot-share goalie proxy",
-      "rates": [
-       3.5613039266411493,
-       2.0844695211211164
-      ]
-     }
-    ],
-    "goalieQualityPolicy": "goalie-specific-xga-v1",
-    "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.42218,
-    "calib": 1.011,
-    "goalies": {
-     "away": {
-      "name": "Jake Oettinger",
-      "id": 8479979,
-      "gq": -0.0674,
-      "mode": "named",
-      "status": "Confirmed",
-      "candidates": [],
-      "table": [
-       {
-        "id": 8479979,
-        "name": "J. Oettinger",
-        "gq": -0.0674,
-        "share": 0.674,
-        "shots": 3407
-       },
-       {
-        "id": 8479193,
-        "name": "C. DeSmith",
-        "gq": -0.0457,
-        "share": 0.326,
-        "shots": 1737
-       }
-      ]
-     },
-     "home": {
-      "name": "Kevin Lankinen",
-      "id": 8480947,
-      "gq": 0.0793,
-      "mode": "named",
-      "status": "Confirmed",
-      "candidates": [],
-      "table": [
-       {
-        "id": 8482447,
-        "name": "L. Meril\u00e4inen",
-        "gq": 0.0738,
-        "share": 0.724,
-        "shots": 1107
-       },
-       {
-        "id": 8480947,
-        "name": "K. Lankinen",
-        "gq": 0.0793,
-        "share": 0.167,
-        "shots": 2328
-       },
-       {
-        "id": 8484268,
-        "name": "N. Tolopilo",
-        "gq": 0.0368,
-        "share": 0.109,
-        "shots": 467
-       }
-      ]
-     }
-    },
-    "trainedThrough": "2026-12-04",
-    "rest": {
-     "away": 2,
-     "home": 1
-    },
-    "b2b": {
-     "away": 0,
-     "home": 1
-    },
-    "km": {
-     "away": 192,
-     "home": 0
-    },
-    "form": {
-     "away": {
-      "gf": 0.988,
-      "ga": 0.902,
-      "xf": 0.993,
-      "xa": 0.948
-     },
-     "home": {
-      "gf": 0.893,
-      "ga": 1.23,
-      "xf": 0.89,
-      "xa": 1.117
-     }
-    },
-    "recent": {
-     "away": {
-      "gf": 0.994,
-      "ga": 0.961,
-      "xf": 1.001,
-      "xa": 0.975
-     },
-     "home": {
-      "gf": 0.916,
-      "ga": 1.162,
-      "xf": 0.93,
-      "xa": 1.08
-     }
-    },
-    "at": "2026-12-06T02:38:49Z",
-    "skaterAdjustment": {
-     "policy": "skater-context-sensitivity-v1",
-     "dataThrough": "2026-12-04",
-     "baseGoals": [
-      4.0062,
-      2.328
-     ],
-     "adjustedGoals": [
-      4.028534565695308,
-      2.3037188349053954
-     ],
-     "featureDelta": [
-      0.12294433521990206,
-      -0.2844084328844174
-     ],
-     "priorOnlyPlayers": {
-      "away": [],
-      "home": []
-     },
-     "lineupStatus": "EXPECTED \u2014 ranked by prior ice time; not confirmed game-day actives",
-     "sides": {
-      "away": {
-       "players": [
-        {
-         "id": 8478420,
-         "position": "R",
-         "name": "Mikko Rantanen"
-        },
-        {
-         "id": 8482740,
-         "position": "C",
-         "name": "Wyatt Johnston"
-        },
-        {
-         "id": 8480027,
-         "position": "L",
-         "name": "Jason Robertson"
-        },
-        {
-         "id": 8478449,
-         "position": "C",
-         "name": "Roope Hintz"
-        },
-        {
-         "id": 8475794,
-         "position": "C",
-         "name": "Tyler Seguin"
-        },
-        {
-         "id": 8479351,
-         "position": "C",
-         "name": "Sam Steel"
-        },
-        {
-         "id": 8473994,
-         "position": "L",
-         "name": "Jamie Benn"
-        },
-        {
-         "id": 8484829,
-         "position": "C",
-         "name": "Justin Hryckowian"
-        },
-        {
-         "id": 8484938,
-         "position": "R",
-         "name": "Arttu Hyry"
-        },
-        {
-         "id": 8474102,
-         "position": "L",
-         "name": "David Perron"
-        },
-        {
-         "id": 8480840,
-         "position": "C",
-         "name": "Oskar B\u00e4ck"
-        },
-        {
-         "id": 8476278,
-         "position": "C",
-         "name": "Colin Blackwell"
-        },
-        {
-         "id": 8480036,
-         "position": "D",
-         "name": "Miro Heiskanen"
-        },
-        {
-         "id": 8481581,
-         "position": "D",
-         "name": "Thomas Harley"
-        },
-        {
-         "id": 8476902,
-         "position": "D",
-         "name": "Esa Lindell"
-        },
-        {
-         "id": 8474574,
-         "position": "D",
-         "name": "Tyler Myers"
-        },
-        {
-         "id": 8480878,
-         "position": "D",
-         "name": "Nils Lundkvist"
-        },
-        {
-         "id": 8485468,
-         "position": "D",
-         "name": "Trey Taylor"
-        }
-       ],
-       "absences": [
-        {
-         "name": "Radek Faksa",
-         "id": 8476889,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.7536,
-         "productionAbovePositionMean": -0.1936
-        },
-        {
-         "name": "Kyle Capobianco",
-         "id": 8478476,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.1843,
-         "productionAbovePositionMean": -0.0722
-        },
-        {
-         "name": "Lian Bichsel",
-         "id": 8483425,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.5702,
-         "productionAbovePositionMean": -0.0768
-        },
-        {
-         "name": "Matt Duchene",
-         "id": 8475168,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.1674,
-         "productionAbovePositionMean": 0.1943
-        }
-       ]
-      },
-      "home": {
-       "players": [
-        {
-         "id": 8478444,
-         "position": "R",
-         "name": "Brock Boeser"
-        },
-        {
-         "id": 8482079,
-         "position": "C",
-         "name": "Marco Rossi"
-        },
-        {
-         "id": 8478498,
-         "position": "L",
-         "name": "Jake DeBrusk"
-        },
-        {
-         "id": 8482055,
-         "position": "L",
-         "name": "Drew O'Connor"
-        },
-        {
-         "id": 8483476,
-         "position": "R",
-         "name": "Jonathan Lekkerim\u00e4ki"
-        },
-        {
-         "id": 8483499,
-         "position": "L",
-         "name": "Liam Ohgren"
-        },
-        {
-         "id": 8484406,
-         "position": "C",
-         "name": "Ty Mueller"
-        },
-        {
-         "id": 8481024,
-         "position": "C",
-         "name": "Linus Karlsson"
-        },
-        {
-         "id": 8481032,
-         "position": "L",
-         "name": "Paul Cotter"
-        },
-        {
-         "id": 8484901,
-         "position": "C",
-         "name": "Jacob Quillan"
-        },
-        {
-         "id": 8481133,
-         "position": "L",
-         "name": "Cole Reinhardt"
-        },
-        {
-         "id": 8483395,
-         "position": "L",
-         "name": "Arshdeep Bains"
-        },
-        {
-         "id": 8479425,
-         "position": "D",
-         "name": "Filip Hronek"
-        },
-        {
-         "id": 8484240,
-         "position": "D",
-         "name": "Tom Willander"
-        },
-        {
-         "id": 8476467,
-         "position": "D",
-         "name": "Jamie Oleksiak"
-        },
-        {
-         "id": 8483467,
-         "position": "D",
-         "name": "Kirill Kudryavtsev"
-        },
-        {
-         "id": 8483678,
-         "position": "D",
-         "name": "Elias Pettersson"
-        },
-        {
-         "id": 8474568,
-         "position": "D",
-         "name": "Luke Schenn"
-        }
-       ],
-       "absences": [
-        {
-         "name": "Zeev Buium",
-         "id": 8484798,
-         "status": "Out",
-         "baselineParticipation": 0.8779,
-         "productionAbovePositionMean": 0.0056
-        },
-        {
-         "name": "Filip Chytil",
-         "id": 8480078,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.4451,
-         "productionAbovePositionMean": -0.0208
-        },
-        {
-         "name": "Elias Pettersson",
-         "id": 8480012,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.7338,
-         "productionAbovePositionMean": 0.1025
-        },
-        {
-         "name": "Brendan Gallagher",
-         "id": 8475848,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.5076,
-         "productionAbovePositionMean": -0.1163
-        },
-        {
-         "name": "Guillaume Brisebois",
-         "id": 8478465,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.1558,
-         "productionAbovePositionMean": -0.0385
-        },
-        {
-         "name": "Mackenzie MacEachern",
-         "id": 8476907,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.0068,
-         "productionAbovePositionMean": -0.0118
-        }
-       ]
-      }
-     },
-     "scenarios": [
-      {
-       "label": "unadjusted team baseline",
-       "rates": [
-        3.5896,
-        2.0859
-       ]
-      }
-     ]
-    }
    }
   },
   {
@@ -14542,25 +13826,19 @@
     "mlAway": -110.0,
     "mlHome": -110.0,
     "total": 6.5,
-    "over": 100.0,
-    "under": -120.0,
+    "over": 114.0,
+    "under": -135.0,
     "mlAwayOpen": -105.0,
     "mlHomeOpen": -115.0
    },
    "goalies": {
     "away": {
      "name": "Karel Vejmelka",
-     "status": "Confirmed",
-     "source": "RotoWire",
-     "sourceUrl": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796524726",
-     "checkedAt": "2026-12-06T02:38:46.912088+00:00"
+     "status": "Confirmed"
     },
     "home": {
      "name": "Anton Forsberg",
-     "status": "Confirmed",
-     "source": "RotoWire",
-     "sourceUrl": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796524726",
-     "checkedAt": "2026-12-06T02:38:46.912088+00:00"
+     "status": "Confirmed"
     }
    },
    "market": {
@@ -14582,9 +13860,9 @@
       "tokenId": "30704481318300838008549103476411083912944175309847468238754805218242042868808",
       "status": "open",
       "periodType": null,
-      "ask": 0.5,
-      "bid": 0.49,
-      "volume": 11402.974590000002,
+      "ask": 0.51,
+      "bid": 0.5,
+      "volume": 81747.882631,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -14597,9 +13875,9 @@
       "tokenId": "76844880020104856662495872321774916557136725403076661431682163923300371250419",
       "status": "open",
       "periodType": null,
-      "ask": 0.51,
-      "bid": 0.5,
-      "volume": 11402.974590000002,
+      "ask": 0.5,
+      "bid": 0.49,
+      "volume": 81747.882631,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -14617,8 +13895,8 @@
       "tokenId": "1632921177261041726547240774983177480529759163503203465634089044821264126502",
       "status": "open",
       "periodType": null,
-      "ask": 0.81,
-      "bid": 0.8,
+      "ask": 0.79,
+      "bid": 0.77,
       "volume": 5.0,
       "fee": {
        "rate": 0.05,
@@ -14635,8 +13913,8 @@
       "tokenId": "81549876872208694811745540291877192482142348143472609603506619034331747703865",
       "status": "open",
       "periodType": null,
-      "ask": 0.2,
-      "bid": 0.19,
+      "ask": 0.23,
+      "bid": 0.21,
       "volume": 5.0,
       "fee": {
        "rate": 0.05,
@@ -14653,9 +13931,9 @@
       "tokenId": "71380673078863714457987387338485311395174715465272832646145646311507252565279",
       "status": "open",
       "periodType": null,
-      "ask": 0.59,
-      "bid": 0.58,
-      "volume": 93.979844,
+      "ask": 0.56,
+      "bid": 0.55,
+      "volume": 227.170207,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -14671,9 +13949,9 @@
       "tokenId": "49126458999741561919277303641296112674806577695118192234135800821163566423971",
       "status": "open",
       "periodType": null,
-      "ask": 0.42,
-      "bid": 0.41,
-      "volume": 93.979844,
+      "ask": 0.45,
+      "bid": 0.44,
+      "volume": 227.170207,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -14689,9 +13967,9 @@
       "tokenId": "30296663894705208806153002412904821675317515890909310625528101150066900820918",
       "status": "open",
       "periodType": null,
-      "ask": 0.48,
-      "bid": 0.47,
-      "volume": 9734.291500000001,
+      "ask": 0.44,
+      "bid": 0.43,
+      "volume": 16177.316604,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -14707,9 +13985,9 @@
       "tokenId": "107340359719731951339396991585264386896973329964208193885604658057978258183430",
       "status": "open",
       "periodType": null,
-      "ask": 0.53,
-      "bid": 0.52,
-      "volume": 9734.291500000001,
+      "ask": 0.57,
+      "bid": 0.56,
+      "volume": 16177.316604,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -14725,8 +14003,8 @@
       "tokenId": "23799210068651101303884982182347240275220042857801520370123191773688053131754",
       "status": "open",
       "periodType": null,
-      "ask": 0.28,
-      "bid": 0.27,
+      "ask": 0.26,
+      "bid": 0.23,
       "volume": 1040.5739910000002,
       "fee": {
        "rate": 0.05,
@@ -14743,8 +14021,8 @@
       "tokenId": "97213825267591633921944491209826794532582174704550393532306580671636482688700",
       "status": "open",
       "periodType": null,
-      "ask": 0.73,
-      "bid": 0.72,
+      "ask": 0.77,
+      "bid": 0.74,
       "volume": 1040.5739910000002,
       "fee": {
        "rate": 0.05,
@@ -14762,7 +14040,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.3,
-      "bid": 0.29,
+      "bid": 0.28,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -14779,7 +14057,7 @@
       "tokenId": "39591501406363324478715807947845288873142649977541708509558264401489539402672",
       "status": "open",
       "periodType": null,
-      "ask": 0.71,
+      "ask": 0.72,
       "bid": 0.7,
       "volume": null,
       "fee": {
@@ -14798,7 +14076,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.1,
-      "bid": 0.06,
+      "bid": 0.04,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -14815,7 +14093,7 @@
       "tokenId": "19797063001372590886949123926739062293856630534918830012237923422151616994867",
       "status": "open",
       "periodType": null,
-      "ask": 0.94,
+      "ask": 0.96,
       "bid": 0.9,
       "volume": null,
       "fee": {
@@ -14833,7 +14111,7 @@
       "tokenId": "85860252483805053569025024041342632819774834652030349203840617675725593051039",
       "status": "open",
       "periodType": null,
-      "ask": 0.19,
+      "ask": 0.2,
       "bid": 0.18,
       "volume": null,
       "fee": {
@@ -14852,7 +14130,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.82,
-      "bid": 0.81,
+      "bid": 0.8,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -14871,7 +14149,7 @@
       "periodType": null,
       "ask": 0.29,
       "bid": 0.28,
-      "volume": 898.0,
+      "volume": 900.5,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -14889,7 +14167,7 @@
       "periodType": null,
       "ask": 0.72,
       "bid": 0.71,
-      "volume": 898.0,
+      "volume": 900.5,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -14906,7 +14184,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.1,
-      "bid": 0.07,
+      "bid": 0.05,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -14923,7 +14201,7 @@
       "tokenId": "18371654156382796330177040395146109429776037676509337581115199229062152228988",
       "status": "open",
       "periodType": null,
-      "ask": 0.93,
+      "ask": 0.95,
       "bid": 0.9,
       "volume": null,
       "fee": {
@@ -14942,7 +14220,7 @@
       "status": "open",
       "periodType": null,
       "ask": 0.19,
-      "bid": 0.18,
+      "bid": 0.17,
       "volume": 3299.9729,
       "fee": {
        "rate": 0.05,
@@ -14959,7 +14237,7 @@
       "tokenId": "59475204631581307324307690089325942573455605342847234627078606658003054332016",
       "status": "open",
       "periodType": null,
-      "ask": 0.82,
+      "ask": 0.83,
       "bid": 0.81,
       "volume": 3299.9729,
       "fee": {
@@ -14977,8 +14255,8 @@
       "tokenId": "73849429793986595091825375412896030365548374989824714724536350733727530194684",
       "status": "open",
       "periodType": null,
-      "ask": 0.98,
-      "bid": 0.967,
+      "ask": 0.998,
+      "bid": 0.963,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -14995,8 +14273,8 @@
       "tokenId": "80158360191316617489599320995721751160869891563013860444047727646639698447897",
       "status": "open",
       "periodType": null,
-      "ask": 0.033,
-      "bid": 0.02,
+      "ask": 0.037,
+      "bid": 0.002,
       "volume": null,
       "fee": {
        "rate": 0.05,
@@ -15013,9 +14291,9 @@
       "tokenId": "115495865138708035493226075070621052511983272483823007418271562809203466361003",
       "status": "open",
       "periodType": null,
-      "ask": 0.89,
-      "bid": 0.87,
-      "volume": null,
+      "ask": 0.88,
+      "bid": 0.85,
+      "volume": 157.0,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -15031,9 +14309,9 @@
       "tokenId": "50868198621321481633796793503462098043080154294226428236219144216291281178681",
       "status": "open",
       "periodType": null,
-      "ask": 0.13,
-      "bid": 0.11,
-      "volume": null,
+      "ask": 0.15,
+      "bid": 0.12,
+      "volume": 157.0,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -15049,8 +14327,8 @@
       "tokenId": "33100331806503962807307979133429619934985583451451831197805749125071642962350",
       "status": "open",
       "periodType": null,
-      "ask": 0.21,
-      "bid": 0.19,
+      "ask": 0.19,
+      "bid": 0.17,
       "volume": 100.0,
       "fee": {
        "rate": 0.05,
@@ -15067,8 +14345,8 @@
       "tokenId": "63765238784564976823094593525043805888579722689751809465181767795886004662644",
       "status": "open",
       "periodType": null,
-      "ask": 0.81,
-      "bid": 0.79,
+      "ask": 0.83,
+      "bid": 0.81,
       "volume": 100.0,
       "fee": {
        "rate": 0.05,
@@ -15086,8 +14364,8 @@
       "status": "open",
       "periodType": null,
       "ask": 0.1,
-      "bid": 0.08,
-      "volume": null,
+      "bid": 0.07,
+      "volume": 1788.0,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -15103,9 +14381,9 @@
       "tokenId": "104584493796072179333218380069108280366640262241840483558454443250763443213225",
       "status": "open",
       "periodType": null,
-      "ask": 0.92,
+      "ask": 0.93,
       "bid": 0.9,
-      "volume": null,
+      "volume": 1788.0,
       "fee": {
        "rate": 0.05,
        "exponent": 1.0
@@ -15113,11 +14391,11 @@
      }
     ],
     "extraIncludesOTSO": true,
-    "fetchedAt": "2026-12-06T02:38:45Z",
+    "fetchedAt": "2026-12-06T03:05:50Z",
     "host": "https://gamma-api.polymarket.com"
    },
    "availability": {
-    "checkedAt": "2026-12-06T02:38:46.198600+00:00",
+    "checkedAt": "2026-12-06T03:05:51.689530+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -15438,721 +14716,8 @@
      }
     },
     "problems": [],
-    "goalieNews": {
-     "checkedAt": "2026-12-06T02:38:46.912088+00:00",
-     "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-05&refresh=1796524726",
-     "status": "available",
-     "sides": {
-      "away": {
-       "name": "Karel Vejmelka",
-       "status": "Confirmed",
-       "resolution": "confirmed",
-       "playerId": 8478872
-      },
-      "home": {
-       "name": "Anton Forsberg",
-       "status": "Confirmed",
-       "resolution": "confirmed",
-       "playerId": 8476341
-      }
-     }
-    },
-    "skaterAdjustment": {
-     "policy": "skater-context-sensitivity-v1",
-     "dataThrough": "2026-12-04",
-     "baseGoals": [
-      3.2089,
-      3.0394
-     ],
-     "adjustedGoals": [
-      3.163943588545836,
-      3.0840893856555347
-     ],
-     "featureDelta": [
-      -0.3564138882617587,
-      0.37238988417198476
-     ],
-     "priorOnlyPlayers": {
-      "away": [],
-      "home": []
-     },
-     "lineupStatus": "EXPECTED \u2014 ranked by prior ice time; not confirmed game-day actives",
-     "sides": {
-      "away": {
-       "players": [
-        {
-         "id": 8476389,
-         "position": "C",
-         "name": "Vincent Trocheck"
-        },
-        {
-         "id": 8479343,
-         "position": "R",
-         "name": "Clayton Keller"
-        },
-        {
-         "id": 8483431,
-         "position": "C",
-         "name": "Logan Cooley"
-        },
-        {
-         "id": 8482699,
-         "position": "R",
-         "name": "Dylan Guenther"
-        },
-        {
-         "id": 8475314,
-         "position": "L",
-         "name": "Anders Lee"
-        },
-        {
-         "id": 8478474,
-         "position": "L",
-         "name": "Lawson Crouse"
-        },
-        {
-         "id": 8480849,
-         "position": "C",
-         "name": "Barrett Hayton"
-        },
-        {
-         "id": 8478831,
-         "position": "C",
-         "name": "Kevin Stenlund"
-        },
-        {
-         "id": 8480855,
-         "position": "C",
-         "name": "Jack McBain"
-        },
-        {
-         "id": 8485594,
-         "position": "R",
-         "name": "Yegor Borikov"
-        },
-        {
-         "id": 8484388,
-         "position": "L",
-         "name": "Daniil But"
-        },
-        {
-         "id": 8477070,
-         "position": "C",
-         "name": "Liam O'Brien"
-        },
-        {
-         "id": 8477346,
-         "position": "D",
-         "name": "MacKenzie Weegar"
-        },
-        {
-         "id": 8479369,
-         "position": "D",
-         "name": "Andrew Peeke"
-        },
-        {
-         "id": 8481708,
-         "position": "D",
-         "name": "Zac Jones"
-        },
-        {
-         "id": 8484386,
-         "position": "D",
-         "name": "Dmitri Simashev"
-        },
-        {
-         "id": 8483436,
-         "position": "D",
-         "name": "Artem Duda"
-        },
-        {
-         "id": 8480084,
-         "position": "D",
-         "name": "Nick DeSimone"
-        }
-       ],
-       "absences": [
-        {
-         "name": "Kailer Yamamoto",
-         "id": 8479977,
-         "status": "Out",
-         "baselineParticipation": 0.728,
-         "productionAbovePositionMean": -0.0358
-        },
-        {
-         "name": "Nate Schmidt",
-         "id": 8477220,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.5314,
-         "productionAbovePositionMean": -0.0437
-        },
-        {
-         "name": "Mikhail Sergachev",
-         "id": 8479410,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.8727,
-         "productionAbovePositionMean": 0.2297
-        },
-        {
-         "name": "Michael Carcone",
-         "id": 8479619,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.5416,
-         "productionAbovePositionMean": -0.0899
-        },
-        {
-         "name": "John Marino",
-         "id": 8478507,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.3308,
-         "productionAbovePositionMean": 0.0397
-        },
-        {
-         "name": "Nick Schmaltz",
-         "id": 8477951,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.5922,
-         "productionAbovePositionMean": 0.2165
-        },
-        {
-         "name": "Maveric Lamoureux",
-         "id": 8483472,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.0063,
-         "productionAbovePositionMean": -0.0302
-        }
-       ]
-      },
-      "home": {
-       "players": [
-        {
-         "id": 8478550,
-         "position": "L",
-         "name": "Artemi Panarin"
-        },
-        {
-         "id": 8482124,
-         "position": "R",
-         "name": "Quinton Byfield"
-        },
-        {
-         "id": 8477960,
-         "position": "R",
-         "name": "Adrian Kempe"
-        },
-        {
-         "id": 8477942,
-         "position": "L",
-         "name": "Kevin Fiala"
-        },
-        {
-         "id": 8475692,
-         "position": "R",
-         "name": "Mats Zuccarello"
-        },
-        {
-         "id": 8482155,
-         "position": "R",
-         "name": "Alex Laferriere"
-        },
-        {
-         "id": 8479675,
-         "position": "L",
-         "name": "Trevor Moore"
-        },
-        {
-         "id": 8475287,
-         "position": "L",
-         "name": "Erik Haula"
-        },
-        {
-         "id": 8476872,
-         "position": "C",
-         "name": "Scott Laughton"
-        },
-        {
-         "id": 8476469,
-         "position": "R",
-         "name": "Joel Armia"
-        },
-        {
-         "id": 8470621,
-         "position": "R",
-         "name": "Corey Perry"
-        },
-        {
-         "id": 8481532,
-         "position": "C",
-         "name": "Alex Turcotte"
-        },
-        {
-         "id": 8474563,
-         "position": "D",
-         "name": "Drew Doughty"
-        },
-        {
-         "id": 8479998,
-         "position": "D",
-         "name": "Mikey Anderson"
-        },
-        {
-         "id": 8476441,
-         "position": "D",
-         "name": "Joel Edmundson"
-        },
-        {
-         "id": 8482730,
-         "position": "D",
-         "name": "Brandt Clarke"
-        },
-        {
-         "id": 8476879,
-         "position": "D",
-         "name": "Cody Ceci"
-        },
-        {
-         "id": 8475208,
-         "position": "D",
-         "name": "Brian Dumoulin"
-        }
-       ],
-       "absences": [
-        {
-         "name": "Erik Gustafsson",
-         "id": 8476979,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.4498,
-         "productionAbovePositionMean": 0.0097
-        },
-        {
-         "name": "Jakub Dvorak",
-         "id": null,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.0,
-         "productionAbovePositionMean": null,
-         "note": "not on current official roster and no recorded participation; no baseline contribution to remove"
-        }
-       ]
-      }
-     },
-     "scenarios": [
-      {
-       "label": "unadjusted team baseline",
-       "rates": [
-        2.8752,
-        2.7233
-       ]
-      }
-     ]
-    },
-    "skaterModelStatus": "adjusted",
-    "skaterCheckedAt": "2026-12-06T02:38:50.367345+00:00",
     "skaterNote": null,
     "blockReason": null
-   },
-   "v4": {
-    "version": "v4.2-independent-goalie-xga-skater-v1",
-    "la": 3.1639,
-    "lh": 3.0841,
-    "ra": 2.8349,
-    "rh": 2.7633,
-    "sim": {
-     "pull3": 0.4
-    },
-    "rateScenarios": [
-     {
-      "label": "legacy team-shot-share goalie proxy",
-      "rates": [
-       2.8646030326479837,
-       2.713946267179975
-      ]
-     }
-    ],
-    "goalieQualityPolicy": "goalie-specific-xga-v1",
-    "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.42218,
-    "calib": 1.011,
-    "goalies": {
-     "away": {
-      "name": "Karel Vejmelka",
-      "id": 8478872,
-      "gq": -0.0089,
-      "mode": "named",
-      "status": "Confirmed",
-      "candidates": [],
-      "table": [
-       {
-        "id": 8478872,
-        "name": "K. Vejmelka",
-        "gq": -0.0089,
-        "share": 0.542,
-        "shots": 3407
-       },
-       {
-        "id": 8482657,
-        "name": "S. Cossa",
-        "gq": 0.0868,
-        "share": 0.457,
-        "shots": 319
-       }
-      ]
-     },
-     "home": {
-      "name": "Anton Forsberg",
-      "id": 8476341,
-      "gq": -0.0277,
-      "mode": "named",
-      "status": "Confirmed",
-      "candidates": [],
-      "table": [
-       {
-        "id": 8475311,
-        "name": "D. Kuemper",
-        "gq": -0.0174,
-        "share": 0.699,
-        "shots": 2963
-       },
-       {
-        "id": 8476341,
-        "name": "A. Forsberg",
-        "gq": -0.0277,
-        "share": 0.301,
-        "shots": 2003
-       }
-      ]
-     }
-    },
-    "trainedThrough": "2026-12-04",
-    "rest": {
-     "away": 2,
-     "home": 2
-    },
-    "b2b": {
-     "away": 0,
-     "home": 0
-    },
-    "km": {
-     "away": 363,
-     "home": 0
-    },
-    "form": {
-     "away": {
-      "gf": 1.031,
-      "ga": 1.052,
-      "xf": 1.046,
-      "xa": 0.963
-     },
-     "home": {
-      "gf": 0.944,
-      "ga": 1.003,
-      "xf": 0.974,
-      "xa": 0.946
-     }
-    },
-    "recent": {
-     "away": {
-      "gf": 1.003,
-      "ga": 1.076,
-      "xf": 1.029,
-      "xa": 0.984
-     },
-     "home": {
-      "gf": 0.984,
-      "ga": 1.013,
-      "xf": 0.981,
-      "xa": 0.966
-     }
-    },
-    "at": "2026-12-06T02:38:49Z",
-    "skaterAdjustment": {
-     "policy": "skater-context-sensitivity-v1",
-     "dataThrough": "2026-12-04",
-     "baseGoals": [
-      3.2089,
-      3.0394
-     ],
-     "adjustedGoals": [
-      3.163943588545836,
-      3.0840893856555347
-     ],
-     "featureDelta": [
-      -0.3564138882617587,
-      0.37238988417198476
-     ],
-     "priorOnlyPlayers": {
-      "away": [],
-      "home": []
-     },
-     "lineupStatus": "EXPECTED \u2014 ranked by prior ice time; not confirmed game-day actives",
-     "sides": {
-      "away": {
-       "players": [
-        {
-         "id": 8476389,
-         "position": "C",
-         "name": "Vincent Trocheck"
-        },
-        {
-         "id": 8479343,
-         "position": "R",
-         "name": "Clayton Keller"
-        },
-        {
-         "id": 8483431,
-         "position": "C",
-         "name": "Logan Cooley"
-        },
-        {
-         "id": 8482699,
-         "position": "R",
-         "name": "Dylan Guenther"
-        },
-        {
-         "id": 8475314,
-         "position": "L",
-         "name": "Anders Lee"
-        },
-        {
-         "id": 8478474,
-         "position": "L",
-         "name": "Lawson Crouse"
-        },
-        {
-         "id": 8480849,
-         "position": "C",
-         "name": "Barrett Hayton"
-        },
-        {
-         "id": 8478831,
-         "position": "C",
-         "name": "Kevin Stenlund"
-        },
-        {
-         "id": 8480855,
-         "position": "C",
-         "name": "Jack McBain"
-        },
-        {
-         "id": 8485594,
-         "position": "R",
-         "name": "Yegor Borikov"
-        },
-        {
-         "id": 8484388,
-         "position": "L",
-         "name": "Daniil But"
-        },
-        {
-         "id": 8477070,
-         "position": "C",
-         "name": "Liam O'Brien"
-        },
-        {
-         "id": 8477346,
-         "position": "D",
-         "name": "MacKenzie Weegar"
-        },
-        {
-         "id": 8479369,
-         "position": "D",
-         "name": "Andrew Peeke"
-        },
-        {
-         "id": 8481708,
-         "position": "D",
-         "name": "Zac Jones"
-        },
-        {
-         "id": 8484386,
-         "position": "D",
-         "name": "Dmitri Simashev"
-        },
-        {
-         "id": 8483436,
-         "position": "D",
-         "name": "Artem Duda"
-        },
-        {
-         "id": 8480084,
-         "position": "D",
-         "name": "Nick DeSimone"
-        }
-       ],
-       "absences": [
-        {
-         "name": "Kailer Yamamoto",
-         "id": 8479977,
-         "status": "Out",
-         "baselineParticipation": 0.728,
-         "productionAbovePositionMean": -0.0358
-        },
-        {
-         "name": "Nate Schmidt",
-         "id": 8477220,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.5314,
-         "productionAbovePositionMean": -0.0437
-        },
-        {
-         "name": "Mikhail Sergachev",
-         "id": 8479410,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.8727,
-         "productionAbovePositionMean": 0.2297
-        },
-        {
-         "name": "Michael Carcone",
-         "id": 8479619,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.5416,
-         "productionAbovePositionMean": -0.0899
-        },
-        {
-         "name": "John Marino",
-         "id": 8478507,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.3308,
-         "productionAbovePositionMean": 0.0397
-        },
-        {
-         "name": "Nick Schmaltz",
-         "id": 8477951,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.5922,
-         "productionAbovePositionMean": 0.2165
-        },
-        {
-         "name": "Maveric Lamoureux",
-         "id": 8483472,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.0063,
-         "productionAbovePositionMean": -0.0302
-        }
-       ]
-      },
-      "home": {
-       "players": [
-        {
-         "id": 8478550,
-         "position": "L",
-         "name": "Artemi Panarin"
-        },
-        {
-         "id": 8482124,
-         "position": "R",
-         "name": "Quinton Byfield"
-        },
-        {
-         "id": 8477960,
-         "position": "R",
-         "name": "Adrian Kempe"
-        },
-        {
-         "id": 8477942,
-         "position": "L",
-         "name": "Kevin Fiala"
-        },
-        {
-         "id": 8475692,
-         "position": "R",
-         "name": "Mats Zuccarello"
-        },
-        {
-         "id": 8482155,
-         "position": "R",
-         "name": "Alex Laferriere"
-        },
-        {
-         "id": 8479675,
-         "position": "L",
-         "name": "Trevor Moore"
-        },
-        {
-         "id": 8475287,
-         "position": "L",
-         "name": "Erik Haula"
-        },
-        {
-         "id": 8476872,
-         "position": "C",
-         "name": "Scott Laughton"
-        },
-        {
-         "id": 8476469,
-         "position": "R",
-         "name": "Joel Armia"
-        },
-        {
-         "id": 8470621,
-         "position": "R",
-         "name": "Corey Perry"
-        },
-        {
-         "id": 8481532,
-         "position": "C",
-         "name": "Alex Turcotte"
-        },
-        {
-         "id": 8474563,
-         "position": "D",
-         "name": "Drew Doughty"
-        },
-        {
-         "id": 8479998,
-         "position": "D",
-         "name": "Mikey Anderson"
-        },
-        {
-         "id": 8476441,
-         "position": "D",
-         "name": "Joel Edmundson"
-        },
-        {
-         "id": 8482730,
-         "position": "D",
-         "name": "Brandt Clarke"
-        },
-        {
-         "id": 8476879,
-         "position": "D",
-         "name": "Cody Ceci"
-        },
-        {
-         "id": 8475208,
-         "position": "D",
-         "name": "Brian Dumoulin"
-        }
-       ],
-       "absences": [
-        {
-         "name": "Erik Gustafsson",
-         "id": 8476979,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.4498,
-         "productionAbovePositionMean": 0.0097
-        },
-        {
-         "name": "Jakub Dvorak",
-         "id": null,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.0,
-         "productionAbovePositionMean": null,
-         "note": "not on current official roster and no recorded participation; no baseline contribution to remove"
-        }
-       ]
-      }
-     },
-     "scenarios": [
-      {
-       "label": "unadjusted team baseline",
-       "rates": [
-        2.8752,
-        2.7233
-       ]
-      }
-     ]
-    }
    }
   }
  ]
