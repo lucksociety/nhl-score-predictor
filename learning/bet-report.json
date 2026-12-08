@@ -298,13 +298,13 @@
     "v4.2-independent-goalie-xga-skater-v1 / probability-value-score-depth-v4 / spreads": {
       "probability_rule_failures": 0,
       "nonpositive_ev_recommendations": 0,
-      "n": 13,
-      "wins": 11,
-      "win_rate": 0.8461538461538461,
-      "mean_probability": 0.7241325,
-      "brier": 0.1409961857466346,
-      "log_loss": 0.4570812827980329,
-      "flat_cost_roi": 0.22129895456517776,
+      "n": 14,
+      "wins": 12,
+      "win_rate": 0.8571428571428571,
+      "mean_probability": 0.7358273214285714,
+      "brier": 0.131823271021875,
+      "log_loss": 0.4329284201750948,
+      "flat_cost_roi": 0.21616512119311662,
       "reliability": [
         {
           "lower_exclusive": 0.6,
@@ -323,8 +323,8 @@
         {
           "lower_exclusive": 0.8,
           "upper_inclusive": 0.9,
-          "n": 1,
-          "mean_probability": 0.88109,
+          "n": 2,
+          "mean_probability": 0.8844750000000001,
           "win_rate": 1
         }
       ],
@@ -363,23 +363,23 @@
     }
   },
   "model_vs_market": {
-    "n": 128,
-    "model_log_loss": 0.6587785035559065,
-    "market_log_loss": 0.6569780726212415,
-    "log_loss_diff": 0.001800430934664986,
-    "log_loss_diff_se": 0.005894359949971516,
-    "model_accuracy": 0.59375,
-    "market_accuracy": 0.65625,
+    "n": 131,
+    "model_log_loss": 0.6580927925037475,
+    "market_log_loss": 0.6546230535714683,
+    "log_loss_diff": 0.003469738932279234,
+    "log_loss_diff_se": 0.005960757170363743,
+    "model_accuracy": 0.5954198473282443,
+    "market_accuracy": 0.6564885496183206,
     "disagree_over_5pts": {
-      "n": 21,
-      "model_side_won": 0.42857142857142855,
-      "model_said": 0.5165047619047619,
-      "market_said": 0.45357142857142857
+      "n": 22,
+      "model_side_won": 0.4090909090909091,
+      "model_said": 0.52155,
+      "market_said": 0.4577272727272727
     },
     "verdict": "too few games to say"
   },
-  "pending_or_ungradable": 1,
+  "pending_or_ungradable": 2,
   "policy": "Delivered primary recommendation only; last pregame publication per event, including NO BET. Not actual trades. No automatic calibration promotion.",
-  "generated_at": "2026-12-08T00:48:01.373855+00:00",
-  "records": 261
+  "generated_at": "2026-12-08T22:38:36.192640+00:00",
+  "records": 271
 }
