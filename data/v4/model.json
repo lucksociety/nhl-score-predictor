@@ -1,12 +1,12 @@
 {
  "version": "v4.2-independent-goalie-xga",
  "trainedThrough": "2026-12-07",
- "trainedAt": "2026-12-08T11:06:00Z",
+ "trainedAt": "2026-12-09T00:36:17Z",
  "goalieQuality": {
   "policy": "goalie-specific-xga-v1",
   "counts": {
-   "specific_xga": 14725,
-   "team_shot_proxy": 212
+   "specific_xga": 14734,
+   "team_shot_proxy": 203
   },
   "source": "MoneyPuck goalie logs matched to NHL goalie GA/SA; unmatched games use team-shot proxy"
  },
@@ -50,14 +50,14 @@
  "games": 7045,
  "league": {
   "gf": 3.1204,
-  "xf": 3.1811,
+  "xf": 3.1813,
   "sf": 27.502
  },
  "teams": {
   "ANA": {
    "gf": 3.447,
    "ga": 3.501,
-   "xf": 3.219,
+   "xf": 3.22,
    "xa": 3.295,
    "goalies": [
     {
@@ -159,8 +159,8 @@
   "CBJ": {
    "gf": 2.798,
    "ga": 3.017,
-   "xf": 3.031,
-   "xa": 3.258,
+   "xf": 3.056,
+   "xa": 3.235,
    "goalies": [
     {
      "id": 8475660,
@@ -172,7 +172,7 @@
     {
      "id": 8482982,
      "name": "J. Greaves",
-     "gq": -0.0904,
+     "gq": -0.0862,
      "share": 0.454,
      "shots": 1733
     }
@@ -225,8 +225,8 @@
   "COL": {
    "gf": 3.581,
    "ga": 2.753,
-   "xf": 3.504,
-   "xa": 2.894,
+   "xf": 3.503,
+   "xa": 2.883,
    "goalies": [
     {
      "id": 8475809,
@@ -245,7 +245,7 @@
     {
      "id": 8484996,
      "name": "I. Nabokov",
-     "gq": -0.0273,
+     "gq": -0.0211,
      "share": 0.151,
      "shots": 28
     }
@@ -408,13 +408,13 @@
   "NJD": {
    "gf": 3.493,
    "ga": 3.005,
-   "xf": 3.417,
-   "xa": 2.953,
+   "xf": 3.421,
+   "xa": 2.954,
    "goalies": [
     {
      "id": 8476945,
      "name": "C. Hellebuyck",
-     "gq": -0.1147,
+     "gq": -0.1152,
      "share": 0.725,
      "shots": 3720
     },
@@ -431,7 +431,7 @@
    "gf": 3.087,
    "ga": 2.999,
    "xf": 3.181,
-   "xa": 3.172,
+   "xa": 3.173,
    "goalies": [
     {
      "id": 8477424,
@@ -452,13 +452,13 @@
   "NYI": {
    "gf": 2.917,
    "ga": 2.932,
-   "xf": 3.033,
-   "xa": 3.356,
+   "xf": 3.022,
+   "xa": 3.355,
    "goalies": [
     {
      "id": 8478009,
      "name": "I. Sorokin",
-     "gq": -0.124,
+     "gq": -0.1235,
      "share": 0.712,
      "shots": 3848
     },
@@ -475,19 +475,19 @@
    "gf": 2.99,
    "ga": 3.096,
    "xf": 3.184,
-   "xa": 3.189,
+   "xa": 3.193,
    "goalies": [
     {
      "id": 8476914,
      "name": "J. Korpisalo",
-     "gq": 0.0221,
+     "gq": 0.0206,
      "share": 0.599,
      "shots": 2100
     },
     {
      "id": 8482193,
      "name": "D. Garand",
-     "gq": -0.0382,
+     "gq": -0.0342,
      "share": 0.376,
      "shots": 508
     }
@@ -570,7 +570,7 @@
    "gf": 3.063,
    "ga": 3.308,
    "xf": 2.919,
-   "xa": 3.333,
+   "xa": 3.334,
    "goalies": [
     {
      "id": 8478916,
@@ -642,13 +642,13 @@
   "TBL": {
    "gf": 3.218,
    "ga": 2.955,
-   "xf": 3.338,
-   "xa": 2.967,
+   "xf": 3.315,
+   "xa": 2.992,
    "goalies": [
     {
      "id": 8476883,
      "name": "A. Vasilevskiy",
-     "gq": -0.1136,
+     "gq": -0.116,
      "share": 0.8,
      "shots": 3674
     },
@@ -665,7 +665,7 @@
    "gf": 3.044,
    "ga": 3.292,
    "xf": 2.96,
-   "xa": 3.304,
+   "xa": 3.305,
    "goalies": [
     {
      "id": 8476932,
@@ -708,13 +708,13 @@
   "VAN": {
    "gf": 2.764,
    "ga": 3.858,
-   "xf": 2.799,
-   "xa": 3.542,
+   "xf": 2.792,
+   "xa": 3.56,
    "goalies": [
     {
      "id": 8482447,
      "name": "L. Meril\u00e4inen",
-     "gq": 0.075,
+     "gq": 0.0756,
      "share": 0.673,
      "shots": 1128
     },
@@ -781,13 +781,13 @@
   "WSH": {
    "gf": 3.406,
    "ga": 3.254,
-   "xf": 3.313,
-   "xa": 3.263,
+   "xf": 3.333,
+   "xa": 3.255,
    "goalies": [
     {
      "id": 8480313,
      "name": "L. Thompson",
-     "gq": -0.09,
+     "gq": -0.0891,
      "share": 0.815,
      "shots": 3026
     },
