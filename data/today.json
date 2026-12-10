@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "generatedAt": "2026-12-09T11:49:00Z",
+ "generatedAt": "2026-12-10T04:58:00Z",
  "source": "api-web.nhle.com schedule + ESPN scoreboard (odds: DraftKings)",
  "games": [
   {
@@ -11,8 +11,12 @@
    "awayName": "Detroit Red Wings",
    "homeName": "New Jersey Devils",
    "venue": "Prudential Center",
-   "state": "FUT",
-   "final": null,
+   "state": "OFF",
+   "final": [
+    1,
+    7,
+    "REG"
+   ],
    "espnId": "401892891",
    "odds": {
     "provider": "DraftKings",
@@ -28,14 +32,11 @@
    "goalies": {
     "away": {
      "name": "Daniil Tarasov",
-     "status": "Confirmed",
-     "source": "RotoWire",
-     "sourceUrl": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-09&refresh=1796816943",
-     "checkedAt": "2026-12-09T11:49:03.678400+00:00"
+     "status": "Confirmed"
     },
     "home": {
      "name": "Connor Hellebuyck",
-     "status": "Expected"
+     "status": "Confirmed"
     }
    },
    "market": {
@@ -591,8 +592,137 @@
     "fetchedAt": "2026-12-09T11:49:00Z",
     "host": "https://gamma-api.polymarket.com"
    },
+   "v4": {
+    "version": "v4.2-independent-goalie-xga",
+    "la": 2.5979,
+    "lh": 3.4984,
+    "ra": 2.3277,
+    "rh": 3.1346,
+    "sim": {
+     "pull3": 0.4
+    },
+    "rateScenarios": [
+     {
+      "label": "legacy team-shot-share goalie proxy",
+      "rates": [
+       2.325928507187364,
+       3.1205942638978788
+      ]
+     }
+    ],
+    "goalieQualityPolicy": "goalie-specific-xga-v1",
+    "goalieIdentityPolicy": "current-roster-id-v1",
+    "betaGq": 0.42519,
+    "calib": 1.0159,
+    "goalies": {
+     "away": {
+      "name": "Daniil Tarasov",
+      "id": 8480193,
+      "gq": -0.0273,
+      "mode": "named",
+      "status": "Confirmed",
+      "candidates": [],
+      "table": [
+       {
+        "id": 8476434,
+        "name": "J. Gibson",
+        "gq": -0.0021,
+        "share": 0.521,
+        "shots": 3035
+       },
+       {
+        "id": 8480193,
+        "name": "D. Tarasov",
+        "gq": -0.0273,
+        "share": 0.468,
+        "shots": 1647
+       }
+      ]
+     },
+     "home": {
+      "name": "Connor Hellebuyck",
+      "id": 8476945,
+      "gq": -0.1152,
+      "mode": "named",
+      "status": "Expected",
+      "candidates": [
+       {
+        "id": 8474596,
+        "name": "Jake Allen",
+        "gq": -0.0125,
+        "mode": "named"
+       },
+       {
+        "id": 8476945,
+        "name": "Connor Hellebuyck",
+        "gq": -0.1152,
+        "mode": "named"
+       }
+      ],
+      "table": [
+       {
+        "id": 8476945,
+        "name": "C. Hellebuyck",
+        "gq": -0.1152,
+        "share": 0.725,
+        "shots": 3720
+       },
+       {
+        "id": 8474596,
+        "name": "J. Allen",
+        "gq": -0.0125,
+        "share": 0.262,
+        "shots": 2349
+       }
+      ]
+     }
+    },
+    "trainedThrough": "2026-12-08",
+    "rest": {
+     "away": 4,
+     "home": 2
+    },
+    "b2b": {
+     "away": 0,
+     "home": 0
+    },
+    "km": {
+     "away": 316,
+     "home": 15
+    },
+    "form": {
+     "away": {
+      "gf": 0.886,
+      "ga": 0.98,
+      "xf": 0.965,
+      "xa": 1.0
+     },
+     "home": {
+      "gf": 1.117,
+      "ga": 0.961,
+      "xf": 1.074,
+      "xa": 0.928
+     }
+    },
+    "recent": {
+     "away": {
+      "gf": 0.894,
+      "ga": 0.992,
+      "xf": 0.959,
+      "xa": 1.008
+     },
+     "home": {
+      "gf": 1.176,
+      "ga": 0.958,
+      "xf": 1.071,
+      "xa": 0.947
+     }
+    },
+    "at": "2026-12-09T11:49:06Z",
+    "frozen": true
+   },
    "availability": {
-    "checkedAt": "2026-12-09T11:49:02.572654+00:00",
+    "checkedAt": "2026-12-10T04:58:00.424826+00:00",
     "source": "ESPN live injuries + NHL current rosters",
     "sides": {
      "away": {
@@ -742,6 +872,18 @@
      "home": {
       "injuries": [
        {
+        "name": "Evan Rodrigues",
+        "position": "C",
+        "status": "Out",
+        "updatedAt": "2026-12-09T16:41Z"
+       },
+       {
+        "name": "Cody Glass",
+        "position": "C",
+        "status": "Out",
+        "updatedAt": "2026-12-09T16:34Z"
+       },
+       {
         "name": "Brett Pesce",
         "position": "D",
         "status": "Injured Reserve",
@@ -752,18 +894,6 @@
         "position": "C",
         "status": "Injured Reserve",
         "updatedAt": "2026-12-08T22:23Z"
-       },
-       {
-        "name": "Cody Glass",
-        "position": "C",
-        "status": "Out",
-        "updatedAt": "2026-12-08T18:28Z"
-       },
-       {
-        "name": "Evan Rodrigues",
-        "position": "C",
-        "status": "Day-To-Day",
-        "updatedAt": "2026-12-08T18:03Z"
        },
        {
         "name": "Jesper Bratt",
@@ -841,6 +971,11 @@
         "name": "Anthony Mantha"
        },
        {
+        "id": 8483397,
+        "position": "C",
+        "name": "Marc McLaughlin"
+       },
+       {
         "id": 8478414,
         "position": "R",
         "name": "Timo Meier"
@@ -856,6 +991,11 @@
         "name": "Evan Rodrigues"
        },
        {
+        "id": 8484834,
+        "position": "L",
+        "name": "Ben Steeves"
+       },
+       {
         "id": 8479362,
         "position": "L",
         "name": "Riley Tufte"
@@ -869,6 +1009,11 @@
         "id": 8475455,
         "position": "D",
         "name": "Brenden Dillon"
+       },
+       {
+        "id": 8482194,
+        "position": "D",
+        "name": "Ethan Edwards"
        },
        {
         "id": 8476462,
@@ -914,158 +1059,8 @@
      }
     },
     "problems": [],
-    "goalieNews": {
-     "checkedAt": "2026-12-09T11:49:03.678400+00:00",
-     "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-09&refresh=1796816943",
-     "status": "available",
-     "sides": {
-      "away": {
-       "name": "Daniil Tarasov",
-       "status": "Confirmed",
-       "resolution": "confirmed",
-       "playerId": 8480193
-      },
-      "home": {
-       "name": "Connor Hellebuyck",
-       "status": "Expected",
-       "resolution": "agrees",
-       "playerId": 8476945
-      }
-     }
-    },
-    "skaterModelStatus": "unavailable",
-    "skaterModelReason": "NJD insufficient verified roster depth for expected 12F/6D or 11F/7D lineup",
     "skaterNote": null,
-    "blockReason": "Skater adjustment unavailable: NJD insufficient verified roster depth for expected 12F/6D or 11F/7D lineup"
-   },
-   "v4": {
-    "version": "v4.2-independent-goalie-xga",
-    "la": 2.5979,
-    "lh": 3.4984,
-    "ra": 2.3277,
-    "rh": 3.1346,
-    "sim": {
-     "pull3": 0.4
-    },
-    "rateScenarios": [
-     {
-      "label": "legacy team-shot-share goalie proxy",
-      "rates": [
-       2.325928507187364,
-       3.1205942638978788
-      ]
-     }
-    ],
-    "goalieQualityPolicy": "goalie-specific-xga-v1",
-    "goalieIdentityPolicy": "current-roster-id-v1",
-    "betaGq": 0.42519,
-    "calib": 1.0159,
-    "goalies": {
-     "away": {
-      "name": "Daniil Tarasov",
-      "id": 8480193,
-      "gq": -0.0273,
-      "mode": "named",
-      "status": "Confirmed",
-      "candidates": [],
-      "table": [
-       {
-        "id": 8476434,
-        "name": "J. Gibson",
-        "gq": -0.0021,
-        "share": 0.521,
-        "shots": 3035
-       },
-       {
-        "id": 8480193,
-        "name": "D. Tarasov",
-        "gq": -0.0273,
-        "share": 0.468,
-        "shots": 1647
-       }
-      ]
-     },
-     "home": {
-      "name": "Connor Hellebuyck",
-      "id": 8476945,
-      "gq": -0.1152,
-      "mode": "named",
-      "status": "Expected",
-      "candidates": [
-       {
-        "id": 8474596,
-        "name": "Jake Allen",
-        "gq": -0.0125,
-        "mode": "named"
-       },
-       {
-        "id": 8476945,
-        "name": "Connor Hellebuyck",
-        "gq": -0.1152,
-        "mode": "named"
-       }
-      ],
-      "table": [
-       {
-        "id": 8476945,
-        "name": "C. Hellebuyck",
-        "gq": -0.1152,
-        "share": 0.725,
-        "shots": 3720
-       },
-       {
-        "id": 8474596,
-        "name": "J. Allen",
-        "gq": -0.0125,
-        "share": 0.262,
-        "shots": 2349
-       }
-      ]
-     }
-    },
-    "trainedThrough": "2026-12-08",
-    "rest": {
-     "away": 4,
-     "home": 2
-    },
-    "b2b": {
-     "away": 0,
-     "home": 0
-    },
-    "km": {
-     "away": 316,
-     "home": 15
-    },
-    "form": {
-     "away": {
-      "gf": 0.886,
-      "ga": 0.98,
-      "xf": 0.965,
-      "xa": 1.0
-     },
-     "home": {
-      "gf": 1.117,
-      "ga": 0.961,
-      "xf": 1.074,
-      "xa": 0.928
-     }
-    },
-    "recent": {
-     "away": {
-      "gf": 0.894,
-      "ga": 0.992,
-      "xf": 0.959,
-      "xa": 1.008
-     },
-     "home": {
-      "gf": 1.176,
-      "ga": 0.958,
-      "xf": 1.071,
-      "xa": 0.947
-     }
-    },
-    "at": "2026-12-09T11:49:06Z"
+    "blockReason": "NJD recent skater absences not individually modeled: Evan Rodrigues, Cody Glass"
    }
   },
   {
@@ -1076,8 +1071,12 @@
    "awayName": "Toronto Maple Leafs",
    "homeName": "Dallas Stars",
    "venue": "American Airlines Center",
-   "state": "FUT",
-   "final": null,
+   "state": "OFF",
+   "final": [
+    0,
+    3,
+    "REG"
+   ],
    "espnId": "401892892",
    "odds": {
     "provider": "DraftKings",
@@ -1092,12 +1091,12 @@
    },
    "goalies": {
     "away": {
-     "name": "Anthony Stolarz",
-     "status": "Expected"
+     "name": "Sergei Bobrovsky",
+     "status": "Confirmed"
     },
     "home": {
      "name": "Jake Oettinger",
-     "status": "Expected"
+     "status": "Confirmed"
     }
    },
    "market": {
@@ -1653,726 +1652,6 @@
     "fetchedAt": "2026-12-09T11:49:00Z",
     "host": "https://gamma-api.polymarket.com"
    },
-   "availability": {
-    "checkedAt": "2026-12-09T11:49:02.572654+00:00",
-    "source": "ESPN live injuries + NHL current rosters",
-    "sides": {
-     "away": {
-      "injuries": [
-       {
-        "name": "Cole McWard",
-        "position": "D",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-12-08T17:43Z"
-       },
-       {
-        "name": "Oliver Ekman-Larsson",
-        "position": "D",
-        "status": "Day-To-Day",
-        "updatedAt": "2026-12-08T15:45Z"
-       },
-       {
-        "name": "Gavin McKenna",
-        "position": "LW",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-12-08T15:43Z"
-       },
-       {
-        "name": "Chris Tanev",
-        "position": "D",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-11-30T16:35Z"
-       },
-       {
-        "name": "Miles Wood",
-        "position": "LW",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-10-29T00:11Z"
-       },
-       {
-        "name": "Marshall Rifai",
-        "position": "D",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-10-23T02:22Z"
-       },
-       {
-        "name": "Max Domi",
-        "position": "C",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-09-30T18:51Z"
-       },
-       {
-        "name": "Cade Webber",
-        "position": "D",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-09-29T14:55Z"
-       },
-       {
-        "name": "Elvis Merzlikins",
-        "position": "G",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-09-29T14:24Z"
-       },
-       {
-        "name": "William Villeneuve",
-        "position": "D",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-09-29T04:30Z"
-       }
-      ],
-      "roster": [
-       {
-        "id": 8476927,
-        "position": "C",
-        "name": "Teddy Blueger"
-       },
-       {
-        "id": 8484158,
-        "position": "R",
-        "name": "Easton Cowan"
-       },
-       {
-        "id": 8479520,
-        "position": "L",
-        "name": "Brandon Duhaime"
-       },
-       {
-        "id": 8485467,
-        "position": "C",
-        "name": "Luke Haymes"
-       },
-       {
-        "id": 8478057,
-        "position": "C",
-        "name": "Dakota Joshua"
-       },
-       {
-        "id": 8479772,
-        "position": "R",
-        "name": "Zack MacEwen"
-       },
-       {
-        "id": 8480893,
-        "position": "R",
-        "name": "Kirill Marchenko"
-       },
-       {
-        "id": 8479318,
-        "position": "C",
-        "name": "Auston Matthews"
-       },
-       {
-        "id": 8486067,
-        "position": "L",
-        "name": "Gavin McKenna"
-       },
-       {
-        "id": 8477939,
-        "position": "R",
-        "name": "William Nylander"
-       },
-       {
-        "id": 8477426,
-        "position": "L",
-        "name": "Nick Paul"
-       },
-       {
-        "id": 8478458,
-        "position": "C",
-        "name": "Jack Roslovic"
-       },
-       {
-        "id": 8476925,
-        "position": "C",
-        "name": "Colton Sissons"
-       },
-       {
-        "id": 8475166,
-        "position": "C",
-        "name": "John Tavares"
-       },
-       {
-        "id": 8477425,
-        "position": "L",
-        "name": "Miles Wood"
-       },
-       {
-        "id": 8483565,
-        "position": "D",
-        "name": "Nick Blankenburg"
-       },
-       {
-        "id": 8484464,
-        "position": "D",
-        "name": "Noah Chadwick"
-       },
-       {
-        "id": 8475171,
-        "position": "D",
-        "name": "Oliver Ekman-Larsson"
-       },
-       {
-        "id": 8476931,
-        "position": "D",
-        "name": "Jake McCabe"
-       },
-       {
-        "id": 8484287,
-        "position": "D",
-        "name": "Cole McWard"
-       },
-       {
-        "id": 8477541,
-        "position": "D",
-        "name": "Dakota Mermis"
-       },
-       {
-        "id": 8478178,
-        "position": "D",
-        "name": "Darren Raddysh"
-       },
-       {
-        "id": 8476853,
-        "position": "D",
-        "name": "Morgan Rielly"
-       },
-       {
-        "id": 8483546,
-        "position": "D",
-        "name": "Marshall Rifai"
-       },
-       {
-        "id": 8479442,
-        "position": "D",
-        "name": "Troy Stecher"
-       },
-       {
-        "id": 8475690,
-        "position": "D",
-        "name": "Chris Tanev"
-       },
-       {
-        "id": 8475683,
-        "position": "G",
-        "name": "Sergei Bobrovsky"
-       },
-       {
-        "id": 8476932,
-        "position": "G",
-        "name": "Anthony Stolarz"
-       }
-      ]
-     },
-     "home": {
-      "injuries": [
-       {
-        "name": "Kyle Capobianco",
-        "position": "D",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-12-08T18:41Z"
-       },
-       {
-        "name": "Radek Faksa",
-        "position": "C",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-12-07T18:34Z"
-       },
-       {
-        "name": "Matt Duchene",
-        "position": "C",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-12-07T18:34Z"
-       },
-       {
-        "name": "Lian Bichsel",
-        "position": "D",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-12-07T18:32Z"
-       }
-      ],
-      "roster": [
-       {
-        "id": 8473994,
-        "position": "L",
-        "name": "Jamie Benn"
-       },
-       {
-        "id": 8476278,
-        "position": "C",
-        "name": "Colin Blackwell"
-       },
-       {
-        "id": 8480840,
-        "position": "C",
-        "name": "Oskar B\u00e4ck"
-       },
-       {
-        "id": 8475168,
-        "position": "C",
-        "name": "Matt Duchene"
-       },
-       {
-        "id": 8476889,
-        "position": "C",
-        "name": "Radek Faksa"
-       },
-       {
-        "id": 8478449,
-        "position": "C",
-        "name": "Roope Hintz"
-       },
-       {
-        "id": 8484829,
-        "position": "C",
-        "name": "Justin Hryckowian"
-       },
-       {
-        "id": 8484938,
-        "position": "R",
-        "name": "Arttu Hyry"
-       },
-       {
-        "id": 8482740,
-        "position": "C",
-        "name": "Wyatt Johnston"
-       },
-       {
-        "id": 8481641,
-        "position": "L",
-        "name": "Joel Kiviranta"
-       },
-       {
-        "id": 8474102,
-        "position": "L",
-        "name": "David Perron"
-       },
-       {
-        "id": 8478420,
-        "position": "R",
-        "name": "Mikko Rantanen"
-       },
-       {
-        "id": 8480027,
-        "position": "L",
-        "name": "Jason Robertson"
-       },
-       {
-        "id": 8475794,
-        "position": "C",
-        "name": "Tyler Seguin"
-       },
-       {
-        "id": 8479351,
-        "position": "C",
-        "name": "Sam Steel"
-       },
-       {
-        "id": 8483425,
-        "position": "D",
-        "name": "Lian Bichsel"
-       },
-       {
-        "id": 8477335,
-        "position": "D",
-        "name": "Kyle Burroughs"
-       },
-       {
-        "id": 8478476,
-        "position": "D",
-        "name": "Kyle Capobianco"
-       },
-       {
-        "id": 8481581,
-        "position": "D",
-        "name": "Thomas Harley"
-       },
-       {
-        "id": 8480036,
-        "position": "D",
-        "name": "Miro Heiskanen"
-       },
-       {
-        "id": 8476902,
-        "position": "D",
-        "name": "Esa Lindell"
-       },
-       {
-        "id": 8480878,
-        "position": "D",
-        "name": "Nils Lundkvist"
-       },
-       {
-        "id": 8474574,
-        "position": "D",
-        "name": "Tyler Myers"
-       },
-       {
-        "id": 8485468,
-        "position": "D",
-        "name": "Trey Taylor"
-       },
-       {
-        "id": 8479193,
-        "position": "G",
-        "name": "Casey DeSmith"
-       },
-       {
-        "id": 8479979,
-        "position": "G",
-        "name": "Jake Oettinger"
-       }
-      ]
-     }
-    },
-    "problems": [],
-    "goalieNews": {
-     "checkedAt": "2026-12-09T11:49:03.678400+00:00",
-     "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-09&refresh=1796816943",
-     "status": "available",
-     "sides": {
-      "away": {
-       "name": "Anthony Stolarz",
-       "status": "Expected",
-       "resolution": "agrees",
-       "playerId": 8476932
-      },
-      "home": {
-       "name": "Jake Oettinger",
-       "status": "Expected",
-       "resolution": "agrees",
-       "playerId": 8479979
-      }
-     }
-    },
-    "skaterAdjustment": {
-     "policy": "skater-context-sensitivity-v1",
-     "dataThrough": "2026-12-08",
-     "baseGoals": [
-      2.5765,
-      3.5091
-     ],
-     "adjustedGoals": [
-      2.6068138583818974,
-      3.5189169986989755
-     ],
-     "featureDelta": [
-      0.35053992819460356,
-      0.12449585052395579
-     ],
-     "priorOnlyPlayers": {
-      "away": [],
-      "home": []
-     },
-     "lineupStatus": "EXPECTED \u2014 ranked by prior ice time; not confirmed game-day actives",
-     "sides": {
-      "away": {
-       "players": [
-        {
-         "id": 8479318,
-         "position": "C",
-         "name": "Auston Matthews"
-        },
-        {
-         "id": 8477939,
-         "position": "R",
-         "name": "William Nylander"
-        },
-        {
-         "id": 8480893,
-         "position": "R",
-         "name": "Kirill Marchenko"
-        },
-        {
-         "id": 8475166,
-         "position": "C",
-         "name": "John Tavares"
-        },
-        {
-         "id": 8478458,
-         "position": "C",
-         "name": "Jack Roslovic"
-        },
-        {
-         "id": 8484158,
-         "position": "R",
-         "name": "Easton Cowan"
-        },
-        {
-         "id": 8477426,
-         "position": "L",
-         "name": "Nick Paul"
-        },
-        {
-         "id": 8476927,
-         "position": "C",
-         "name": "Teddy Blueger"
-        },
-        {
-         "id": 8476925,
-         "position": "C",
-         "name": "Colton Sissons"
-        },
-        {
-         "id": 8485467,
-         "position": "C",
-         "name": "Luke Haymes"
-        },
-        {
-         "id": 8478057,
-         "position": "C",
-         "name": "Dakota Joshua"
-        },
-        {
-         "id": 8479520,
-         "position": "L",
-         "name": "Brandon Duhaime"
-        },
-        {
-         "id": 8476931,
-         "position": "D",
-         "name": "Jake McCabe"
-        },
-        {
-         "id": 8478178,
-         "position": "D",
-         "name": "Darren Raddysh"
-        },
-        {
-         "id": 8476853,
-         "position": "D",
-         "name": "Morgan Rielly"
-        },
-        {
-         "id": 8475171,
-         "position": "D",
-         "name": "Oliver Ekman-Larsson"
-        },
-        {
-         "id": 8483565,
-         "position": "D",
-         "name": "Nick Blankenburg"
-        },
-        {
-         "id": 8479442,
-         "position": "D",
-         "name": "Troy Stecher"
-        }
-       ],
-       "absences": [
-        {
-         "name": "Cole McWard",
-         "id": 8484287,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.0581,
-         "productionAbovePositionMean": -0.0355
-        },
-        {
-         "name": "Oliver Ekman-Larsson",
-         "id": 8475171,
-         "status": "Day-To-Day",
-         "baselineParticipation": 0.9524,
-         "productionAbovePositionMean": 0.0036
-        },
-        {
-         "name": "Gavin McKenna",
-         "id": 8486067,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.7914,
-         "productionAbovePositionMean": 0.0499
-        },
-        {
-         "name": "Chris Tanev",
-         "id": 8475690,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.4308,
-         "productionAbovePositionMean": -0.0654
-        },
-        {
-         "name": "Miles Wood",
-         "id": 8477425,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.0,
-         "productionAbovePositionMean": -0.1301
-        },
-        {
-         "name": "Marshall Rifai",
-         "id": 8483546,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.0452,
-         "productionAbovePositionMean": 0.0192
-        },
-        {
-         "name": "Max Domi",
-         "id": 8477503,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.1667,
-         "productionAbovePositionMean": -0.0623
-        },
-        {
-         "name": "Cade Webber",
-         "id": null,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.0,
-         "productionAbovePositionMean": null,
-         "note": "not on current official roster and no recorded participation; no baseline contribution to remove"
-        },
-        {
-         "name": "William Villeneuve",
-         "id": 8482174,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.0146,
-         "productionAbovePositionMean": -0.0198
-        }
-       ]
-      },
-      "home": {
-       "players": [
-        {
-         "id": 8478420,
-         "position": "R",
-         "name": "Mikko Rantanen"
-        },
-        {
-         "id": 8482740,
-         "position": "C",
-         "name": "Wyatt Johnston"
-        },
-        {
-         "id": 8480027,
-         "position": "L",
-         "name": "Jason Robertson"
-        },
-        {
-         "id": 8478449,
-         "position": "C",
-         "name": "Roope Hintz"
-        },
-        {
-         "id": 8475794,
-         "position": "C",
-         "name": "Tyler Seguin"
-        },
-        {
-         "id": 8479351,
-         "position": "C",
-         "name": "Sam Steel"
-        },
-        {
-         "id": 8473994,
-         "position": "L",
-         "name": "Jamie Benn"
-        },
-        {
-         "id": 8484829,
-         "position": "C",
-         "name": "Justin Hryckowian"
-        },
-        {
-         "id": 8484938,
-         "position": "R",
-         "name": "Arttu Hyry"
-        },
-        {
-         "id": 8474102,
-         "position": "L",
-         "name": "David Perron"
-        },
-        {
-         "id": 8480840,
-         "position": "C",
-         "name": "Oskar B\u00e4ck"
-        },
-        {
-         "id": 8476278,
-         "position": "C",
-         "name": "Colin Blackwell"
-        },
-        {
-         "id": 8480036,
-         "position": "D",
-         "name": "Miro Heiskanen"
-        },
-        {
-         "id": 8481581,
-         "position": "D",
-         "name": "Thomas Harley"
-        },
-        {
-         "id": 8476902,
-         "position": "D",
-         "name": "Esa Lindell"
-        },
-        {
-         "id": 8474574,
-         "position": "D",
-         "name": "Tyler Myers"
-        },
-        {
-         "id": 8480878,
-         "position": "D",
-         "name": "Nils Lundkvist"
-        },
-        {
-         "id": 8485468,
-         "position": "D",
-         "name": "Trey Taylor"
-        }
-       ],
-       "absences": [
-        {
-         "name": "Kyle Capobianco",
-         "id": 8478476,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.1768,
-         "productionAbovePositionMean": -0.0723
-        },
-        {
-         "name": "Radek Faksa",
-         "id": 8476889,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.7231,
-         "productionAbovePositionMean": -0.1939
-        },
-        {
-         "name": "Matt Duchene",
-         "id": 8475168,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.1607,
-         "productionAbovePositionMean": 0.194
-        },
-        {
-         "name": "Lian Bichsel",
-         "id": 8483425,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.5471,
-         "productionAbovePositionMean": -0.077
-        }
-       ]
-      }
-     },
-     "scenarios": [
-      {
-       "label": "unadjusted team baseline",
-       "rates": [
-        2.3085,
-        3.1442
-       ]
-      },
-      {
-       "label": "TOR questionable skaters OUT",
-       "rates": [
-        2.330372775970285,
-        3.1538656685796704
-       ]
-      }
-     ]
-    },
-    "skaterModelStatus": "adjusted",
-    "skaterCheckedAt": "2026-12-09T11:49:06.318560+00:00",
-    "skaterNote": null,
-    "blockReason": null
-   },
    "v4": {
     "version": "v4.2-independent-goalie-xga-skater-v1",
     "la": 2.6068,
@@ -2835,7 +2114,383 @@
        ]
       }
      ]
-    }
+    },
+    "frozen": true
+   },
+   "availability": {
+    "checkedAt": "2026-12-10T04:58:00.424826+00:00",
+    "source": "ESPN live injuries + NHL current rosters",
+    "sides": {
+     "away": {
+      "injuries": [
+       {
+        "name": "Oliver Ekman-Larsson",
+        "position": "D",
+        "status": "Out",
+        "updatedAt": "2026-12-10T00:18Z"
+       },
+       {
+        "name": "Cole McWard",
+        "position": "D",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-12-08T17:43Z"
+       },
+       {
+        "name": "Gavin McKenna",
+        "position": "LW",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-12-08T15:43Z"
+       },
+       {
+        "name": "Chris Tanev",
+        "position": "D",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-11-30T16:35Z"
+       },
+       {
+        "name": "Miles Wood",
+        "position": "LW",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-10-29T00:11Z"
+       },
+       {
+        "name": "Marshall Rifai",
+        "position": "D",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-10-23T02:22Z"
+       },
+       {
+        "name": "Max Domi",
+        "position": "C",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-09-30T18:51Z"
+       },
+       {
+        "name": "Cade Webber",
+        "position": "D",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-09-29T14:55Z"
+       },
+       {
+        "name": "Elvis Merzlikins",
+        "position": "G",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-09-29T14:24Z"
+       },
+       {
+        "name": "William Villeneuve",
+        "position": "D",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-09-29T04:30Z"
+       }
+      ],
+      "roster": [
+       {
+        "id": 8476927,
+        "position": "C",
+        "name": "Teddy Blueger"
+       },
+       {
+        "id": 8484158,
+        "position": "R",
+        "name": "Easton Cowan"
+       },
+       {
+        "id": 8479520,
+        "position": "L",
+        "name": "Brandon Duhaime"
+       },
+       {
+        "id": 8485467,
+        "position": "C",
+        "name": "Luke Haymes"
+       },
+       {
+        "id": 8478057,
+        "position": "C",
+        "name": "Dakota Joshua"
+       },
+       {
+        "id": 8479772,
+        "position": "R",
+        "name": "Zack MacEwen"
+       },
+       {
+        "id": 8480893,
+        "position": "R",
+        "name": "Kirill Marchenko"
+       },
+       {
+        "id": 8479318,
+        "position": "C",
+        "name": "Auston Matthews"
+       },
+       {
+        "id": 8486067,
+        "position": "L",
+        "name": "Gavin McKenna"
+       },
+       {
+        "id": 8477939,
+        "position": "R",
+        "name": "William Nylander"
+       },
+       {
+        "id": 8477426,
+        "position": "L",
+        "name": "Nick Paul"
+       },
+       {
+        "id": 8478458,
+        "position": "C",
+        "name": "Jack Roslovic"
+       },
+       {
+        "id": 8476925,
+        "position": "C",
+        "name": "Colton Sissons"
+       },
+       {
+        "id": 8475166,
+        "position": "C",
+        "name": "John Tavares"
+       },
+       {
+        "id": 8477425,
+        "position": "L",
+        "name": "Miles Wood"
+       },
+       {
+        "id": 8483565,
+        "position": "D",
+        "name": "Nick Blankenburg"
+       },
+       {
+        "id": 8484464,
+        "position": "D",
+        "name": "Noah Chadwick"
+       },
+       {
+        "id": 8475171,
+        "position": "D",
+        "name": "Oliver Ekman-Larsson"
+       },
+       {
+        "id": 8476931,
+        "position": "D",
+        "name": "Jake McCabe"
+       },
+       {
+        "id": 8484287,
+        "position": "D",
+        "name": "Cole McWard"
+       },
+       {
+        "id": 8477541,
+        "position": "D",
+        "name": "Dakota Mermis"
+       },
+       {
+        "id": 8478178,
+        "position": "D",
+        "name": "Darren Raddysh"
+       },
+       {
+        "id": 8476853,
+        "position": "D",
+        "name": "Morgan Rielly"
+       },
+       {
+        "id": 8483546,
+        "position": "D",
+        "name": "Marshall Rifai"
+       },
+       {
+        "id": 8479442,
+        "position": "D",
+        "name": "Troy Stecher"
+       },
+       {
+        "id": 8475690,
+        "position": "D",
+        "name": "Chris Tanev"
+       },
+       {
+        "id": 8475683,
+        "position": "G",
+        "name": "Sergei Bobrovsky"
+       },
+       {
+        "id": 8476932,
+        "position": "G",
+        "name": "Anthony Stolarz"
+       }
+      ]
+     },
+     "home": {
+      "injuries": [
+       {
+        "name": "Kyle Capobianco",
+        "position": "D",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-12-08T18:41Z"
+       },
+       {
+        "name": "Radek Faksa",
+        "position": "C",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-12-07T18:34Z"
+       },
+       {
+        "name": "Matt Duchene",
+        "position": "C",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-12-07T18:34Z"
+       },
+       {
+        "name": "Lian Bichsel",
+        "position": "D",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-12-07T18:32Z"
+       }
+      ],
+      "roster": [
+       {
+        "id": 8473994,
+        "position": "L",
+        "name": "Jamie Benn"
+       },
+       {
+        "id": 8476278,
+        "position": "C",
+        "name": "Colin Blackwell"
+       },
+       {
+        "id": 8480840,
+        "position": "C",
+        "name": "Oskar B\u00e4ck"
+       },
+       {
+        "id": 8475168,
+        "position": "C",
+        "name": "Matt Duchene"
+       },
+       {
+        "id": 8476889,
+        "position": "C",
+        "name": "Radek Faksa"
+       },
+       {
+        "id": 8478449,
+        "position": "C",
+        "name": "Roope Hintz"
+       },
+       {
+        "id": 8484829,
+        "position": "C",
+        "name": "Justin Hryckowian"
+       },
+       {
+        "id": 8484938,
+        "position": "R",
+        "name": "Arttu Hyry"
+       },
+       {
+        "id": 8482740,
+        "position": "C",
+        "name": "Wyatt Johnston"
+       },
+       {
+        "id": 8481641,
+        "position": "L",
+        "name": "Joel Kiviranta"
+       },
+       {
+        "id": 8474102,
+        "position": "L",
+        "name": "David Perron"
+       },
+       {
+        "id": 8478420,
+        "position": "R",
+        "name": "Mikko Rantanen"
+       },
+       {
+        "id": 8480027,
+        "position": "L",
+        "name": "Jason Robertson"
+       },
+       {
+        "id": 8475794,
+        "position": "C",
+        "name": "Tyler Seguin"
+       },
+       {
+        "id": 8479351,
+        "position": "C",
+        "name": "Sam Steel"
+       },
+       {
+        "id": 8483425,
+        "position": "D",
+        "name": "Lian Bichsel"
+       },
+       {
+        "id": 8477335,
+        "position": "D",
+        "name": "Kyle Burroughs"
+       },
+       {
+        "id": 8478476,
+        "position": "D",
+        "name": "Kyle Capobianco"
+       },
+       {
+        "id": 8481581,
+        "position": "D",
+        "name": "Thomas Harley"
+       },
+       {
+        "id": 8480036,
+        "position": "D",
+        "name": "Miro Heiskanen"
+       },
+       {
+        "id": 8476902,
+        "position": "D",
+        "name": "Esa Lindell"
+       },
+       {
+        "id": 8480878,
+        "position": "D",
+        "name": "Nils Lundkvist"
+       },
+       {
+        "id": 8474574,
+        "position": "D",
+        "name": "Tyler Myers"
+       },
+       {
+        "id": 8485468,
+        "position": "D",
+        "name": "Trey Taylor"
+       },
+       {
+        "id": 8479193,
+        "position": "G",
+        "name": "Casey DeSmith"
+       },
+       {
+        "id": 8479979,
+        "position": "G",
+        "name": "Jake Oettinger"
+       }
+      ]
+     }
+    },
+    "problems": [],
+    "skaterNote": null,
+    "blockReason": "TOR recent skater absences not individually modeled: Oliver Ekman-Larsson"
    }
   },
   {
@@ -2846,7 +2501,7 @@
    "awayName": "San Jose Sharks",
    "homeName": "Los Angeles Kings",
    "venue": "Crypto.com Arena",
-   "state": "FUT",
+   "state": "LIVE",
    "final": null,
    "espnId": "401892893",
    "odds": {
@@ -2862,12 +2517,12 @@
    },
    "goalies": {
     "away": {
-     "name": "Alex Nedeljkovic",
-     "status": "Expected"
+     "name": "Yaroslav Askarov",
+     "status": "Confirmed"
     },
     "home": {
      "name": "Darcy Kuemper",
-     "status": "Expected"
+     "status": "Confirmed"
     }
    },
    "market": {
@@ -3423,567 +3078,6 @@
     "fetchedAt": "2026-12-09T11:49:00Z",
     "host": "https://gamma-api.polymarket.com"
    },
-   "availability": {
-    "checkedAt": "2026-12-09T11:49:02.572654+00:00",
-    "source": "ESPN live injuries + NHL current rosters",
-    "sides": {
-     "away": {
-      "injuries": [
-       {
-        "name": "Mason Marchment",
-        "position": "LW",
-        "status": "Out",
-        "updatedAt": "2026-12-08T20:02Z"
-       },
-       {
-        "name": "Igor Chernyshov",
-        "position": "LW",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-11-15T23:51Z"
-       },
-       {
-        "name": "Quentin Musty",
-        "position": "LW",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-11-15T23:51Z"
-       },
-       {
-        "name": "Kyle Keyser",
-        "position": "G",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-09-28T22:10Z"
-       }
-      ],
-      "roster": [
-       {
-        "id": 8484801,
-        "position": "C",
-        "name": "Macklin Celebrini"
-       },
-       {
-        "id": 8484994,
-        "position": "L",
-        "name": "Igor Chernyshov"
-       },
-       {
-        "id": 8480848,
-        "position": "C",
-        "name": "Ty Dellandrea"
-       },
-       {
-        "id": 8478874,
-        "position": "R",
-        "name": "Adam Gaudette"
-       },
-       {
-        "id": 8476624,
-        "position": "C",
-        "name": "Barclay Goodrow"
-       },
-       {
-        "id": 8484911,
-        "position": "R",
-        "name": "Collin Graf"
-       },
-       {
-        "id": 8483481,
-        "position": "C",
-        "name": "Cam Lund"
-       },
-       {
-        "id": 8478975,
-        "position": "L",
-        "name": "Mason Marchment"
-       },
-       {
-        "id": 8485402,
-        "position": "C",
-        "name": "Michael Misa"
-       },
-       {
-        "id": 8482859,
-        "position": "C",
-        "name": "Zack Ostapchuk"
-       },
-       {
-        "id": 8480748,
-        "position": "L",
-        "name": "Kiefer Sherwood"
-       },
-       {
-        "id": 8484227,
-        "position": "C",
-        "name": "Will Smith"
-       },
-       {
-        "id": 8486103,
-        "position": "L",
-        "name": "Ivar Stenberg"
-       },
-       {
-        "id": 8475726,
-        "position": "C",
-        "name": "Tyler Toffoli"
-       },
-       {
-        "id": 8477505,
-        "position": "C",
-        "name": "Alexander Wennberg"
-       },
-       {
-        "id": 8482700,
-        "position": "D",
-        "name": "Nolan Allan"
-       },
-       {
-        "id": 8484152,
-        "position": "D",
-        "name": "Luca Cagnoni"
-       },
-       {
-        "id": 8484806,
-        "position": "D",
-        "name": "Sam Dickinson"
-       },
-       {
-        "id": 8480891,
-        "position": "D",
-        "name": "Michael Kesselring"
-       },
-       {
-        "id": 8477498,
-        "position": "D",
-        "name": "Darnell Nurse"
-       },
-       {
-        "id": 8475200,
-        "position": "D",
-        "name": "Dmitry Orlov"
-       },
-       {
-        "id": 8476885,
-        "position": "D",
-        "name": "Jacob Trouba"
-       },
-       {
-        "id": 8482137,
-        "position": "G",
-        "name": "Yaroslav Askarov"
-       },
-       {
-        "id": 8477968,
-        "position": "G",
-        "name": "Alex Nedeljkovic"
-       }
-      ]
-     },
-     "home": {
-      "injuries": [
-       {
-        "name": "Erik Gustafsson",
-        "position": "D",
-        "status": "Injured Reserve",
-        "updatedAt": "2026-11-23T22:00Z"
-       }
-      ],
-      "roster": [
-       {
-        "id": 8476469,
-        "position": "R",
-        "name": "Joel Armia"
-       },
-       {
-        "id": 8482124,
-        "position": "R",
-        "name": "Quinton Byfield"
-       },
-       {
-        "id": 8477942,
-        "position": "L",
-        "name": "Kevin Fiala"
-       },
-       {
-        "id": 8475287,
-        "position": "L",
-        "name": "Erik Haula"
-       },
-       {
-        "id": 8482726,
-        "position": "C",
-        "name": "Samuel Helenius"
-       },
-       {
-        "id": 8477960,
-        "position": "R",
-        "name": "Adrian Kempe"
-       },
-       {
-        "id": 8482155,
-        "position": "R",
-        "name": "Alex Laferriere"
-       },
-       {
-        "id": 8476872,
-        "position": "C",
-        "name": "Scott Laughton"
-       },
-       {
-        "id": 8481732,
-        "position": "L",
-        "name": "Andre Lee"
-       },
-       {
-        "id": 8479675,
-        "position": "L",
-        "name": "Trevor Moore"
-       },
-       {
-        "id": 8478550,
-        "position": "L",
-        "name": "Artemi Panarin"
-       },
-       {
-        "id": 8470621,
-        "position": "R",
-        "name": "Corey Perry"
-       },
-       {
-        "id": 8481532,
-        "position": "C",
-        "name": "Alex Turcotte"
-       },
-       {
-        "id": 8475692,
-        "position": "R",
-        "name": "Mats Zuccarello"
-       },
-       {
-        "id": 8479998,
-        "position": "D",
-        "name": "Mikey Anderson"
-       },
-       {
-        "id": 8476879,
-        "position": "D",
-        "name": "Cody Ceci"
-       },
-       {
-        "id": 8482730,
-        "position": "D",
-        "name": "Brandt Clarke"
-       },
-       {
-        "id": 8474563,
-        "position": "D",
-        "name": "Drew Doughty"
-       },
-       {
-        "id": 8475208,
-        "position": "D",
-        "name": "Brian Dumoulin"
-       },
-       {
-        "id": 8476441,
-        "position": "D",
-        "name": "Joel Edmundson"
-       },
-       {
-        "id": 8476979,
-        "position": "D",
-        "name": "Erik Gustafsson"
-       },
-       {
-        "id": 8476341,
-        "position": "G",
-        "name": "Anton Forsberg"
-       },
-       {
-        "id": 8475311,
-        "position": "G",
-        "name": "Darcy Kuemper"
-       }
-      ]
-     }
-    },
-    "problems": [],
-    "goalieNews": {
-     "checkedAt": "2026-12-09T11:49:03.678400+00:00",
-     "source": "RotoWire starting goalies",
-     "url": "https://www.rotowire.com/hockey/tables/projected-goalies.php?date=2026-12-09&refresh=1796816943",
-     "status": "available",
-     "sides": {
-      "away": {
-       "name": "Alex Nedeljkovic",
-       "status": "Expected",
-       "resolution": "agrees",
-       "playerId": 8477968
-      },
-      "home": {
-       "name": "Darcy Kuemper",
-       "status": "Expected",
-       "resolution": "agrees",
-       "playerId": 8475311
-      }
-     }
-    },
-    "skaterAdjustment": {
-     "policy": "skater-context-sensitivity-v1",
-     "dataThrough": "2026-12-08",
-     "baseGoals": [
-      2.6794,
-      3.8209
-     ],
-     "adjustedGoals": [
-      2.6773707095957016,
-      3.8667592152608745
-     ],
-     "featureDelta": [
-      0.022067019930253964,
-      0.3442151293937613
-     ],
-     "priorOnlyPlayers": {
-      "away": [],
-      "home": []
-     },
-     "lineupStatus": "EXPECTED \u2014 ranked by prior ice time; not confirmed game-day actives",
-     "sides": {
-      "away": {
-       "players": [
-        {
-         "id": 8484801,
-         "position": "C",
-         "name": "Macklin Celebrini"
-        },
-        {
-         "id": 8477505,
-         "position": "C",
-         "name": "Alexander Wennberg"
-        },
-        {
-         "id": 8484227,
-         "position": "C",
-         "name": "Will Smith"
-        },
-        {
-         "id": 8486103,
-         "position": "L",
-         "name": "Ivar Stenberg"
-        },
-        {
-         "id": 8484911,
-         "position": "R",
-         "name": "Collin Graf"
-        },
-        {
-         "id": 8480748,
-         "position": "L",
-         "name": "Kiefer Sherwood"
-        },
-        {
-         "id": 8475726,
-         "position": "C",
-         "name": "Tyler Toffoli"
-        },
-        {
-         "id": 8485402,
-         "position": "C",
-         "name": "Michael Misa"
-        },
-        {
-         "id": 8480848,
-         "position": "C",
-         "name": "Ty Dellandrea"
-        },
-        {
-         "id": 8476624,
-         "position": "C",
-         "name": "Barclay Goodrow"
-        },
-        {
-         "id": 8483481,
-         "position": "C",
-         "name": "Cam Lund"
-        },
-        {
-         "id": 8478874,
-         "position": "R",
-         "name": "Adam Gaudette"
-        },
-        {
-         "id": 8476885,
-         "position": "D",
-         "name": "Jacob Trouba"
-        },
-        {
-         "id": 8477498,
-         "position": "D",
-         "name": "Darnell Nurse"
-        },
-        {
-         "id": 8475200,
-         "position": "D",
-         "name": "Dmitry Orlov"
-        },
-        {
-         "id": 8484152,
-         "position": "D",
-         "name": "Luca Cagnoni"
-        },
-        {
-         "id": 8484806,
-         "position": "D",
-         "name": "Sam Dickinson"
-        },
-        {
-         "id": 8480891,
-         "position": "D",
-         "name": "Michael Kesselring"
-        }
-       ],
-       "absences": [
-        {
-         "name": "Mason Marchment",
-         "id": 8478975,
-         "status": "Out",
-         "baselineParticipation": 0.7745,
-         "productionAbovePositionMean": 0.092
-        },
-        {
-         "name": "Igor Chernyshov",
-         "id": 8484994,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.2625,
-         "productionAbovePositionMean": 0.0311
-        },
-        {
-         "name": "Quentin Musty",
-         "id": null,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.0,
-         "productionAbovePositionMean": null,
-         "note": "not on current official roster and no recorded participation; no baseline contribution to remove"
-        }
-       ]
-      },
-      "home": {
-       "players": [
-        {
-         "id": 8478550,
-         "position": "L",
-         "name": "Artemi Panarin"
-        },
-        {
-         "id": 8482124,
-         "position": "R",
-         "name": "Quinton Byfield"
-        },
-        {
-         "id": 8477960,
-         "position": "R",
-         "name": "Adrian Kempe"
-        },
-        {
-         "id": 8477942,
-         "position": "L",
-         "name": "Kevin Fiala"
-        },
-        {
-         "id": 8475692,
-         "position": "R",
-         "name": "Mats Zuccarello"
-        },
-        {
-         "id": 8482155,
-         "position": "R",
-         "name": "Alex Laferriere"
-        },
-        {
-         "id": 8479675,
-         "position": "L",
-         "name": "Trevor Moore"
-        },
-        {
-         "id": 8475287,
-         "position": "L",
-         "name": "Erik Haula"
-        },
-        {
-         "id": 8476872,
-         "position": "C",
-         "name": "Scott Laughton"
-        },
-        {
-         "id": 8476469,
-         "position": "R",
-         "name": "Joel Armia"
-        },
-        {
-         "id": 8470621,
-         "position": "R",
-         "name": "Corey Perry"
-        },
-        {
-         "id": 8481532,
-         "position": "C",
-         "name": "Alex Turcotte"
-        },
-        {
-         "id": 8474563,
-         "position": "D",
-         "name": "Drew Doughty"
-        },
-        {
-         "id": 8479998,
-         "position": "D",
-         "name": "Mikey Anderson"
-        },
-        {
-         "id": 8476441,
-         "position": "D",
-         "name": "Joel Edmundson"
-        },
-        {
-         "id": 8482730,
-         "position": "D",
-         "name": "Brandt Clarke"
-        },
-        {
-         "id": 8476879,
-         "position": "D",
-         "name": "Cody Ceci"
-        },
-        {
-         "id": 8475208,
-         "position": "D",
-         "name": "Brian Dumoulin"
-        }
-       ],
-       "absences": [
-        {
-         "name": "Erik Gustafsson",
-         "id": 8476979,
-         "status": "Injured Reserve",
-         "baselineParticipation": 0.4311,
-         "productionAbovePositionMean": 0.0096
-        }
-       ]
-      }
-     },
-     "scenarios": [
-      {
-       "label": "unadjusted team baseline",
-       "rates": [
-        2.4008,
-        3.4235
-       ]
-      }
-     ]
-    },
-    "skaterModelStatus": "adjusted",
-    "skaterCheckedAt": "2026-12-09T11:49:06.318560+00:00",
-    "skaterNote": null,
-    "blockReason": null
-   },
    "v4": {
     "version": "v4.2-independent-goalie-xga-skater-v1",
     "la": 2.6774,
@@ -4376,7 +3470,288 @@
        ]
       }
      ]
-    }
+    },
+    "frozen": true
+   },
+   "availability": {
+    "checkedAt": "2026-12-10T04:58:00.424826+00:00",
+    "source": "ESPN live injuries + NHL current rosters",
+    "sides": {
+     "away": {
+      "injuries": [
+       {
+        "name": "Igor Chernyshov",
+        "position": "LW",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-11-15T23:51Z"
+       },
+       {
+        "name": "Quentin Musty",
+        "position": "LW",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-11-15T23:51Z"
+       },
+       {
+        "name": "Kyle Keyser",
+        "position": "G",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-09-28T22:10Z"
+       }
+      ],
+      "roster": [
+       {
+        "id": 8484801,
+        "position": "C",
+        "name": "Macklin Celebrini"
+       },
+       {
+        "id": 8484994,
+        "position": "L",
+        "name": "Igor Chernyshov"
+       },
+       {
+        "id": 8480848,
+        "position": "C",
+        "name": "Ty Dellandrea"
+       },
+       {
+        "id": 8478874,
+        "position": "R",
+        "name": "Adam Gaudette"
+       },
+       {
+        "id": 8476624,
+        "position": "C",
+        "name": "Barclay Goodrow"
+       },
+       {
+        "id": 8484911,
+        "position": "R",
+        "name": "Collin Graf"
+       },
+       {
+        "id": 8483481,
+        "position": "C",
+        "name": "Cam Lund"
+       },
+       {
+        "id": 8478975,
+        "position": "L",
+        "name": "Mason Marchment"
+       },
+       {
+        "id": 8485402,
+        "position": "C",
+        "name": "Michael Misa"
+       },
+       {
+        "id": 8482859,
+        "position": "C",
+        "name": "Zack Ostapchuk"
+       },
+       {
+        "id": 8480748,
+        "position": "L",
+        "name": "Kiefer Sherwood"
+       },
+       {
+        "id": 8484227,
+        "position": "C",
+        "name": "Will Smith"
+       },
+       {
+        "id": 8486103,
+        "position": "L",
+        "name": "Ivar Stenberg"
+       },
+       {
+        "id": 8475726,
+        "position": "C",
+        "name": "Tyler Toffoli"
+       },
+       {
+        "id": 8477505,
+        "position": "C",
+        "name": "Alexander Wennberg"
+       },
+       {
+        "id": 8482700,
+        "position": "D",
+        "name": "Nolan Allan"
+       },
+       {
+        "id": 8484152,
+        "position": "D",
+        "name": "Luca Cagnoni"
+       },
+       {
+        "id": 8484806,
+        "position": "D",
+        "name": "Sam Dickinson"
+       },
+       {
+        "id": 8480891,
+        "position": "D",
+        "name": "Michael Kesselring"
+       },
+       {
+        "id": 8477498,
+        "position": "D",
+        "name": "Darnell Nurse"
+       },
+       {
+        "id": 8475200,
+        "position": "D",
+        "name": "Dmitry Orlov"
+       },
+       {
+        "id": 8476885,
+        "position": "D",
+        "name": "Jacob Trouba"
+       },
+       {
+        "id": 8482137,
+        "position": "G",
+        "name": "Yaroslav Askarov"
+       },
+       {
+        "id": 8477968,
+        "position": "G",
+        "name": "Alex Nedeljkovic"
+       }
+      ]
+     },
+     "home": {
+      "injuries": [
+       {
+        "name": "Erik Gustafsson",
+        "position": "D",
+        "status": "Injured Reserve",
+        "updatedAt": "2026-11-23T22:00Z"
+       }
+      ],
+      "roster": [
+       {
+        "id": 8476469,
+        "position": "R",
+        "name": "Joel Armia"
+       },
+       {
+        "id": 8482124,
+        "position": "R",
+        "name": "Quinton Byfield"
+       },
+       {
+        "id": 8477942,
+        "position": "L",
+        "name": "Kevin Fiala"
+       },
+       {
+        "id": 8475287,
+        "position": "L",
+        "name": "Erik Haula"
+       },
+       {
+        "id": 8482726,
+        "position": "C",
+        "name": "Samuel Helenius"
+       },
+       {
+        "id": 8477960,
+        "position": "R",
+        "name": "Adrian Kempe"
+       },
+       {
+        "id": 8482155,
+        "position": "R",
+        "name": "Alex Laferriere"
+       },
+       {
+        "id": 8476872,
+        "position": "C",
+        "name": "Scott Laughton"
+       },
+       {
+        "id": 8481732,
+        "position": "L",
+        "name": "Andre Lee"
+       },
+       {
+        "id": 8479675,
+        "position": "L",
+        "name": "Trevor Moore"
+       },
+       {
+        "id": 8478550,
+        "position": "L",
+        "name": "Artemi Panarin"
+       },
+       {
+        "id": 8470621,
+        "position": "R",
+        "name": "Corey Perry"
+       },
+       {
+        "id": 8481532,
+        "position": "C",
+        "name": "Alex Turcotte"
+       },
+       {
+        "id": 8475692,
+        "position": "R",
+        "name": "Mats Zuccarello"
+       },
+       {
+        "id": 8479998,
+        "position": "D",
+        "name": "Mikey Anderson"
+       },
+       {
+        "id": 8476879,
+        "position": "D",
+        "name": "Cody Ceci"
+       },
+       {
+        "id": 8482730,
+        "position": "D",
+        "name": "Brandt Clarke"
+       },
+       {
+        "id": 8474563,
+        "position": "D",
+        "name": "Drew Doughty"
+       },
+       {
+        "id": 8475208,
+        "position": "D",
+        "name": "Brian Dumoulin"
+       },
+       {
+        "id": 8476441,
+        "position": "D",
+        "name": "Joel Edmundson"
+       },
+       {
+        "id": 8476979,
+        "position": "D",
+        "name": "Erik Gustafsson"
+       },
+       {
+        "id": 8476341,
+        "position": "G",
+        "name": "Anton Forsberg"
+       },
+       {
+        "id": 8475311,
+        "position": "G",
+        "name": "Darcy Kuemper"
+       }
+      ]
+     }
+    },
+    "problems": [],
+    "skaterNote": null,
+    "blockReason": null
    }
   }
  ]
